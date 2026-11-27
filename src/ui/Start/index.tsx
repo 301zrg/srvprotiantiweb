@@ -96,22 +96,20 @@ export const Component = () => {
             </p>
             <p>{text.updatesText}</p>
             <p>{text.feedbackText}</p>
-            <div className={styles.community}>
-              <a
-                href={communityLinks.discord}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {text.discord}
-              </a>
-              <a
-                href={communityLinks.qq}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {text.qq} · 749717894
-              </a>
-            </div>
+            {(communityLinks.discord || communityLinks.qq) && (
+              <div className={styles.community}>
+                {communityLinks.discord && (
+                  <a href={communityLinks.discord} target="_blank" rel="noopener noreferrer">
+                    {text.discord}
+                  </a>
+                )}
+                {communityLinks.qq && (
+                  <a href={communityLinks.qq} target="_blank" rel="noopener noreferrer">
+                    {text.qq}
+                  </a>
+                )}
+              </div>
+            )}
           </section>
           <section className={styles.notice} aria-labelledby="home-copyright">
             <h2 id="home-copyright">{text.copyrightTitle}</h2>

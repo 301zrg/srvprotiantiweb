@@ -127,6 +127,7 @@ Cloudflare 自动拉取仓库、安装锁定依赖、校验并还原卡库、构
 ## 首次验收与故障定位
 
 - 构建日志应依次完成 `npm ci`、四语资源 SHA 校验、Vite 构建、素材复制与 Wrangler 部署；失败日志从第一处 error 看起。
+- 社群链接由公开部署变量 `VITE_COMMUNITY_DISCORD_URL` 和 `VITE_COMMUNITY_QQ_URL` 写入 `duel-config.js`。未设置的入口会隐藏。正式站和测试站迁入已有邀请地址后再发布。
 - 打开 `/deployment-info.json` 核对 `sourceCommit` 与发布分支一致；打开 `/duel-config.js` 核对当前 WSS。Hash 路由和卡组导入链接应继续可用。
 - 浏览器核对首页、四语搜索／组卡与正常入房。部署页面成功不代替正式对局验收。
 - `Worker name ... does not match`：确认 Cloudflare 选的是 `black-surf-69e5`，与 `wrangler.json` 相同。

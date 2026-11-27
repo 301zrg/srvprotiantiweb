@@ -15,6 +15,8 @@ declare global {
       duelWebSocketUrl?: unknown;
       deckImportOrigins?: unknown;
       websiteBaseUrl?: unknown;
+      discordUrl?: unknown;
+      qqUrl?: unknown;
     };
   }
 }
