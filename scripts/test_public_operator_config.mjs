@@ -47,6 +47,18 @@ test("published fields retain the exact import allowlist and migrated website UR
   }
 });
 
+test("community links can be supplied without publishing the maintainer's invites", () => {
+  const config = publicOperatorConfigFromEnvironment({
+    VITE_COMMUNITY_DISCORD_URL: "https://discord.example.com/invite/test",
+    VITE_COMMUNITY_QQ_URL: "https://qq.example.com/join?group=test",
+  });
+  assert.equal(config.discordUrl, "https://discord.example.com/invite/test");
+  assert.equal(config.qqUrl, "https://qq.example.com/join?group=test");
+  assert.equal(resolvePublicOperatorConfig({ qqUrl: "" }).qqUrl, undefined);
+  assert.throws(() => resolvePublicOperatorConfig({ discordUrl: "javascript:alert(1)" }));
+  assert.throws(() => resolvePublicOperatorConfig({ qqUrl: "https://user:pass@qq.example.com/" }));
+});
+
 test("origins reject paths, wildcard, normalization, credentials and malformed arrays", () => {
   for (const value of ["", "null", "{}", '"https://ladder.example.com"', "[broken]"])
     assert.throws(() => resolvePublicOperatorConfig({ deckImportOrigins: value }));
