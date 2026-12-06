@@ -3,6 +3,7 @@ import { INTERNAL_Snapshot as Snapshot, proxy, useSnapshot } from "valtio";
 import { sendSelectMultiResponse, sendSelectSingleResponse } from "@/api";
 import { getUIContainer } from "@/container/compat";
 
+import { closeCardModal } from "../CardModal";
 import {
   type Option,
   SelectCardsModal,
@@ -83,6 +84,7 @@ const finish = () => {
 export const displaySelectActionsModal = async (
   args: Partial<Omit<typeof defaultProps, "isOpen">>,
 ) => {
+  closeCardModal();
   resetSelectActionsModal(); // 先重置为初始状态
   Object.entries(args).forEach(([key, value]) => {
     // @ts-ignore

@@ -16,6 +16,7 @@ import { emptySearchConditions } from "@/middleware/sqlite/fts";
 import { useI18N } from "@/ui/I18N";
 import { duelInteractionMessages } from "@/variant/duelInteraction";
 
+import { closeCardModal } from "../CardModal";
 import { NeosModal } from "../NeosModal";
 import styles from "./index.module.scss";
 
@@ -153,6 +154,7 @@ export const AnnounceModal: React.FC = () => {
 let rs: (response: number) => void = () => {};
 
 export const displayAnnounceModal = async (opcodes: number[]) => {
+  closeCardModal();
   store.opcodes = opcodes;
   store.isOpen = true;
   const response = await new Promise<number>((resolve) => (rs = resolve));

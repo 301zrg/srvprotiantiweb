@@ -38,6 +38,7 @@ try {
   assert.equal(fresh.chatOrder, "history", "Duel chat follows the action log order by default");
   assert.equal(fresh.spectatorKeepSeat, true, "Spectators keep their side after siding by default");
   assert.equal(fresh.showZoneIndexes, true, "Zone numbers are shown by default");
+  assert.equal(fresh.actionFirstCardMenu, false, "Desktop action-first card menu is opt-in by default");
 
   const muted = await load({ audio: { enableSoundEffects: false, enableReplaySoundEffects: true }, showServerMessages: false });
   assert.equal(muted.audio.enableSoundEffects, false, "Legacy replay preference must not unmute the main sound setting");
@@ -63,6 +64,7 @@ try {
   configured.historyStyle = "text";
   configured.chatOrder = "newest";
   configured.spectatorKeepSeat = false;
+  configured.actionFirstCardMenu = true;
   await new Promise(resolve => setTimeout(resolve, 0));
   const reopened = await load(JSON.parse(saved));
   assert.equal(reopened.audio.enableSoundEffects, false, "Main mute must survive reopening the browser");
@@ -79,6 +81,7 @@ try {
   assert.equal(reopened.historyStyle, "text", "Log style survives reopening");
   assert.equal(reopened.chatOrder, "newest", "Chat order survives reopening");
   assert.equal(reopened.spectatorKeepSeat, false, "Spectator seat opt-out survives reopening");
+  assert.equal(reopened.actionFirstCardMenu, true, "Desktop action-first card menu preference survives reopening");
 
   const damaged = await load({ chainSetting: 99, randomRpsMode: "auto-send", serverMessageMode: "bad", audio: { enableSoundEffects: "true", soundEffectsVolume: 90 } });
   assert.equal(damaged.chainSetting, 2);
@@ -86,11 +89,12 @@ try {
   assert.equal(damaged.serverMessageMode, "auto");
   assert.equal(damaged.audio.enableSoundEffects, false);
   assert.equal(damaged.audio.soundEffectsVolume, 1);
-  const invalidSide = await load({ controlPanelSide: "bottom", historyStyle: "cards", chatOrder: "random", spectatorKeepSeat: "no" });
+  const invalidSide = await load({ controlPanelSide: "bottom", historyStyle: "cards", chatOrder: "random", spectatorKeepSeat: "no", actionFirstCardMenu: "yes" });
   assert.equal(invalidSide.controlPanelSide, "left");
   assert.equal(invalidSide.historyStyle, "auto");
   assert.equal(invalidSide.chatOrder, "history");
   assert.equal(invalidSide.spectatorKeepSeat, true);
+  assert.equal(invalidSide.actionFirstCardMenu, false);
   for (const replaySpeed of [0, -1, 3, "2", null]) {
     const invalidReplay = await load({ replaySpeed, replayAutoPlay: "false" });
     assert.equal(invalidReplay.replaySpeed, 1);

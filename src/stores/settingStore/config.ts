@@ -15,6 +15,8 @@ export interface SettingConfig {
   audio: AudioConfig;
   animation: AnimationConfig;
   confirmOperations: boolean;
+  /** Desktop: clicking an actionable card opens only its action menu, not CardModal. */
+  actionFirstCardMenu: boolean;
   chainSetting: ChainSetting;
   randomRpsMode: RandomRpsMode;
   serverMessageMode: ServerMessageMode;
@@ -60,6 +62,7 @@ export function normalizeSetting(value: unknown): SettingConfig {
     },
     animation: { ...defaultAnimationConfig, ...config.animation },
     confirmOperations: config.confirmOperations === true,
+    actionFirstCardMenu: config.actionFirstCardMenu === true,
     showZoneCounts: config.showZoneCounts !== false,
     hidePlayerIds: config.hidePlayerIds === true,
     replaySpeed: replaySpeeds.includes(

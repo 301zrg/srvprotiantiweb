@@ -16,6 +16,7 @@ import { RandomRpsControls } from "@/ui/WaitRoom/RandomRpsControls";
 import { connectionStore } from "@/variant/connection";
 import { duelInteractionMessages } from "@/variant/duelInteraction";
 
+import { closeCardModal } from "../CardModal";
 import { NeosModal } from "../NeosModal";
 import styles from "./index.module.scss";
 
@@ -222,6 +223,7 @@ export const displayOptionModal = async (
   min: number,
   config?: { randomRps?: boolean },
 ) => {
+  closeCardModal();
   const requestId = ++store.requestId;
   store.randomRps = config?.randomRps === true;
   store.active = false;
@@ -279,6 +281,7 @@ export const displayActiveOptionModal = (
   signal: AbortSignal,
 ) => {
   if (signal.aborted) return Promise.resolve(undefined);
+  closeCardModal();
   store.requestId++;
   store.randomRps = false;
   rpsRequest.invalidate();

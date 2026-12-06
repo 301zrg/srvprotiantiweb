@@ -51,6 +51,7 @@ import {
   phaseAction,
   type PhaseKey,
   phaseKeys,
+  phaseTurnOwner,
 } from "@/variant/duelPhases";
 import { type BattleTiming, battleTimingLabel } from "@/variant/duelTiming";
 import { mobileMessages } from "@/variant/mobileMessages";
@@ -431,7 +432,12 @@ export const Menu = ({ docked = false }: { docked?: boolean }) => {
       phaseBar={
         <PhaseBar
           current={onlinePhaseKey(currentPhase)}
-          turnOwner={ownTurn ? "self" : "opponent"}
+          turnOwner={phaseTurnOwner({
+            observing,
+            currentPlayer,
+            observerView,
+            isSelfTurn: ownTurn,
+          })}
           actions={phaseButtons}
           labels={Object.fromEntries(
             phaseBind

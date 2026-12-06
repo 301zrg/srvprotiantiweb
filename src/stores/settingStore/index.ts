@@ -72,6 +72,7 @@ class SettingStore implements NeosStore {
   }
 
   confirmOperations: boolean = defaultSetting.confirmOperations;
+  actionFirstCardMenu: boolean = defaultSetting.actionFirstCardMenu;
 
   /** 保存音频设置 */
   saveAudioConfig(config: Partial<AudioConfig>): void {
@@ -106,6 +107,7 @@ class SettingStore implements NeosStore {
     this.spectatorKeepSeat = defaultSetting.spectatorKeepSeat;
     this.showZoneIndexes = defaultSetting.showZoneIndexes;
     this.confirmOperations = defaultSetting.confirmOperations;
+    this.actionFirstCardMenu = defaultSetting.actionFirstCardMenu;
   }
 }
 
@@ -139,6 +141,7 @@ subscribe(settingStore, () => {
             "spectatorKeepSeat",
             "showZoneIndexes",
             "confirmOperations",
+            "actionFirstCardMenu",
           ]),
         ),
       );

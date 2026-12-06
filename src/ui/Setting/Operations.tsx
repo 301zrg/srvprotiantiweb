@@ -11,8 +11,12 @@ import { duelInteractionMessages } from "@/variant/duelInteraction";
 import { previewMessages } from "@/variant/previewMessages";
 
 export const OperationSetting = () => {
-  const { confirmOperations, chainSetting, randomRpsMode } =
-    useSnapshot(settingStore);
+  const {
+    confirmOperations,
+    actionFirstCardMenu,
+    chainSetting,
+    randomRpsMode,
+  } = useSnapshot(settingStore);
   const { language } = useI18N();
   const text = duelInteractionMessages(language);
   const preview = previewMessages(language);
@@ -78,6 +82,19 @@ export const OperationSetting = () => {
       </Checkbox>
       <Typography.Paragraph type="secondary" style={{ marginTop: 12 }}>
         {text.help}
+      </Typography.Paragraph>
+      <Checkbox
+        data-testid="action-first-card-menu-setting"
+        style={{ minHeight: 44, display: "inline-flex", alignItems: "center" }}
+        checked={actionFirstCardMenu}
+        onChange={(event) => {
+          settingStore.actionFirstCardMenu = event.target.checked;
+        }}
+      >
+        {text.actionFirstSetting}
+      </Checkbox>
+      <Typography.Paragraph type="secondary" style={{ marginTop: 12 }}>
+        {text.actionFirstHelp}
       </Typography.Paragraph>
       <Collapse
         items={[
