@@ -15,7 +15,7 @@ Lua 更新通常不需要重编译 WASM，但不能复制一个散落的 `.lua` 
 
 **资源结构（2026-11 起）**：`706-v1` 是不再改动的底稿，固定来源、大小及 SHA-256 在 [公开 profile](../public/replay/706-v1/profile.json)，客户端也嵌入[相同清单](../src/replay/profile.json)。服务器每个规则环境是 v1 之上的一个差异包：`public/replay/revisions/<环境ID>/{profile.json,delta.data}`。环境列表 `public/replay/revisions/index.json` 与打包进页面的 [src/replay/revisions.json](../src/replay/revisions.json) 必须逐字节相同；列表记每个 profile 的 SHA，profile 记差异包的大小和 SHA，任一级不符就停止加载，不换用别的版本。环境 ID、生效时间等规则见 specials 仓库的 `706-meta/`。
 
-当前 `main` 中的环境（2026-11-12 源码核对；不是本次线上验收）：
+当前 `main` 中的环境（2026-12-07 源码核对）：
 
 | 环境 profile | 生效分界（Unix 秒，包含该秒） |
 | --- | --- |
@@ -25,6 +25,7 @@ Lua 更新通常不需要重编译 WASM，但不能复制一个散落的 `.lua` 
 | [706-20261110-3](../public/replay/revisions/706-20261110-3/profile.json) | `1794295259` |
 | [706-20261110-4](../public/replay/revisions/706-20261110-4/profile.json) | `1794303979` |
 | [706-20261112](../public/replay/revisions/706-20261112/profile.json) | `1794432616` |
+| [706-20261207](../public/replay/revisions/706-20261207/profile.json) | `1796594175` |
 
 精确来源提交、有效 Lua 树摘要、差异数量及 SHA 保存在各 profile；两份索引是版本表的机器依据。练习使用页面打包的最后一项，重试期间不切换；打开录像时的公开索引刷新提示不会在当前页面热替换这张表。
 

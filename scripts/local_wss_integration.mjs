@@ -104,7 +104,7 @@ function prepareRuntime() {
     projectRoot,
     "public",
     "environment",
-    "1103-201103-v2",
+    "1103-201103-v3",
   );
   for (const name of ["cards.cdb", "strings.conf"]) {
     copy(join(environment, "zh-CN", name), join(runtime, "ygopro", name));
