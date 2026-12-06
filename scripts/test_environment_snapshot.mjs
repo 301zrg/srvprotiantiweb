@@ -17,10 +17,13 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const temporaryRoot = join(root, ".audit-tmp");
 mkdirSync(temporaryRoot, { recursive: true });
 const fixture = mkdtempSync(join(temporaryRoot, "environment-snapshot-"));
-const lockPath = "resources-staging/1103/environment-v2.json";
-const archivePath = "resources-staging/1103/environment-v2.data";
+const lockPath = "resources-staging/1103/environment-v3.json";
+const archivePath = "resources-staging/1103/environment-v3.data";
+const compatLockPath = "resources-staging/1103/environment-v2.json";
+const compatArchivePath = "resources-staging/1103/environment-v2.data";
 const originalLock = readFileSync(join(root, lockPath));
 const lock = JSON.parse(originalLock);
+const compatLock = JSON.parse(readFileSync(join(root, compatLockPath)));
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const run = () =>
   spawnSync(process.execPath, ["scripts/restore_environment_assets.mjs"], {
@@ -30,6 +33,13 @@ const run = () =>
   });
 const assertUnchanged = () => {
   for (const file of lock.files) {
+    assert.equal(
+      sha(readFileSync(join(fixture, "public/environment", file.path))),
+      file.sha256,
+    );
+  }
+  for (const file of compatLock.files) {
+    if (file.path === "current.json") continue;
     assert.equal(
       sha(readFileSync(join(fixture, "public/environment", file.path))),
       file.sha256,
@@ -47,6 +57,8 @@ try {
     ...Object.keys(lock.inputs),
     lockPath,
     archivePath,
+    compatLockPath,
+    compatArchivePath,
     "scripts/restore_environment_assets.mjs",
   ]) {
     mkdirSync(dirname(join(fixture, path)), { recursive: true });
@@ -77,6 +89,25 @@ try {
   );
   fail(/changed: rebuild/);
   writeFileSync(join(fixture, generatorPath), generator);
+
+  const overridesPath = "resources-staging/1103/errata-text-overrides.json";
+  const overrides = readFileSync(join(fixture, overridesPath));
+  writeFileSync(
+    join(fixture, overridesPath),
+    overrides.toString().replace(/\r?\n/g, "\r\n"),
+  );
+  assert.equal(
+    run().status,
+    0,
+    "Windows line endings on overrides JSON must not change fingerprints",
+  );
+  assertUnchanged();
+  writeFileSync(
+    join(fixture, overridesPath),
+    Buffer.concat([overrides, Buffer.from(" ")]),
+  );
+  fail(/changed: rebuild/);
+  writeFileSync(join(fixture, overridesPath), overrides);
 
   const cardPath = "resources-staging/1103/zh-CN/cards.cdb";
   const cards = readFileSync(join(fixture, cardPath));

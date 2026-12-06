@@ -4,6 +4,7 @@ resources-staging/1103/*/strings.conf -text -whitespace
 resources-staging/1103/*/cards.cdb -text
 resources-staging/1103/environment-v1.data -text
 resources-staging/1103/environment-v2.data -text
+resources-staging/1103/environment-v3.data -text
 third-party/replay/** -text -whitespace
 public/replay/706-v1/** -text -whitespace
 # Environment profiles are pinned by SHA-256 in revisions/index.json.

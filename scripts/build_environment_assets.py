@@ -15,8 +15,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "resources-staging" / "1103"
+ERRATA_OVERRIDES = SOURCE / "errata-text-overrides.json"
 AUDIT = ROOT / "docs" / "1103-resource-audit.json"
-REVISION = "1103-201103-v2"
+REVISION = "1103-201103-v3"
 OUTPUT = ROOT / "public" / "environment"
 REVISION_DIR = OUTPUT / REVISION
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -38,6 +39,48 @@ EXPECTED_INPUT_ROWS = {"zh-CN": 5267, "en-US": 5240, "ja-JP": 5267, "ko-KR": 526
 
 def digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def lf_digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def load_errata_overrides(canonical_data: dict[int, tuple]) -> tuple[dict[str, dict[int, str]], int]:
+    data = json.loads(ERRATA_OVERRIDES.read_text(encoding="utf-8"))
+    if data.get("schemaVersion") != 1 or data.get("revision") != REVISION:
+        raise ValueError("Errata overrides schema/revision mismatch")
+    headers = data["headers"]
+    alias_groups: dict[int, list[int]] = {}
+    for card_id, row in canonical_data.items():
+        alias = row[2]
+        if alias:
+            alias_groups.setdefault(alias, []).append(card_id)
+    expanded: dict[str, dict[int, str]] = {locale: {} for locale in LOCALES}
+    seen_base: set[int] = set()
+    for card in data["cards"]:
+        base_id = int(card["id"])
+        if base_id in seen_base or base_id not in canonical_data:
+            raise ValueError(f"Duplicate or unknown errata card id: {base_id}")
+        seen_base.add(base_id)
+        date = card["errataDate"]
+        if not re.fullmatch(r"\d{4}\.\d{2}\.\d{2}", date):
+            raise ValueError(f"Invalid errataDate for {base_id}: {date}")
+        group_ids = [base_id, *sorted(alias_groups.get(base_id, []))]
+        for locale in LOCALES:
+            h = headers[locale]
+            entry = card["locales"][locale]
+            pre = entry["preErrata"].strip()
+            post = entry["postErrata"].strip()
+            if not pre or not post or pre == post:
+                raise ValueError(f"Invalid errata texts for {locale} card {base_id}")
+            if "\r" in pre or "\r" in post or "\ufffd" in pre or "\ufffd" in post:
+                raise ValueError(f"Invalid control/replacement char for {locale} card {base_id}")
+            dual = f"{h['active']}\n{pre}\n{h['separator']}\n{h['inactive'].format(date=date)}\n{post}"
+            for cid in group_ids:
+                if cid in expanded[locale]:
+                    raise ValueError(f"Overlapping errata alias id: {cid}")
+                expanded[locale][cid] = dual
+    return expanded, len(expanded["zh-CN"])
 
 
 def read_only(path: Path) -> sqlite3.Connection:
@@ -110,7 +153,7 @@ def main() -> None:
         saved = json.loads(existing_manifest.read_text(encoding="utf-8"))
         if saved.get("revision") != REVISION or saved.get("source") != {
             locale: digest(path) for locale, path in source_cdb.items()
-        }:
+        } or saved.get("errataOverridesSha256") != lf_digest(ERRATA_OVERRIDES):
             raise ValueError("Existing resource revision does not match reviewed sources")
         for locale in LOCALES:
             record = saved["locales"][locale]
@@ -150,9 +193,11 @@ def main() -> None:
 
     banlist = SOURCE / "lflist.conf"
     verify_banlist(banlist)
+    errata_overrides, expected_errata_count = load_errata_overrides(canonical_data)
     prospective = {"environment": "1103-706", "revision": REVISION, "poolCutoff": "2011-08-31",
                    "banlist": "2011.3.1", "banlistProtocolHash": "0x73ec4051", "cardCount": len(canonical_data),
-                   "source": {locale: digest(path) for locale, path in source_cdb.items()}, "locales": {}}
+                   "source": {locale: digest(path) for locale, path in source_cdb.items()},
+                   "errataOverridesSha256": lf_digest(ERRATA_OVERRIDES), "locales": {}}
     REVIEWED_SUFFIX_COUNT = {"zh-CN": 5267, "en-US": 5267}
     for locale in LOCALES:
         target_dir = REVISION_DIR / locale
@@ -160,7 +205,7 @@ def main() -> None:
         target = target_dir / "cards.cdb"
         shutil.copyfile(source_cdb["zh-CN"], target)
         missing_texts = []
-        suffix_count = bullet_count = text_fix_count = 0
+        suffix_count = bullet_count = text_fix_count = errata_count = 0
         with sqlite3.connect(target) as conn:
             conn.execute("DELETE FROM texts")
             placeholders = ",".join("?" for _ in TEXT_FIELDS)
@@ -181,6 +226,10 @@ def main() -> None:
                     bullet_count += corrected
                 description, fixed = corrected_text(description, locale, card_id)
                 text_fix_count += fixed
+                override = errata_overrides[locale].get(card_id)
+                if override is not None:
+                    description = override
+                    errata_count += 1
                 if "\ufffd" in description:
                     raise ValueError(f"Unreviewed replacement character in {locale} card {card_id}")
                 conn.execute(query, (text_row[0], text_row[1], description, *text_row[3:]))
@@ -193,6 +242,8 @@ def main() -> None:
         expected_fixes = sum(1 for fix_locale, _ in TEXT_CORRECTIONS if fix_locale == locale)
         if text_fix_count != expected_fixes:
             raise ValueError(f"Unexpected {locale} text correction count: {text_fix_count}")
+        if errata_count != expected_errata_count:
+            raise ValueError(f"Unexpected {locale} errata dual-text count: {errata_count}")
         output_data = source_rows(target, "datas")
         output_texts = source_rows(target, "texts")
         if output_data != canonical_data or set(output_texts) != set(canonical_data):
@@ -207,7 +258,7 @@ def main() -> None:
             "strings": f"./{locale}/strings.conf", "stringsSha256": digest(strings),
             "recoveredAlternativeArtTextCount": len(missing_texts),
             "removedSearchSuffixCount": suffix_count, "correctedBulletCount": bullet_count,
-            "correctedTextCount": text_fix_count,
+            "correctedTextCount": text_fix_count, "errataDualTextCardCount": errata_count,
         }
 
     shutil.copyfile(banlist, REVISION_DIR / "lflist.conf")

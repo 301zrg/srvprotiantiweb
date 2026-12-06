@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = "1103-201103-v2"
+REVISION = "1103-201103-v3"
 # One snapshot per immutable revision; older snapshots stay in Git as published records.
 SNAPSHOT = "environment-" + REVISION.rsplit("-", 1)[1]
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -29,7 +29,7 @@ def sha(data: bytes) -> str:
 
 def input_sha(path: str) -> str:
     data = (ROOT / path).read_bytes()
-    if path.startswith(("docs/", "scripts/")):
+    if path.startswith(("docs/", "scripts/")) or path.endswith(".json"):
         data = data.replace(b"\r\n", b"\n")
     return sha(data)
 
@@ -38,7 +38,7 @@ def main() -> None:
     for script in ("build_environment_assets.py", "check_environment_assets.py"):
         subprocess.run([sys.executable, str(ROOT / "scripts" / script)], check=True)
     inputs = ["docs/1103-resource-audit.json", "scripts/build_environment_assets.py",
-              "scripts/check_environment_assets.py"]
+              "scripts/check_environment_assets.py", "resources-staging/1103/errata-text-overrides.json"]
     inputs += [f"resources-staging/1103/{locale}/{name}" for locale in LOCALES
                for name in ("cards.cdb", "strings.conf")]
     inputs += ["resources-staging/1103/lflist.conf"]

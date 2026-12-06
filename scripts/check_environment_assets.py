@@ -10,7 +10,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "public" / "environment" / "1103-201103-v2"
+BASE = ROOT / "public" / "environment" / "1103-201103-v3"
+OVERRIDES = json.loads((ROOT / "resources-staging" / "1103" / "errata-text-overrides.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((BASE / "manifest.json").read_text(encoding="utf-8"))
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
 
@@ -62,6 +63,41 @@ def main() -> None:
         assert "可以使对象1只表侧表示" in desc and "对方1只" not in desc
     assert MANIFEST["locales"]["zh-CN"]["correctedTextCount"] == 1
     assert all(MANIFEST["locales"][locale]["correctedTextCount"] == 0 for locale in LOCALES if locale != "zh-CN")
+
+    # Reviewed v3 errata dual-text verification (60 base cards + all alias alt arts).
+    headers = OVERRIDES["headers"]
+    errata_base_cards = {int(c["id"]): c for c in OVERRIDES["cards"]}
+    assert len(errata_base_cards) == 60
+    alias_pairs: list[tuple[int, int]] = []
+    for row in canonical:
+        if row[2] in errata_base_cards:
+            alias_pairs.append((row[0], row[2]))
+    expected_ids = set(errata_base_cards) | {alt for alt, _ in alias_pairs}
+    assert len(alias_pairs) == 5 and len(expected_ids) == 65
+    for locale in LOCALES:
+        assert MANIFEST["locales"][locale]["errataDualTextCardCount"] == len(expected_ids)
+        h = headers[locale]
+        with sqlite3.connect(BASE / locale / "cards.cdb") as db:
+            all_texts = dict(db.execute("SELECT id, desc FROM texts").fetchall())
+        for cid, desc in all_texts.items():
+            desc = desc or ""
+            assert "\ufffd" not in desc, f"Replacement char in {locale} {cid}"
+            assert "原始文本" not in desc and "更改后" not in desc, f"Legacy dual text in {locale} {cid}"
+            if cid in expected_ids:
+                base_id = next((b for a, b in alias_pairs if a == cid), cid)
+                date = errata_base_cards[base_id]["errataDate"]
+                expected_inactive = h["inactive"].format(date=date)
+                parts = desc.split(f"\n{h['separator']}\n")
+                assert len(parts) == 2, f"Bad dual-text separator in {locale} {cid}"
+                assert parts[0].startswith(f"{h['active']}\n"), f"Bad active header in {locale} {cid}"
+                assert parts[1].startswith(f"{expected_inactive}\n"), f"Bad inactive header in {locale} {cid}"
+                pre_body = parts[0].removeprefix(f"{h['active']}\n").strip()
+                post_body = parts[1].removeprefix(f"{expected_inactive}\n").strip()
+                assert pre_body and post_body and pre_body != post_body, f"Bad dual-text body in {locale} {cid}"
+            else:
+                assert h["active"] not in desc, f"Unexpected dual header in {locale} {cid}"
+        for alt_id, base_id in alias_pairs:
+            assert all_texts[alt_id] == all_texts[base_id], f"Alt-art mismatch in {locale}: {alt_id} vs {base_id}"
 
     sample = ROOT / "neos-assets" / "structure-decks" / "1103-sample.ydk"
     ids = [int(line) for line in sample.read_text(encoding="utf-8").splitlines() if line.isdigit()]
