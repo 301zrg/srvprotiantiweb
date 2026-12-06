@@ -301,7 +301,7 @@ sequenceDiagram
 | WSS 地址 | 公开 `window.__SRVPRO_DUEL_CONFIG__.duelWebSocketUrl` 存在时优先于 `VITE_DUEL_WS_URL`，显式空值禁用联机；玩家不能编辑地址 |
 | 交接来源 | `deckImportOrigins` 是站方精确 Origin 白名单；参数只能选择允许来源，不能扩大白名单。消息还要校验 source／request／版本／负载 |
 | 语言 | 有效 Hash `lang` → 网页 query `lang` → 已存选择 → 支持的浏览器语言 → en；初始化前捕获，切语不重连 |
-| 资源地址 | `BASE_URL` 形成 `environment/1103-201103-v2` 与 `neos-assets` 路径；卡图源集中配置，不接收玩家任意 URL |
+| 资源地址 | `BASE_URL` 形成 `environment/1103-201103-v3` 与 `neos-assets` 路径；卡图源集中配置，不接收玩家任意 URL |
 | 完整联机输入 | 内存草稿、各标签页 `joinFormDraft`（sessionStorage）及持久的 `joinFormSaved`（站点 localStorage，含密码）；普通退出保留，主动清空保持为空，匿名观战用临时表单、不写普通缓存，带账号观战保留身份并清空普通房号，详见 [会话契约](session-recovery.md) |
 | 公开偏好 | localStorage 的语言、公开昵称／房名等，不含账号或房间密码 |
 | 卡组 | 卡组 IndexedDB 与编辑 store；不随观战或普通联机输入变化而删除 |
@@ -321,7 +321,7 @@ flowchart LR
   Raw["resources-staging/1103<br/>原始四语 CDB / strings / 禁表"] --> Generate["Python 生成 / 校验<br/>中文 ID与datas + 各语文本"]
   Generate --> Snapshot["固定环境快照 / 指纹锁"]
   Snapshot --> Restore["Node 还原 / 校验"]
-  Generate --> Env["public/environment/1103-201103-v2"]
+  Generate --> Env["public/environment/1103-201103-v3"]
   Restore --> Env
   Native["固定 Core / Lua / LZMA 源码<br/>third-party/replay + runtime/replay"] --> Compile["资源维护时编译 / 打包"]
   Compile --> Replay["public/replay/706-v1<br/>JS / WASM / scripts / cards / profile"]

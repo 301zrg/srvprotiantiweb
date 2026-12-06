@@ -1,0 +1,1348 @@
+{
+  "schemaVersion": 1,
+  "revision": "1103-201103-v3",
+  "headers": {
+    "zh-CN": {
+      "active": "【1103 生效效果（勘误前）】",
+      "separator": "------------------------------",
+      "inactive": "【{date} 勘误后（本环境不适用）】"
+    },
+    "ja-JP": {
+      "active": "【1103環境適用テキスト（エラッタ前）】",
+      "separator": "------------------------------",
+      "inactive": "【{date} エラッタ後（本環境非適用）】"
+    },
+    "en-US": {
+      "active": "[1103 Active Text (Pre-Errata)]",
+      "separator": "------------------------------",
+      "inactive": "[Post-Errata {date} (Not Active in 1103)]"
+    },
+    "ko-KR": {
+      "active": "【1103 적용 텍스트(에라타 전)】",
+      "separator": "------------------------------",
+      "inactive": "【{date} 에라타 후(본 환경 미적용)】"
+    }
+  },
+  "cards": [
+    {
+      "id": 16226786,
+      "errataDate": "2022.04.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "反转：选择对方场上存在的1只怪兽破坏。此外，这张卡从手卡送去墓地时，自己墓地存在的1只反转效果怪兽回到手卡。",
+          "postErrata": "①：这张卡反转的场合，以对方场上1只怪兽为对象发动。那只对方怪兽破坏。\n②：这张卡从手卡送去墓地的场合，以「深渊的暗杀者」以外的自己墓地1只反转怪兽为对象发动。那只怪兽加入手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "リバース：相手フィールド上に存在するモンスター１体を選択して破壊する。\nまた、このカードが手札から墓地へ送られた時、自分の墓地に存在するリバース効果モンスター１体を手札に戻す。",
+          "postErrata": "①：このカードがリバースした場合、相手フィールドのモンスター１体を対象として発動する。\nその相手モンスターを破壊する。\n②：このカードが手札から墓地へ送られた場合、「深淵の暗殺者」以外の自分の墓地のリバースモンスター１体を対象として発動する。\nそのモンスターを手札に加える。"
+        },
+        "en-US": {
+          "preErrata": "FLIP: Target 1 monster your opponent controls; destroy that target.\nWhen this card is sent from the hand to the GY: Target 1 Flip Effect Monster in your GY; return that target to your hand.",
+          "postErrata": "FLIP: Target 1 monster your opponent controls; destroy that target.\nIf this card is sent from the hand to the GY: Target 1 Flip monster in your GY, except \"Night Assailant\"; add that target to your hand."
+        },
+        "ko-KR": {
+          "preErrata": "리버스 : 상대 필드 위에 존재하는 몬스터 1장을 선택하고 파괴한다.\n또한, 이 카드가 패에서 묘지로 보내졌을 때, 자신의 묘지에 존재하는 리버스 효과 몬스터 1장을 패로 되돌린다.",
+          "postErrata": "①: 이 카드가 리버스했을 경우, 상대 필드의 몬스터 1장을 대상으로 하고 발동한다. 그 상대 몬스터를 파괴한다.\n②: 이 카드가 패에서 묘지로 보내졌을 경우, \"심연의 암살자\" 이외의 자신 묘지의 리버스 몬스터 1장을 대상으로 하고 발동한다. 그 몬스터를 패에 넣는다."
+        }
+      }
+    },
+    {
+      "id": 25862681,
+      "errataDate": "2023.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "调整＋调整以外的怪兽1只以上\n1回合1次，可以从手卡把1只4星以下的怪兽特殊召唤。这个效果发动的回合，自己不能进行战斗阶段。此外，1回合1次，可以把场地魔法卡破坏。破坏的场合自己回复1000基本分。并且，可以再从自己卡组把1张场地魔法卡加入手卡。",
+          "postErrata": "调整＋调整以外的怪兽1只以上\n这个卡名的①②的效果1回合各能使用1次。\n①：自己主要阶段才能发动。从手卡把1只4星以下的怪兽特殊召唤。这个效果发动的回合，自己不能进行战斗阶段。\n②：自己主要阶段才能发动。场地区域的卡全部破坏，自己回复1000基本分。那之后，可以把和破坏的卡卡名不同的1张场地魔法卡从卡组加入手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "チューナー＋チューナー以外のモンスター１体以上\n１ターンに１度、手札からレベル４以下のモンスター１体を特殊召喚できる。\nこの効果を発動するターン、自分はバトルフェイズを行えない。\nまた、１ターンに１度、自分のメインフェイズ時に発動できる。\nフィールド上のフィールド魔法カードを全て破壊し、自分は１０００ライフポイント回復する。\nその後、デッキからフィールド魔法カード１枚を手札に加える事ができる。",
+          "postErrata": "チューナー＋チューナー以外のモンスター１体以上\t\nこのカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分メインフェイズに発動できる（この効果を発動するターン、自分はバトルフェイズを行えない）。\n手札からレベル４以下のモンスター１体を特殊召喚する。\n②：自分メインフェイズに発動できる。\nフィールドゾーンのカードを全て破壊し、自分は１０００ＬＰ回復する。\nその後、破壊したカードとはカード名が異なるフィールド魔法カード１枚をデッキから手札に加える事ができる。"
+        },
+        "en-US": {
+          "preErrata": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn: You can Special Summon 1 Level 4 or lower monster from your hand. You cannot conduct your Battle Phase the turn you activate this effect. Once per turn, during your Main Phase: You can destroy all Field Spell Cards on the field, and if you do, gain 1000 LP, then you can add 1 Field Spell Card from your Deck to your hand.",
+          "postErrata": "1 Tuner + 1+ non-Tuner monsters\nDuring your Main Phase: You can Special Summon 1 Level 4 or lower monster from your hand. You cannot conduct your Battle Phase the turn you activate this effect. During your Main Phase: You can destroy as many cards in the Field Zones as possible (min. 1), and if you do, gain 1000 LP, then you can add 1 Field Spell with a different name than the destroyed card(s), from your Deck to your hand. You can only use each effect of \"Ancient Fairy Dragon\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\n1턴에 1번, 패에서 레벨 4 이하의 몬스터 1장을 특수 소환할 수 있다. 이 효과를 발동하는 턴에, 자신은 배틀 페이즈를 실행할 수 없다. 또한, 1턴에 1번, 자신의 메인 페이즈시에 발동할 수 있다. 필드 위의 필드 마법 카드를 전부 파괴하고, 자신은 1000 라이프 포인트 회복한다. 그 후, 덱에서 필드 마법 카드 1장을 패에 넣을 수 있다.",
+          "postErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\t\n이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.\n①: 자신 메인 페이즈에 발동할 수 있다(이 효과를 발동하는 턴에, 자신은 배틀 페이즈를 실행할 수 없다). 패에서 레벨 4 이하의 몬스터 1장을 특수 소환한다.\n②: 자신 메인 페이즈에 발동할 수 있다. 필드 존의 카드를 전부 파괴하고, 자신은 1000 LP 회복한다. 그 후, 파괴한 카드와는 카드명이 다른 필드 마법 카드 1장을 덱에서 패에 넣을 수 있다."
+        }
+      }
+    },
+    {
+      "id": 26202165,
+      "errataDate": "2016.04.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡从场上送去墓地时，从卡组把1只攻击力1500以下的怪兽加入手卡。",
+          "postErrata": "这个卡名的效果1回合只能使用1次。\n①：这张卡从场上送去墓地的场合发动。从卡组把1只攻击力1500以下的怪兽加入手卡。这个回合，自己不能把这个效果加入手卡的卡以及那些同名卡的效果发动。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードがフィールド上から墓地へ送られた時、デッキから攻撃力１５００以下のモンスター１体を手札に加える。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：このカードがフィールドから墓地へ送られた場合に発動する。\nデッキから攻撃力１５００以下のモンスター１体を手札に加える。\nこのターン、自分はこの効果で手札に加えたカード及びその同名カードの効果を発動できない。"
+        },
+        "en-US": {
+          "preErrata": "When this card is sent from the field to the GY: Add 1 monster with 1500 or less ATK from your Deck to your hand.",
+          "postErrata": "If this card is sent from the field to the GY: Add 1 monster with 1500 or less ATK from your Deck to your hand, but you cannot activate cards, or the effects of cards, with that name for the rest of this turn. You can only use this effect of \"Sangan\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 필드 위에서 묘지로 보내졌을 때, 덱에서 공격력 1500 이하의 몬스터 1장을 패에 넣는다.",
+          "postErrata": "이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드가 필드에서 묘지로 보내졌을 경우에 발동한다. 덱에서 공격력 1500 이하의 몬스터 1장을 패에 넣는다. 이 턴에 자신은 이 효과로 패에 넣은 카드 및 그와 같은 이름의 카드의 효과를 발동할 수 없다."
+        }
+      }
+    },
+    {
+      "id": 50321796,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "调整＋调整以外的怪兽1只以上\n把手卡任意数量丢弃去墓地，选择丢弃数量的场上的卡才能发动。选择的卡回到持有者手卡。",
+          "postErrata": "调整＋调整以外的怪兽1只以上\n这个卡名的效果1回合只能使用1次。\n①：把手卡任意数量丢弃去墓地，以丢弃数量的对方场上的卡为对象才能发动。那些卡回到持有者手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "チューナー＋チューナー以外のモンスター１体以上\n自分の手札を任意の枚数墓地に捨てて発動する。\nその後、フィールド上に存在するカードを、墓地に送った枚数分だけ持ち主の手札に戻す。",
+          "postErrata": "チューナー＋チューナー以外のモンスター１体以上\t\nこのカード名の効果は１ターンに１度しか使用できない。\n①：手札を任意の枚数墓地へ捨て、捨てた数だけ相手フィールドのカードを対象として発動できる。\nそのカードを手札に戻す。"
+        },
+        "en-US": {
+          "preErrata": "1 Tuner + 1+ non-Tuner monsters\nYou can discard any number of cards to the GY, then target the same number of cards on the field; return those cards to the hand.",
+          "postErrata": "1 Tuner + 1+ non-Tuner monsters\nYou can discard any number of cards to the GY, then target the same number of cards your opponent controls; return those cards to the hand. You can only use this effect of \"Brionac, Dragon of the Ice Barrier\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\n자신의 패를 임의의 매수 묘지에 버리고 발동한다. 그 후, 필드 위에 존재하는 카드를, 묘지로 보낸 매수만큼 주인의 패로 되돌린다.",
+          "postErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\t\n이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 패를 임의의 매수 묘지로 버리고, 버린 수만큼 상대 필드의 카드를 대상으로 하여 발동할 수 있다. 그 카드를 패로 되돌린다."
+        }
+      }
+    },
+    {
+      "id": 70583986,
+      "errataDate": "2020.11.21",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "调整＋调整以外的水属性怪兽1只以上\n1回合1次，可以选择自己场上表侧表示存在的卡任意数量回到持有者手卡。这张卡的攻击力直到结束阶段时上升这个效果回到手卡的卡数量×500的数值。",
+          "postErrata": "调整＋调整以外的水属性怪兽1只以上\n这个卡名的效果1回合只能使用1次。\n①：以这张卡以外的自己场上的表侧表示的卡任意数量为对象才能发动。那些自己的表侧表示的卡回到持有者手卡。这张卡的攻击力直到回合结束时上升这个效果回到手卡的卡数量×500。"
+        },
+        "ja-JP": {
+          "preErrata": "チューナー＋チューナー以外の水属性モンスター１体以上\n１ターンに１度、自分フィールド上に表側表示で存在するカードを任意の枚数手札に戻すことができる。\nこのカードの攻撃力はこのターンのエンドフェイズ時まで、この効果で手札に戻したカードの枚数×５００ポイントアップする。",
+          "postErrata": "チューナー＋チューナー以外の水属性モンスター１体以上\t\nこのカード名の効果は１ターンに１度しか使用できない。\n①：自分フィールドの他の表側表示カードを任意の数だけ対象として発動できる。\nその自分の表側表示カードを手札に戻す。\nこのカードの攻撃力はターン終了時まで、この効果で手札に戻ったカードの数×５００アップする。"
+        },
+        "en-US": {
+          "preErrata": "1 Tuner + 1+ non-Tuner WATER monsters\nOnce per turn: You can target any number of face-up cards you control; return those targets to the hand, and if you do, this card gains 500 ATK for each card returned to the hand by this effect, until the End Phase of this turn.",
+          "postErrata": "1 Tuner + 1+ non-Tuner WATER monsters\nYou can target any number of other face-up cards you control; return those targets to the hand, then, this card gains 500 ATK for each card returned to the hand by this effect, until the end of this turn. You can only use this effect of \"Dewloren, Tiger King of the Ice Barrier\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "튜너 ＋ 튜너 이외의 물 속성 몬스터 1장 이상\n1턴에 1번, 자신 필드 위에 앞면 표시로 존재하는 카드를 임의의 매수 패로 되돌릴 수 있다. 이 카드의 공격력은 이 턴의 엔드 페이즈시까지, 이 효과로 패로 되돌린 카드의 매수 × 500 포인트 올린다.",
+          "postErrata": "튜너 ＋ 튜너 이외의 물 속성 몬스터 1장 이상\t\n이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 자신 필드의 다른 앞면 표시 카드를 임의의 수만큼 대상으로 하고 발동할 수 있다. 그 자신의 앞면 표시의 카드를 패로 되돌린다. 이 카드의 공격력은 턴 종료시까지, 이 효과로 패로 되돌아간 카드의 수 × 500 올린다."
+        }
+      }
+    },
+    {
+      "id": 77565204,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "把自己的额外卡组1只融合怪兽给双方确认，把决定的融合素材怪兽从自己卡组送去墓地。发动后第2次的自己的准备阶段时，把确认的1只融合怪兽当作融合召唤从额外卡组特殊召唤。这张卡从场上离开时，那只怪兽破坏。那只怪兽破坏时这张卡破坏。",
+          "postErrata": "①：这张卡的发动后第1次的自己准备阶段发动。自己的额外卡组1只融合怪兽给双方确认，那只怪兽决定的融合素材怪兽从自己卡组送去墓地。\n②：这张卡的发动后第2次的自己准备阶段发动。把1只和这张卡的①的效果确认的怪兽同名的融合怪兽从额外卡组融合召唤。这张卡从场上离开时那只怪兽破坏。那只怪兽破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "自分のエクストラデッキの融合モンスター１体をお互いに確認し、決められた融合素材モンスターを自分のデッキから墓地へ送る。\n発動後２回目の自分のスタンバイフェイズ時に、確認した融合モンスター１体を融合召喚扱いとしてエクストラデッキから特殊召喚する。\nこのカードがフィールド上から離れた時、そのモンスターを破壊する。\nそのモンスターが破壊された時このカードを破壊する。",
+          "postErrata": "①：このカードの発動後１回目の自分スタンバイフェイズに発動する。\nＥＸデッキの融合モンスター１体を相手に見せ、そのモンスターによって決められた融合素材モンスターをデッキから墓地へ送る。\n②：このカードの発動後２回目の自分スタンバイフェイズに発動する。\nこのカードの①の効果で見せたモンスターと同名の融合モンスター１体を融合召喚する。\nこのカードがフィールドから離れる時にそのモンスターは破壊される。\nそのモンスターが破壊される時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "Show 1 Fusion Monster in your Extra Deck and send the Fusion Materials listed on it from your Main Deck to the GY. During your 2nd Standby Phase after this card's activation, Special Summon that Fusion Monster from your Extra Deck (this is treated as a Fusion Summon). When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.",
+          "postErrata": "During your 1st Standby Phase after this card's activation: Show 1 Fusion Monster in your Extra Deck and send the Fusion Materials listed on it from your Main Deck to the GY. During your 2nd Standby Phase after this card's activation: Fusion Summon 1 Fusion Monster from your Extra Deck with the same name as the monster you showed, and target it with this card. When this card leaves the field, destroy that target. When that target is destroyed, destroy this card."
+        },
+        "ko-KR": {
+          "preErrata": "자신의 엑스트라 덱의 융합 몬스터 1장을 서로 확인하고, 정해진 융합 소재 몬스터를 자신의 덱에서 묘지로 보낸다. 발동 후 2번째의 자신의 스탠바이 페이즈시에, 확인한 융합 몬스터 1장을 융합 소환 취급으로 엑스트라 덱에서 특수 소환한다. 이 카드가 필드 위에서 벗어났을 때, 그 몬스터를 파괴한다. 그 몬스터가 파괴되었을 때 이 카드를 파괴한다.",
+          "postErrata": "①: 이 카드의 발동 후 1번째의 자신 스탠바이 페이즈에 발동한다. 자신의 엑스트라 덱의 융합 몬스터 1장을 서로 확인하고, 그 몬스터에 기재된 융합 소재 몬스터를 자신의 덱에서 묘지로 보낸다.\n②: 이 카드의 발동 후 2번째의 자신 스탠바이 페이즈에 발동한다. 이 카드의 ①의 효과로 확인한 몬스터와 같은 이름의 융합 몬스터 1장을 엑스트라 덱에서 융합 소환한다. 이 카드가 필드에서 벗어났을 때에 그 몬스터는 파괴된다. 그 몬스터가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 88264978,
+      "errataDate": "2020.03.27",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "①：这张卡可以把自己场上1只表侧表示的龙族怪兽除外，从手卡特殊召唤。\n②：1回合1次，自己主要阶段才能发动。从自己的手卡·墓地选「真红眼暗钢龙」以外的1只龙族怪兽特殊召唤。",
+          "postErrata": "这个卡名的作为①的方法的特殊召唤1回合只能有1次，作为②的效果1回合只能使用1次。\n①：这张卡可以把自己场上1只表侧表示的龙族怪兽除外，从手卡特殊召唤。\n②：自己主要阶段才能发动。从自己的手卡·墓地选「真红眼暗钢龙」以外的1只龙族怪兽特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは自分フィールド上に表側表示で存在するドラゴン族モンスター１体をゲームから除外し、手札から特殊召喚できる。\n１ターンに１度、自分のメインフェイズ時に手札または自分の墓地から「レッドアイズ・ダークネスメタルドラゴン」以外のドラゴン族モンスター１体を特殊召喚できる。",
+          "postErrata": "このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果は１ターンに１度しか使用できない。\n①：このカードは自分フィールドの表側表示のドラゴン族モンスター１体を除外し、手札から特殊召喚できる。\n②：自分メインフェイズに発動できる。\n自分の手札・墓地から「レッドアイズ・ダークネスメタルドラゴン」以外のドラゴン族モンスター１体を特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "You can Special Summon this card (from your hand) by banishing 1 face-up Dragon monster you control. Once per turn, during your Main Phase: You can Special Summon 1 Dragon monster from your hand or GY, except \"Red-Eyes Darkness Metal Dragon\".",
+          "postErrata": "You can Special Summon this card (from your hand) by banishing 1 face-up Dragon monster you control. You can only Special Summon \"Red-Eyes Darkness Metal Dragon\" once per turn this way. During your Main Phase: You can Special Summon 1 Dragon monster from your hand or GY, except \"Red-Eyes Darkness Metal Dragon\". You can only use this effect of \"Red-Eyes Darkness Metal Dragon\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 자신 필드 위에 앞면 표시로 존재하는 드래곤족 몬스터 1장을 게임에서 제외하고, 패에서 특수 소환할 수 있다. 1턴에 1번, 자신의 메인 페이즈시에 패 또는 자신의 묘지에서 \"붉은 눈의 암흑 메탈 드래곤\" 이외의 드래곤족 몬스터 1장을 특수 소환할 수 있다.",
+          "postErrata": "이 카드명의, ①의 방법에 의한 특수 소환은 1턴에 1번밖에 할 수 없으며, ②의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드는 자신 필드의 앞면 표시 드래곤족 몬스터 1장을 제외하고, 패에서 특수 소환할 수 있다.\n②: 자신 메인 페이즈에 발동할 수 있다. 자신의 패 / 묘지에서 \"붉은 눈의 암흑 메탈 드래곤\" 이외의 드래곤족 몬스터 1장을 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 95727991,
+      "errataDate": "2014.03.08",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "把自己场上存在的1只怪兽解放发动。给与对方基本分解放的怪兽的攻击力一半数值的伤害。",
+          "postErrata": "1回合1次，把自己场上1只怪兽解放才能发动。给与对方基本分解放的怪兽的攻击力一半数值的伤害。"
+        },
+        "ja-JP": {
+          "preErrata": "自分フィールド上に存在するモンスター１体をリリースして発動する。\nリリースしたモンスターの攻撃力の半分のダメージを相手ライフに与える。",
+          "postErrata": "①：１ターンに１度、自分フィールドのモンスター１体をリリースして発動できる。\nリリースしたモンスターの攻撃力の半分のダメージを相手に与える。"
+        },
+        "en-US": {
+          "preErrata": "You can Tribute 1 monster you control; inflict damage to your opponent equal to half the Tributed monster's ATK on the field.",
+          "postErrata": "Once per turn: You can Tribute 1 monster; inflict damage to your opponent equal to half the Tributed monster's ATK on the field."
+        },
+        "ko-KR": {
+          "preErrata": "자신 필드 위에 존재하는 몬스터 1장을 릴리스하고 발동한다. 릴리스한 몬스터의 공격력의 절반의 데미지를 상대 라이프에 준다.",
+          "postErrata": "①: 1턴에 1번, 자신 필드의 몬스터 1장을 릴리스하고 발동할 수 있다. 릴리스한 몬스터의 공격력의 절반의 데미지를 상대에게 준다."
+        }
+      }
+    },
+    {
+      "id": 43586926,
+      "errataDate": "2014.04.19",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上存在的这张卡被破坏送去墓地的结束阶段时，这张卡从墓地特殊召唤。这个效果特殊召唤的这张卡的攻击力·守备力变成1000。「多尔·多拉」的效果在决斗中只能使用1次。",
+          "postErrata": "这个卡名的效果在决斗中只能使用1次。\n①：场上的这张卡被破坏送去墓地的回合的结束阶段才能发动。这张卡从墓地特殊召唤。这个效果特殊召唤的这张卡的攻击力·守备力变成1000。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上に存在するこのカードが破壊され墓地へ送られたターンのエンドフェイズ時、このカードを墓地から特殊召喚する。\nこの効果で特殊召喚したこのカードの攻撃力・守備力は１０００になる。\n「ドル・ドラ」の効果はデュエル中に１度しか使用できない。",
+          "postErrata": "このカード名の効果はデュエル中に１度しか使用できない。\n①：フィールドのこのカードが破壊され墓地へ送られたターンのエンドフェイズに発動できる。\nこのカードを特殊召喚する。\nこの効果で特殊召喚したこのカードの攻撃力・守備力は１０００になる。"
+        },
+        "en-US": {
+          "preErrata": "During the End Phase of the turn this card on the field was destroyed and sent to the GY: Special Summon this card from the GY, and its ATK/DEF become 1000. You can only use this effect of \"Twin-Headed Behemoth\" once per Duel.",
+          "postErrata": "During the End Phase, if this card is in the GY because it was destroyed on the field and sent there this turn: You can Special Summon this card, but its ATK/DEF become 1000. You can only use this effect of \"Twin-Headed Behemoth\" once per Duel."
+        },
+        "ko-KR": {
+          "preErrata": "필드 위에 존재하는 이 카드가 파괴되어 묘지로 보내진 턴의 엔드 페이즈시, 이 카드를 묘지에서 특수 소환한다. 이 효과로 특수 소환한 이 카드의 공격력 / 수비력은 1000 이 된다. \"돌도라\"의 효과는 듀얼 중에 1번밖에 사용할 수 없다.",
+          "postErrata": "이 카드명의 효과는 듀얼 중에 1번밖에 사용할 수 없다.\n①: 필드의 이 카드가 파괴되어 묘지로 보내진 턴의 엔드 페이즈에 발동할 수 있다.\n이 카드를 특수 소환한다.\n이 효과로 특수 소환한 이 카드의 공격력 / 수비력은 1000 이 된다."
+        }
+      }
+    },
+    {
+      "id": 7391448,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "调整＋调整以外的怪兽1只以上\n这张卡战斗破坏对方怪兽送去墓地时，可以把那只怪兽在自己场上表侧守备表示特殊召唤。",
+          "postErrata": "地属性调整＋调整以外的怪兽1只以上\n①：这张卡战斗破坏对方怪兽送去墓地时才能发动。那只怪兽在自己场上守备表示特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "チューナー＋チューナー以外のモンスター１体以上\nこのカードが戦闘によって相手モンスターを破壊し墓地へ送った時、そのモンスターを自分フィールド上に表側守備表示で特殊召喚する事ができる。",
+          "postErrata": "地属性チューナー＋チューナー以外のモンスター１体以上\t\n①：このカードが戦闘で相手モンスターを破壊し墓地へ送った時に発動できる。\nそのモンスターを自分フィールドに守備表示で特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "1 Tuner + 1+ non-Tuner monsters\nWhen this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon that monster to your field in face-up Defense Position.",
+          "postErrata": "1 EARTH Tuner + 1+ non-Tuner monsters\nWhen this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon that monster to your field in Defense Position."
+        },
+        "ko-KR": {
+          "preErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\n이 카드가 전투에 의해서 상대 몬스터를 파괴하고 묘지로 보냈을 때, 그 몬스터를 자신 필드 위에 앞면 수비 표시로 특수 소환할 수 있다.",
+          "postErrata": "땅 속성 튜너 ＋ 튜너 이외의 몬스터 1장 이상\t\n①: 이 카드가 전투로 상대 몬스터를 파괴하고 묘지로 보냈을 때에 발동할 수 있다. 그 몬스터를 자신 필드에 수비 표시로 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 8131171,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "自己的准备阶段时这张卡在墓地存在的场合，可以让这张卡回到手卡。",
+          "postErrata": "「杀人蛇」的效果1回合只能使用1次。\n①：这张卡在墓地存在的场合，自己准备阶段才能发动。这张卡回到手卡。下次的对方结束阶段选自己墓地1只「杀人蛇」除外。"
+        },
+        "ja-JP": {
+          "preErrata": "自分のスタンバイフェイズ時にこのカードが墓地に存在している場合、このカードを手札に戻す事ができる。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：このカードが墓地に存在する場合、自分スタンバイフェイズに発動できる。\nこのカードを手札に戻す。\n次の相手エンドフェイズに、自分の墓地から「キラー・スネーク」１体を除外する。"
+        },
+        "en-US": {
+          "preErrata": "During your Standby Phase, if this card is in your GY: You can return this card to your hand.",
+          "postErrata": "During your Standby Phase, if this card is in your GY: You can return it to your hand, also banish 1 \"Sinister Serpent\" from your GY during your opponent's next End Phase. You can only use this effect of \"Sinister Serpent\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "자신의 스탠바이 페이즈시에 이 카드가 묘지에 존재하고 있을 경우, 이 카드를 패로 되돌릴 수 있다.",
+          "postErrata": "\"킬러 스네이크\"의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드가 묘지에 존재할 경우, 자신 스탠바이 페이즈에 발동할 수 있다. 이 카드를 패로 되돌린다. 다음 상대 엔드 페이즈에 자신 묘지의 \"킬러 스네이크\" 1장을 골라 제외한다."
+        }
+      }
+    },
+    {
+      "id": 14878871,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "可以把自己场上表侧表示的这张卡送去墓地，从卡组特殊召唤2只3星以下的兽族怪兽到场上。这个方法特殊召唤的怪兽在结束阶段时破坏。",
+          "postErrata": "这个卡名的效果1回合只能使用1次。\n①：把场上的这张卡送去墓地才能发动。从卡组把2只3星以下的兽族怪兽特殊召唤。这个效果特殊召唤的怪兽的效果无效化，结束阶段破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "自分フィールド上に表側表示で存在するこのカードを墓地に送る事で、デッキからレベル３以下の獣族モンスター２体をフィールド上に特殊召喚する。\nこの方法で特殊召喚されたモンスターはエンドフェイズ時に破壊される。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：フィールドのこのカードを墓地へ送って発動できる。\nデッキからレベル３以下の獣族モンスター２体を特殊召喚する。\nこの効果で特殊召喚したモンスターの効果は無効化され、エンドフェイズに破壊される。"
+        },
+        "en-US": {
+          "preErrata": "You can send this face-up card you control to the GY; Special Summon 2 Level 3 or lower Beast monsters from your Deck to the field. The monsters Special Summoned by this effect are destroyed during the End Phase.",
+          "postErrata": "You can send this card to the GY; Special Summon 2 Level 3 or lower Beast monsters from your Deck, but their effects are negated, also they are destroyed during the End Phase. You can only use this effect of \"Rescue Cat\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "자신 필드 위에 앞면 표시로 존재하는 이 카드를 묘지로 보내는 것으로, 덱에서 레벨 3 이하의 야수족 몬스터 2장을 필드 위에 특수 소환한다. 이 방법으로 특수 소환된 몬스터는 엔드 페이즈시에 파괴된다.",
+          "postErrata": "이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 필드의 이 카드를 묘지로 보내고 발동할 수 있다. 덱에서 레벨 3 이하의 야수족 몬스터 2장을 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화되고, 엔드 페이즈에 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 17484499,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "自己的墓地是15张卡以上时，支付1000基本分发动。双方把自己的墓地和自己的卡组的卡全部交换。那时，墓地的卡洗切后才放置到卡组区域。",
+          "postErrata": "这个卡名的卡在决斗中只能发动1张。\n①：双方墓地的卡各自是15张以上的场合支付1000基本分才能发动。双方玩家各自把自己的卡组和墓地的卡全部交换，那之后卡组洗切。"
+        },
+        "ja-JP": {
+          "preErrata": "自分の墓地にカードが１５枚以上ある時、１０００ライフを払い発動。\nお互いに自分の墓地と自分のデッキのカードを全て入れ替える。\nその際、墓地のカードはシャッフルしてデッキゾーンにセットする。",
+          "postErrata": "このカード名のカードはデュエル中に１枚しか発動できない。\n①：お互いの墓地のカードがそれぞれ１５枚以上の場合、１０００ＬＰを払って発動できる。\nお互いは、それぞれ自身のデッキと墓地のカードを全て入れ替える（デッキに入れられないカードはＥＸデッキに加える）。\nその後、お互いにデッキをシャッフルする。"
+        },
+        "en-US": {
+          "preErrata": "If you have 15 or more cards in your GY: Pay 1000 LP; both players swap the cards in their GY with the cards in their Deck, then shuffle the cards from their GY and place them in the Deck Zone.",
+          "postErrata": "If both players have 15 or more cards in their GYs: Pay 1000 LP; each player swaps the cards in their GY with the cards in their Deck, then shuffles their Deck. You can only activate 1 \"Exchange of the Spirit\" per Duel."
+        },
+        "ko-KR": {
+          "preErrata": "자신의 묘지에 카드가 15장 이상 있을 때, 1000 라이프를 지불하고 발동. 서로 자신의 묘지와 자신의 덱의 카드를 전부 맞바꾼다. 이때, 묘지의 카드는 셔플하고 덱 존에 세트한다.",
+          "postErrata": "이 카드명의 카드는 듀얼 중에 1장밖에 발동할 수 없다.\n①: 서로 묘지의 카드가 각각 15장 이상일 경우에 1000 LP를 지불하고 발동할 수 있다. 양쪽 플레이어는, 각각 자신의 덱과 묘지의 카드를 전부 맞바꾸고, 그 후 덱을 셔플한다."
+        }
+      }
+    },
+    {
+      "id": 21593977,
+      "errataDate": "2020.04.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡送去墓地的回合，这张卡的持有者可以从手卡把陷阱卡发动。",
+          "postErrata": "这个卡名的效果1回合只能使用1次。\n①：这张卡从怪兽区域送去墓地的场合才能发动。这个回合只有1次，自己可以把陷阱卡从手卡发动。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが墓地へ送られたターン、このカードの持ち主は手札から罠カードを発動する事ができる。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：このカードがモンスターゾーンから墓地へ送られた場合に発動できる。\nこのターンに１度だけ、自分は罠カードを手札から発動できる。"
+        },
+        "en-US": {
+          "preErrata": "During the turn this card was sent to the GY, the owner of this card can activate Trap Cards from their hand.",
+          "postErrata": "If this card is sent from the Monster Zone to the GY: You can activate 1 Trap Card from your hand this turn. You can only use this effect of \"Makyura the Destructor\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 묘지로 보내진 턴, 이 카드의 주인은 패에서 함정 카드를 발동할 수 있다.",
+          "postErrata": "이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드가 몬스터 존에서 묘지로 보내졌을 경우에 발동할 수 있다. 이 턴에 1번만, 자신은 함정 카드를 패에서 발동할 수 있다."
+        }
+      }
+    },
+    {
+      "id": 29762407,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡的控制者可以把陷阱卡在盖放的回合发动。此外，可以把自己场上的这张卡和「圣兽 塞勒凯特」送去墓地，从手卡·卡组·融合卡组选1张怪兽卡特殊召唤。",
+          "postErrata": "这个卡名的①②的效果1回合各能使用1次。\n①：自己可以把1张陷阱卡在盖放的回合发动。\n②：把自己场上的表侧表示的1只「圣兽 塞勒凯特」和这张卡送去墓地才能发动。手卡·卡组1只怪兽或者额外卡组1只融合怪兽特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードのコントローラーは、罠カードをセットしたターンでも発動できる。\nまた、自分のフィールド上のこのカードと「聖獣セルケト」を墓地へ送る事で、手札・デッキ・融合デッキからモンスターカードを１枚選択し、特殊召喚できる。",
+          "postErrata": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分は罠カード１枚をセットしたターンに発動できる。\n②：自分フィールドの表側表示の「聖獣セルケト」１体とこのカードを墓地へ送って発動できる。\n手札・デッキのモンスター１体またはＥＸデッキの融合モンスター１体を特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "The controller of this card can activate Trap Cards the turn they are Set. You can send this card and 1 \"Mystical Beast of Serket\" you control to the GY; Special Summon 1 monster from your hand, Deck, or Fusion Deck.",
+          "postErrata": "You can activate 1 Trap Card the turn it was Set. You can send 1 \"Mystical Beast of Serket\" in your Monster Zone and this card you control to the GY; Special Summon 1 monster from your hand or Deck, or 1 Fusion Monster from your Extra Deck. You can only use each effect of \"Temple of the Kings\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드의 컨트롤러는, 함정 카드를 세트한 턴에도 발동할 수 있다. 또한, 자신의 필드 위의 이 카드와 \"신성한 몬스터 셀케트\"를 묘지로 보내는 것으로, 패 / 덱 / 융합 덱에서 몬스터 카드를 1장 선택하고, 특수 소환할 수 있다.",
+          "postErrata": "\"왕가의 신전\"의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.\n①: 자신은 함정 카드 1장을 세트한 턴에 발동할 수 있다.\n②: 자신 필드의 앞면 표시의 \"신성한 몬스터 셀케트\" 1장과 이 카드를 묘지로 보내고 이 효과를 발동할 수 있다. 패 / 덱의 몬스터 1장 또는 엑스트라 덱의 융합 몬스터 1장을 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 32646477,
+      "errataDate": "2014.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "调整＋调整以外的怪兽1只以上\n把自己场上1只怪兽解放才能发动。给与对方基本分解放的怪兽的等级×200的数值的伤害。",
+          "postErrata": "调整＋调整以外的怪兽1只以上\n「暗黑俯冲轰炸机」的效果1回合只能使用1次。\n①：自己主要阶段1把自己场上1只怪兽解放才能发动。给与对方解放的怪兽的等级×200伤害。"
+        },
+        "ja-JP": {
+          "preErrata": "チューナー＋チューナー以外のモンスター１体以上\n自分フィールド上に存在するモンスター１体をリリースして発動する。\nリリースしたモンスターのレベル×２００ポイントダメージを相手ライフに与える。",
+          "postErrata": "チューナー＋チューナー以外のモンスター１体以上\t\nこのカード名の効果は１ターンに１度しか使用できない。\n①：自分メインフェイズ１に、自分フィールドのモンスター１体をリリースして発動できる。\nリリースしたモンスターのレベル×２００ダメージを相手に与える。"
+        },
+        "en-US": {
+          "preErrata": "1 Tuner + 1 or more non-Tuner monsters\nYou can Tribute 1 monster you control; inflict damage to your opponent equal to the Tributed monster's Level on the field x 200.",
+          "postErrata": "1 Tuner + 1 or more non-Tuner monsters\nDuring your Main Phase 1: You can Tribute 1 monster; inflict damage to your opponent equal to the Tributed monster's Level on the field x 200. You can only use this effect of \"Dark Strike Fighter\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\n자신 필드 위에 존재하는 몬스터 1장을 릴리스하고 발동한다. 릴리스한 몬스터의 레벨 × 200 포인트 데미지를 상대 라이프에 준다.",
+          "postErrata": "튜너 ＋ 튜너 이외의 몬스터 1장 이상\t\n이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 자신 메인 페이즈 1 에, 자신 필드의 몬스터 1장을 릴리스하고 발동할 수 있다. 릴리스한 몬스터의 레벨 × 200 데미지를 상대에게 준다."
+        }
+      }
+    },
+    {
+      "id": 40737112,
+      "errataDate": "2015.04.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡召唤·特殊召唤成功时，可以从自己墓地选择1张魔法卡加入手卡。这张卡战斗破坏的怪兽不去墓地从游戏中除外。这张卡从场上离开的场合，从游戏中除外。",
+          "postErrata": "这个卡名的①的效果1回合只能使用1次。\n①：这张卡召唤·特殊召唤成功的回合的结束阶段，以自己墓地1张魔法卡为对象才能发动。那张卡加入手卡。\n②：这张卡战斗破坏对方怪兽的伤害计算后发动。那只对方怪兽除外。\n③：表侧表示的这张卡从场上离开的场合除外。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが召喚・特殊召喚に成功した時、自分の墓地から魔法カード１枚を選択して手札に加える事ができる。\nこのカードが戦闘によって破壊したモンスターは墓地へは行かずゲームから除外される。\nこのカードがフィールド上から離れた場合、ゲームから除外される。",
+          "postErrata": "このカード名の①の効果は１ターンに１度しか使用できない。\n①：このカードが召喚・特殊召喚したターンのエンドフェイズに、自分の墓地の魔法カード１枚を対象として発動できる。\nそのカードを手札に加える。\n②：このカードが戦闘で相手モンスターを破壊したダメージ計算後に発動する。\nその相手モンスターを除外する。\n③：表側表示のこのカードはフィールドから離れた場合に除外される。"
+        },
+        "en-US": {
+          "preErrata": "When this card is Normal or Special Summoned: You can target 1 Spell Card in your GY; add that target to your hand. Banish any monster destroyed by battle with this card instead of sending it to the GY. If this card leaves the field, banish it.",
+          "postErrata": "During the End Phase, if this card was Normal or Special Summoned this turn: You can target 1 Spell in your GY; add it to your hand. You can only use this effect of \"Dark Magician of Chaos\" once per turn. If this card destroys an opponent's monster by battle, after damage calculation: Banish that opponent's monster. If this face-up card would leave the field, banish it instead."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 일반 소환 / 특수 소환에 성공했을 때, 자신의 묘지에서 마법 카드 1장을 선택하고 패에 넣을 수 있다. 이 카드가 전투에 의해서 파괴한 몬스터는 묘지로는 가지 않고 게임에서 제외된다. 이 카드가 필드 위에서 벗어났을 경우, 게임에서 제외된다.",
+          "postErrata": "이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드가 일반 소환 / 특수 소환에 성공한 턴의 엔드 페이즈에, 자신 묘지의 마법 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 패에 넣는다.\n②: 이 카드가 전투로 상대 몬스터를 파괴한 데미지 계산 후에 발동한다. 그 상대 몬스터를 제외한다.\n③: 앞면 표시의 이 카드는 필드에서 벗어났을 경우에 제외된다."
+        }
+      }
+    },
+    {
+      "id": 56570271,
+      "errataDate": "2018.03.23",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡从墓地的特殊召唤成功时，从自己卡组抽2张卡。",
+          "postErrata": "这个卡名的效果在决斗中只能使用1次，这张卡在送去墓地的那个回合不能从墓地特殊召唤。\n①：这张卡从墓地的特殊召唤成功的场合才能发动。自己从卡组抽2张。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが墓地からの特殊召喚に成功した時、自分のデッキからカードを２枚ドローする。",
+          "postErrata": "このカード名の効果はデュエル中に１度しか使用できない。\nこのカードは墓地へ送られたターンには墓地から特殊召喚できない。\n①：このカードが墓地から特殊召喚した場合に発動できる。\n自分は２枚ドローする。"
+        },
+        "en-US": {
+          "preErrata": "When this card is Special Summoned from the GY: Draw 2 cards.",
+          "postErrata": "Cannot be Special Summoned from the GY the turn this card was sent to the GY. If this card is Special Summoned from the GY: You can draw 2 cards. You can only use this effect of \"Destiny HERO - Disk Commander\" once per Duel."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 묘지에서의 특수 소환에 성공했을 때, 자신의 덱에서 카드를 2장 드로우한다.",
+          "postErrata": "이 카드명의 효과는 듀얼 중에 1번밖에 사용할 수 없다.\n이 카드는 묘지로 보내진 턴에는 묘지에서의 특수 소환은 할 수 없다.\n①: 이 카드가 묘지에서의 특수 소환에 성공했을 경우에 발동할 수 있다. 자신은 덱에서 2장 드로우한다."
+        }
+      }
+    },
+    {
+      "id": 57728570,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "把自己场上1只攻击力1000以下的暗属性怪兽解放才能发动。对方场上的怪兽，对方手卡，用对方回合计算的3回合内对方抽到的卡全部确认，攻击力1500以上的怪兽破坏。",
+          "postErrata": "①：把自己场上1只攻击力1000以下的暗属性怪兽解放才能发动。对方场上的怪兽以及对方手卡全部确认，那之内的攻击力1500以上的怪兽全部破坏。那之后，对方可以从卡组选最多3只攻击力1500以上的怪兽破坏。这张卡的发动后，直到下个回合的结束时对方受到的全部伤害变成0。"
+        },
+        "ja-JP": {
+          "preErrata": "自分フィールド上の攻撃力１０００以下の闇属性モンスター１体をリリースして発動できる。\n相手フィールド上のモンスター、相手の手札、相手のターンで数えて３ターンの間に相手がドローしたカードを全て確認し、攻撃力１５００以上のモンスターを破壊する。",
+          "postErrata": "①：自分フィールドの攻撃力１０００以下の闇属性モンスター１体をリリースして発動できる。\n相手フィールドのモンスター及び相手の手札を全て確認し、その内の攻撃力１５００以上のモンスターを全て破壊する。\nその後、相手はデッキから攻撃力１５００以上のモンスターを３体まで破壊できる。\nこのカードの発動後、次のターンの終了時まで相手が受ける全てのダメージは０になる。"
+        },
+        "en-US": {
+          "preErrata": "Tribute 1 DARK monster you control with 1000 or less ATK; check all monsters your opponent controls, your opponent's hand, and all cards they draw (until the end of your opponent's 3rd turn after this card's activation), and destroy all monsters with 1500 or more ATK.",
+          "postErrata": "Tribute 1 DARK monster with 1000 or less ATK; your opponent takes no damage until the end of the next turn after this card resolves, also, you look at your opponent's hand and all monsters they control, and if you do, destroy the monsters among them with 1500 or more ATK, then your opponent can destroy up to 3 monsters with 1500 or more ATK in their Deck."
+        },
+        "ko-KR": {
+          "preErrata": "자신 필드 위의 공격력 1000 이하의 어둠 속성 몬스터 1장을 릴리스하고 발동할 수 있다. 상대 필드 위의 몬스터, 상대의 패, 상대 턴으로 세어 3턴 동안 상대가 드로우한 카드를 전부 확인하고, 공격력 1500 이상의 몬스터를 파괴한다.",
+          "postErrata": "①: 자신 필드의 공격력 1000 이하의 어둠 속성 몬스터 1장을 릴리스하고 발동할 수 있다. 상대 필드의 몬스터 및 상대의 패를 전부 확인하고, 그 중의 공격력 1500 이상의 몬스터를 전부 파괴한다. 그 후, 상대는 덱에서 공격력 1500 이상의 몬스터를 3장까지 고르고 파괴할 수 있다. 이 카드의 발동 후, 다음 턴의 종료시까지 상대가 받는 모든 데미지는 0 이 된다."
+        }
+      }
+    },
+    {
+      "id": 61740673,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "只要这张卡在场上存在，场上的魔法卡的效果无效。这张卡的控制者在每次自己的准备阶段支付700基本分。或者不支付700基本分让这张卡破坏。",
+          "postErrata": "这张卡的控制者在每次双方的准备阶段支付700基本分。不能支付700基本分的场合这张卡破坏。\n①：只要这张卡在魔法与陷阱区域存在，场上的全部魔法卡的效果无效化。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードがフィールド上に存在する限り、フィールド上の魔法カードの効果を無効にする。\nこのカードのコントローラーは自分のスタンバイフェイズ毎に７００ライフポイントを払う。\nまたは、７００ライフポイント払わずにこのカードを破壊する。",
+          "postErrata": "このカードのコントローラーはお互いのスタンバイフェイズ毎に７００ＬＰを払う（払えない場合、このカードを破壊する）。\n①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの全ての魔法カードの効果は無効化される。"
+        },
+        "en-US": {
+          "preErrata": "As long as this card remains on the field, negate all Spell effects on the field. During each of your Standby Phases, pay 700 LP or destroy this card.",
+          "postErrata": "Negate all Spell effects on the field. Once per turn, during the Standby Phase, you must pay 700 LP (this is not optional), or this card is destroyed."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 필드 위에 존재하는 한, 필드 위의 마법 카드의 효과를 무효로 한다. 이 카드의 컨트롤러는 자신의 스탠바이 페이즈마다 700 라이프 포인트를 지불한다. 또는, 700 라이프 포인트를 지불하지 않고 이 카드를 파괴한다.",
+          "postErrata": "이 카드의 컨트롤러는 서로의 스탠바이 페이즈마다 700 LP를 지불한다.\n700 LP 지불할 수 없을 경우 이 카드를 파괴한다.\n①: 이 카드가 마법 & 함정 존에 존재하는 한, 필드의 모든 마법 카드의 효과는 무효화된다."
+        }
+      }
+    },
+    {
+      "id": 78010363,
+      "errataDate": "2017.03.24",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡从场上送去墓地时，从自己卡组把1只守备力1500以下的怪兽加入手卡。",
+          "postErrata": "这个卡名的效果1回合只能使用1次。\n①：这张卡从场上送去墓地的场合发动。从卡组把1只守备力1500以下的怪兽加入手卡。这个回合，自己不能把这个效果加入手卡的卡以及那些同名卡的效果发动。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードがフィールド上から墓地へ送られた時、\n自分のデッキから守備力１５００以下のモンスター１体を手札に加える。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：このカードがフィールドから墓地へ送られた場合に発動する。\nデッキから守備力１５００以下のモンスター１体を手札に加える。\nこのターン、自分はこの効果で手札に加えたカード及びその同名カードの効果を発動できない。"
+        },
+        "en-US": {
+          "preErrata": "When this card is sent from the field to the GY: Add 1 monster with 1500 or less DEF from your Deck to your hand.",
+          "postErrata": "If this card is sent from the field to the GY: Add 1 monster with 1500 or less DEF from your Deck to your hand, but you cannot activate cards, or the effects of cards, with that name for the rest of this turn. You can only use this effect of \"Witch of the Black Forest\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 필드 위에서 묘지로 보내졌을 때, 자신의 덱에서 수비력 1500 이하의 몬스터 1장을 패에 넣는다.",
+          "postErrata": "이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 이 카드가 필드에서 묘지로 보내졌을 경우에 발동한다. 덱에서 수비력 1500 이하의 몬스터 1장을 패에 넣는다. 이 턴에, 자신은 이 효과로 패에 넣은 카드 및 그와 같은 이름의 카드의 효과를 발동할 수 없다."
+        }
+      }
+    },
+    {
+      "id": 82301904,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。将自己墓地的光属性和暗属性怪兽各1只从游戏中除外特殊召唤。可以支付1000基本分，双方的手卡及场上存在的卡全部送去墓地。以此效果送去墓地的卡每有1张，给与对方基本分300分伤害。",
+          "postErrata": "这张卡不能通常召唤。从自己墓地把光属性和暗属性的怪兽各1只除外的场合才能特殊召唤。这张卡的效果发动的回合，自己不能把其他的效果发动。\n①：1回合1次，支付1000基本分才能发动。双方的手卡·场上的卡全部送去墓地。那之后，给与对方这个效果送去对方墓地的卡数量×300伤害。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。\n自分の墓地の光属性と闇属性モンスターを１体ずつゲームから除外して特殊召喚する。\n１０００ライフポイントを払う事で、\nお互いの手札とフィールド上に存在する全てのカードを墓地に送る。\nこの効果で墓地に送ったカード１枚につき相手ライフに３００ポイントダメージを与える。",
+          "postErrata": "このカードは通常召喚できない。\n自分の墓地から光・闇属性モンスターを１体ずつ除外した場合のみ特殊召喚できる。\nこのカードの効果を発動するターン、自分は他の効果を発動できない。\n①：１ターンに１度、１０００ＬＰを払って発動できる。\nお互いの手札・フィールドのカードを全て墓地へ送る。\nその後、この効果で相手の墓地へ送ったカードの数×３００ダメージを相手に与える。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. You can pay 1000 LP; send all cards in both players' hands and on the field to the GY, then inflict 300 damage to your opponent for each card sent to the GY by this effect.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. Once per turn: You can pay 1000 LP; send as many cards in both players' hands and on the field as possible to the GY, then inflict 300 damage to your opponent for each card sent to the opponent's GY by this effect. You cannot activate other cards or effects during the turn you activate this card's effect."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다.\n자신 묘지의 빛 속성과 어둠 속성 몬스터를 1장씩 게임에서 제외하고 특수 소환한다.\n1000 라이프 포인트를 지불하는 것으로, 서로의 패와 필드 위에 존재하는 모든 카드를 묘지로 보낸다. 이 효과로 묘지로 보낸 카드 1장당 상대 라이프에 300 포인트 데미지를 준다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 묘지에서 빛 속성과 어둠 속성 몬스터를 1장씩 제외했을 경우에만 특수 소환할 수 있다.\n이 카드의 효과를 발동하는 턴에, 자신은 다른 효과를 발동할 수 없다.\n①: 1턴에 1번, 1000 LP를 지불하고 발동할 수 있다. 서로의 패 / 필드의 카드를 전부 묘지로 보낸다. 그 후, 이 효과로 상대 묘지로 보낸 카드의 수 × 300 데미지를 상대에게 준다."
+        }
+      }
+    },
+    {
+      "id": 83555666,
+      "errataDate": "2015.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上表侧表示存在的1只怪兽破坏，双方受到那个攻击力的伤害。",
+          "postErrata": "这个卡名的卡在1回合只能发动1张。\n①：对方回合，以持有对方基本分数值以下的攻击力的对方场上1只表侧表示怪兽为对象才能发动。那只表侧表示怪兽破坏，自己受到那只怪兽的原本攻击力数值的伤害。那之后，给与对方为和自己受到的伤害相同数值的伤害。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上に表側表示で存在するモンスター１体を破壊し、\nお互いにその攻撃力分のダメージを受ける。",
+          "postErrata": "このカード名のカードは１ターンに１枚しか発動できない。\n①：相手ターンに、相手ＬＰの数値以下の攻撃力を持つ相手フィールドの表側表示モンスター１体を対象として発動できる。\nその表側表示モンスターを破壊し、自分はそのモンスターの元々の攻撃力分のダメージを受ける。\nその後、自分が受けたダメージと同じ数値分のダメージを相手に与える。"
+        },
+        "en-US": {
+          "preErrata": "Target 1 face-up monster on the field; destroy that target, and if you do, both players take damage equal to its ATK.",
+          "postErrata": "During your opponent's turn: Target 1 face-up monster your opponent controls whose ATK is less than or equal to their LP; destroy that face-up monster, and if you do, take damage equal to its original ATK, then inflict damage to your opponent, equal to the damage you took. You can only activate 1 \"Ring of Destruction\" per turn."
+        },
+        "ko-KR": {
+          "preErrata": "필드 위에 앞면 표시로 존재하는 몬스터 1장을 파괴하고, 서로 그 공격력만큼의 데미지를 받는다.",
+          "postErrata": "이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다.\n①: 상대 턴에, 상대 LP의 수치 이하의 공격력을 가지는 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 앞면 표시 몬스터를 파괴하고, 자신은 그 몬스터의 원래 공격력만큼의 데미지를 받는다. 그 후, 자신이 받은 데미지와 같은 수치만큼의 데미지를 상대에게 준다."
+        }
+      }
+    },
+    {
+      "id": 87910978,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "支付800基本分才能发动。选择对方场上表侧表示存在的1只怪兽直到结束阶段时得到控制权。",
+          "postErrata": "①：支付800基本分，以对方场上1只可以通常召唤的表侧表示怪兽为对象才能发动。那只表侧表示怪兽的控制权直到结束阶段得到。"
+        },
+        "ja-JP": {
+          "preErrata": "８００ライフポイントを払い、相手フィールド上に表側表示で存在するモンスター１体を選択して発動する。\nこのターンのエンドフェイズ時まで、選択したモンスターのコントロールを得る。",
+          "postErrata": "①：８００ＬＰを払い、相手フィールドの通常召喚可能な表側表示モンスター１体を対象として発動できる。\nその表側表示モンスターのコントロールをエンドフェイズまで得る。"
+        },
+        "en-US": {
+          "preErrata": "Pay 800 LP, then target 1 face-up monster your opponent controls; take control of that target until the End Phase of this turn.",
+          "postErrata": "Pay 800 LP, then target 1 face-up monster your opponent controls that can be Normal Summoned/Set; take control of that target until the End Phase."
+        },
+        "ko-KR": {
+          "preErrata": "800 라이프 포인트를 지불하고, 상대 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 이 턴의 엔드 페이즈시까지, 선택한 몬스터의 컨트롤을 얻는다.",
+          "postErrata": "①: 800 LP를 지불하고, 상대 필드의 통상 소환 가능한 앞면 표시 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 앞면 표시 몬스터의 컨트롤을 엔드 페이즈까지 얻는다."
+        }
+      }
+    },
+    {
+      "id": 21502796,
+      "errataDate": "2017.03.25",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "反转：可以以场上存在的1张卡为对象破坏。从自己卡组上面把3张卡送去墓地。",
+          "postErrata": "①：这张卡反转的场合发动。可以选场上1张卡破坏。从自己卡组上面把3张卡送去墓地。"
+        },
+        "ja-JP": {
+          "preErrata": "リバース：フィールド上に存在するカード１枚を選択して破壊する事ができる。\n自分のデッキの上からカードを３枚墓地へ送る。",
+          "postErrata": "①：このカードがリバースした場合に発動する。\nフィールドのカード１枚を破壊できる。\n自分のデッキの上からカードを３枚墓地へ送る。"
+        },
+        "en-US": {
+          "preErrata": "FLIP: You can target 1 card on the field; destroy that target. Send the top 3 cards of your Deck to the GY.",
+          "postErrata": "FLIP: Apply these effects (simultaneously).\n●You can destroy 1 card on the field.\n●Send the top 3 cards of your Deck to the GY."
+        },
+        "ko-KR": {
+          "preErrata": "리버스: 필드 위에 존재하는 카드 1장을 선택하고 파괴할 수 있다. 자신의 덱 위에서 카드를 3장 묘지로 보낸다.",
+          "postErrata": "①: 이 카드가 리버스했을 경우에 발동한다. 필드의 카드 1장을 고르고 파괴할 수 있다. 자신의 덱 위에서 카드를 3장 묘지로 보낸다."
+        }
+      }
+    },
+    {
+      "id": 43711255,
+      "errataDate": "2018.03.10",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "宣言1个卡名发动。只要这张卡在场上存在，不能使用宣言的卡。从这张卡的效果适用前开始在场上存在的卡不适用这张卡的效果。",
+          "postErrata": "宣言1个卡名才能把这张卡发动。\n①：只要这张卡在魔法与陷阱区域存在，宣言的卡名为原本卡名的双方的卡受以下所适用（对从这个效果的适用前开始在场上存在的卡不适用）。\n●不能在场上出现。\n●不能作卡的发动以及效果的发动和适用。\n●不能通常召唤·反转召唤·特殊召唤。\n●不能作攻击以及表示形式的变更。\n●不能作为要为需要素材的特殊召唤而用的素材。"
+        },
+        "ja-JP": {
+          "preErrata": "カード名を１つ宣言して発動する。\nこのカードがフィールド上に存在する限り、\n宣言されたカードをプレイする事はできない。\nこのカードの効果が適用される前からフィールド上に存在するカードには\nこのカードの効果は適用されない。",
+          "postErrata": "カード名を１つ宣言してこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、宣言されたカード名を元々のカード名とするお互いのカードに以下を適用する（この効果の適用前からフィールドに存在するカードには適用されない）。\n●フィールドに出す事ができない。\n●カードの発動及び効果の発動と適用ができない。\n●通常召喚・反転召喚・特殊召喚できない。\n●攻撃及び表示形式の変更ができない。\n●素材を必要とする特殊召喚のための素材にできない。"
+        },
+        "en-US": {
+          "preErrata": "Activate by declaring 1 card name. While this card is on the field, cards with the declared name cannot be played. Cards that are already on the field before this card's effect is applied are not affected by this effect.",
+          "postErrata": "Activate by declaring 1 card name. Cards with that name, and their effects, cannot be used. Cards already on the field are not affected (including face-down cards)."
+        },
+        "ko-KR": {
+          "preErrata": "카드명을 1개 선언하고 발동한다. 이 카드가 필드 위에 존재하는 한, 선언된 카드를 플레이할 수 없다. 이 카드의 효과가 적용되기 전부터 필드 위에 존재하는 카드에는 이 카드의 효과는 적용되지 않는다.",
+          "postErrata": "카드명을 1개 선언하고 이 카드를 발동할 수 있다.\n①: 이 카드가 마법 & 함정 존에 존재하는 한, 선언된 카드명을 원래 카드명으로 하는 서로의 카드에 이하를 적용한다(이 효과의 적용 전부터 필드에 존재하는 카드에는 적용되지 않는다).\n● 필드에 낼 수 없다.\n● 카드의 발동 및 효과의 발동과 적용을 할 수 없다.\n● 통상 소환 / 반전 소환 / 특수 소환할 수 없다.\n● 공격 및 표시 형식의 변경을 할 수 없다.\n● 소재를 필요로 하는 특수 소환을 위한 소재로 할 수 없다."
+        }
+      }
+    },
+    {
+      "id": 25924653,
+      "errataDate": "2019.07.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡用名字带有「剑斗兽」的怪兽的效果特殊召唤成功时，可以从自己墓地选择1只名字带有「剑斗兽」的怪兽在自己场上特殊召唤。这个效果特殊召唤的怪兽的效果无效化（这张卡离场或变为里侧表示时解除无效），这张卡从场上离开时回到自己卡组。这张卡进行战斗的战斗阶段结束时，可以通过让这张卡回到卡组，从卡组把「剑斗兽 马斗」以外的1只名字带有「剑斗兽」的怪兽在自己场上特殊召唤。",
+          "postErrata": "①：这张卡用「剑斗兽」怪兽的效果特殊召唤成功时，以自己墓地1只「剑斗兽」怪兽为对象才能发动。那只怪兽效果无效特殊召唤。这张卡从场上离开时那只怪兽回到持有者卡组。\n②：这张卡进行战斗的战斗阶段结束时让这张卡回到持有者卡组才能发动。从卡组把「剑斗兽 马斗」以外的1只「剑斗兽」怪兽特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが「剣闘獣」と名のついたモンスターの効果によって特殊召喚に成功した時、\n自分の墓地から「剣闘獣」と名のついたモンスター１体を選択し、\n自分フィールド上に特殊召喚する事ができる。\nこの効果で特殊召喚したモンスターの効果は無効化され、\nこのカードがフィールド上から離れた時自分のデッキに戻す。\nこのカードが戦闘を行ったバトルフェイズ終了時にこのカードをデッキに戻す事で、\nデッキから「剣闘獣ダリウス」以外の「剣闘獣」と名のついたモンスター１体を\n自分フィールド上に特殊召喚する。",
+          "postErrata": "①：このカードが「剣闘獣」モンスターの効果で特殊召喚した時、自分の墓地の「剣闘獣」モンスター１体を対象として発動できる。\nそのモンスターを効果を無効にして特殊召喚する。\nこのカードがフィールドから離れる時にそのモンスターはデッキに戻る。\n②：このカードが戦闘を行ったバトルフェイズ終了時、このカードをデッキに戻して発動できる。\nデッキから「剣闘獣ダリウス」以外の「剣闘獣」モンスター１体を特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "When this card is Special Summoned by the effect of a \"Gladiator Beast\" monster: You can target 1 \"Gladiator Beast\" monster in your GY; Special Summon it. Its effects are negated while this card remains face-up on the field, and it is returned to your Deck when this card leaves the field. At the end of the Battle Phase, if this card attacked or was attacked: You can shuffle this card into the Deck; Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Darius\".",
+          "postErrata": "When this card is Special Summoned by the effect of a \"Gladiator Beast\" monster: You can target 1 \"Gladiator Beast\" monster in your Graveyard; Special Summon that target, but its effect(s) is negated by this card, and it is shuffled into the Deck when this card leaves the field. At the end of the Battle Phase, if this card attacked or was attacked: You can shuffle it into the Deck; Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Darius\"."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 \"검투수\"라는 이름이 붙은 몬스터의 효과에 의해서 특수 소환에 성공했을 때, 자신의 묘지에서 \"검투수\"라는 이름이 붙은 몬스터 1장을 선택하고, 자신 필드 위에 특수 소환할 수 있다. 이 효과로 특수 소환한 몬스터의 효과는 무효화되며(이 카드가 필드를 벗어나거나 뒷면 표시가 되면 무효화가 해제됨), 이 카드가 필드 위에서 벗어났을 때 자신의 덱으로 되돌린다. 이 카드가 전투를 실행한 배틀 페이즈 종료시에 이 카드를 덱으로 되돌리는 것으로, 덱에서 \"검투수 다리우스\" 이외의 \"검투수\"라는 이름이 붙은 몬스터 1장을 자신 필드 위에 특수 소환한다.",
+          "postErrata": "①: 이 카드가 \"검투수\" 몬스터의 효과로 특수 소환에 성공했을 때, 자신 묘지의 \"검투수\" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 효과를 무효로 하고 특수 소환한다. 이 카드가 필드에서 벗어났을 때에 그 몬스터는 주인의 덱으로 되돌아간다.\n②: 이 카드가 전투를 실행한 배틀 페이즈 종료시에 이 카드를 주인의 덱으로 되돌리고 발동할 수 있다. 덱에서 \"검투수 다리우스\" 이외의 \"검투수\" 몬스터 1장을 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 40044918,
+      "errataDate": "2014.06.21",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡召唤·特殊召唤成功时，可以从以下效果选择1个发动。\n●可以把最多有自己场上存在的这张卡以外的名字带有「英雄」的怪兽数量的场上存在的魔法或者陷阱卡破坏。\n●从自己卡组把1只名字带有「英雄」的怪兽加入手卡。",
+          "postErrata": "①：这张卡召唤·特殊召唤时，可以从以下效果选择1个发动。\n●把最多有自己场上的其他的「英雄」怪兽数量的场上的魔法·陷阱卡破坏。\n●从卡组把1只「英雄」怪兽加入手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが召喚・特殊召喚に成功した時、\n次の効果から１つを選択して発動する事ができる。\n●自分フィールド上に存在するこのカード以外の\n「ＨＥＲＯ」と名のついたモンスターの数まで、\nフィールド上に存在する魔法または罠カードを破壊する事ができる。\n●自分のデッキから「ＨＥＲＯ」と名のついた\nモンスター１体を手札に加える。",
+          "postErrata": "①：このカードが召喚・特殊召喚した時、以下の効果から１つを選択して発動できる。\n●自分フィールドの他の「ＨＥＲＯ」モンスターの数まで、フィールドの魔法・罠カードを破壊する。\n●デッキから「ＨＥＲＯ」モンスター１体を手札に加える。"
+        },
+        "en-US": {
+          "preErrata": "When this card is Normal or Special Summoned: You can activate 1 of these effects.\n●You can destroy Spell or Trap Cards on the field up to the number of other \"HERO\" monsters you control.\n●Add 1 \"HERO\" monster from your Deck to your hand.",
+          "postErrata": "When this card is Normal or Special Summoned: You can activate 1 of these effects;\n●Destroy Spells/Traps on the field, up to the number of \"HERO\" monsters you control, except this card.\n●Add 1 \"HERO\" monster from your Deck to your hand."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 일반 소환 / 특수 소환에 성공했을 때, 다음 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드 위에 존재하는 이 카드 이외의 \"히어로\"라는 이름이 붙은 몬스터의 수까지, 필드 위에 존재하는 마법 또는 함정 카드를 파괴할 수 있다.\n● 자신의 덱에서 \"히어로\"라는 이름이 붙은 몬스터 1장을 패에 넣는다.",
+          "postErrata": "①: 이 카드를 일반 소환 / 특수 소환했을 때, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의 다른 \"히어로\" 몬스터의 수까지, 필드의 마법 / 함정 카드를 파괴한다.\n● 덱에서 \"히어로\" 몬스터 1장을 패에 넣는다."
+        }
+      }
+    },
+    {
+      "id": 71645242,
+      "errataDate": "2018.11.10",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "用「黑色花园」的效果以外的方法把怪兽召唤·特殊召唤成功时，那只怪兽的攻击力减半，在从那只怪兽的控制者来看的对方的场上把1只「蔷薇衍生物」（植物族·暗·2星·攻/守800）攻击表示特殊召唤。自己可以把这张卡和场上表侧表示存在的全部植物族怪兽破坏，从自己墓地选择1只和破坏的怪兽的攻击力合计相同攻击力的怪兽特殊召唤。",
+          "postErrata": "①：每次「黑色花园」的效果以外让怪兽表侧表示召唤·特殊召唤发动。那些怪兽的攻击力变成一半。那之后，那控制者在对方场上把1只「蔷薇衍生物」（植物族·暗·2星·攻/守800）攻击表示特殊召唤。\n②：以持有和场上的全部植物族怪兽的攻击力合计相同攻击力的自己墓地1只怪兽为对象才能发动。这张卡以及场上的植物族怪兽全部破坏。全部破坏的场合，再把作为对象的怪兽特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "「ブラック・ガーデン」の効果以外の方法で\nモンスターが召喚・特殊召喚に成功した時、そのモンスターの攻撃力を半分にし、\nそのモンスターのコントローラーから見て相手のフィールド上に「ローズ・トークン」\n（植物族・闇・星２・攻／守８００）１体を攻撃表示で特殊召喚する。\n自分はこのカードとフィールド上に表側表示で存在する\n全ての植物族モンスターを破壊し、破壊したモンスターの攻撃力の\n合計と同じ攻撃力のモンスター１体を自分の墓地から選択して特殊召喚する事ができる。",
+          "postErrata": "①：「ブラック・ガーデン」の効果以外でモンスターが表側表示で召喚・特殊召喚される度に発動する。\nそのモンスターの攻撃力を半分にする。\nその後、そのコントローラーは、相手のフィールドに「ローズ・トークン」（植物族・闇・星２・攻／守８００）１体を攻撃表示で特殊召喚する。\n②：フィールドの全ての植物族モンスターの攻撃力の合計と同じ攻撃力を持つ、自分の墓地のモンスター１体を対象として発動できる。\nこのカード及びフィールドの植物族モンスターを全て破壊する。\n全て破壊した場合、さらに対象のモンスターを特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "When a monster is Normal or Special Summoned, except by the effect of \"Black Garden\", halve its ATK and Special Summon 1 \"Rose Token\" (Plant/DARK/Level 2/ATK 800/DEF 800) to its controller's opponent's side of the field, in Attack Position. You can destroy this card and all face-up Plant monsters on the field, and Special Summon 1 monster with ATK equal to the total ATK of those monsters from your GY.",
+          "postErrata": "If a monster(s) is Normal or Special Summoned face-up, except by the effect of \"Black Garden\": Halve its ATK, then, the controller of that monster Special Summons 1 \"Rose Token\" (Plant/DARK/Level 2/ATK 800/DEF 800) to their opponent's field in Attack Position. (This ATK loss remains even if this card leaves the field.) You can target 1 monster in your GY with ATK equal to the total ATK of all Plant monsters on the field; destroy this card and as many Plant monsters on the field as possible, then, if you destroyed all of them, Special Summon that targeted monster."
+        },
+        "ko-KR": {
+          "preErrata": "\"블랙 가든\"의 효과 이외의 방법으로 몬스터가 일반 소환 / 특수 소환에 성공했을 때, 그 몬스터의 공격력을 절반으로 하고, 그 몬스터의 컨트롤러에서 보아 상대 필드 위에 \"로즈 토큰\"(식물족 / 어둠 / 레벨 2 / 공 / 수 800) 1장을 공격 표시로 특수 소환한다. 자신은 이 카드와 필드 위에 앞면 표시로 존재하는 모든 식물족 몬스터를 파괴하고, 파괴한 몬스터의 공격력의 합계와 같은 공격력의 몬스터 1장을 자신의 묘지에서 선택하여 특수 소환할 수 있다.",
+          "postErrata": "①: \"블랙 가든\"의 효과 이외로 몬스터가 앞면 표시로 일반 소환 / 특수 소환될 때마다 발동한다. 그 몬스터의 공격력을 절반으로 한다. 그 후, 그 컨트롤러는, 상대 필드에 \"로즈 토큰\"(식물족 / 어둠 / 레벨 2 / 공 800 / 수 800) 1장을 공격 표시로 특수 소환한다.\n②: 필드의 모든 식물족 몬스터의 공격력의 합계와 같은 공격력을 가지는, 자신 묘지의 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 카드 및 필드의 식물족 몬스터를 전부 파괴한다. 전부 파괴했을 경우, 대상 몬스터를 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 30604579,
+      "errataDate": "2021.10.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "名字带有「极星兽」的调整＋调整以外的怪兽2只以上\n1回合1次，可以让对方场上表侧表示存在的怪兽的效果直到结束阶段时无效化。场上表侧表示存在的这张卡被对方破坏送去墓地的场合，那个回合的结束阶段时可以把自己墓地存在的1只名字带有「极星兽」的调整从游戏中除外，这张卡从墓地特殊召唤。这个效果特殊召唤成功时，给与对方基本分800分伤害。",
+          "postErrata": "「极星兽」调整＋调整以外的怪兽2只以上\n①：1回合1次，自己主要阶段才能发动。对方场上的全部表侧表示怪兽的效果直到回合结束时无效化。\n②：场上的表侧表示的这张卡被对方破坏送去墓地的回合的结束阶段，从自己墓地把1只「极星兽」调整除外才能发动。这张卡从墓地特殊召唤。\n③：这张卡的②的效果特殊召唤成功时才能发动。给与对方800伤害。"
+        },
+        "ja-JP": {
+          "preErrata": "「極星獣」と名のついたチューナー＋チューナー以外のモンスター２体以上\n１ターンに１度、相手フィールド上に表側表示で存在するモンスターの効果を\nエンドフェイズ時まで無効化できる。\nフィールド上に表側表示で存在するこのカードが相手によって破壊され\n墓地へ送られた場合、そのターンのエンドフェイズ時に自分の墓地に存在する\n「極星獣」と名のついたチューナー１体をゲームから除外する事で、\nこのカードを墓地から特殊召喚する。\nこの効果で特殊召喚に成功した時、相手ライフに８００ポイントダメージを与える。",
+          "postErrata": "「極星獣」チューナー＋チューナー以外のモンスター２体以上\t\n①：１ターンに１度、自分メインフェイズに発動できる。\n相手フィールドの全ての表側表示モンスターの効果はターン終了時まで無効化される。\n②：フィールドの表側表示のこのカードが相手によって破壊され墓地へ送られたターンのエンドフェイズに、自分の墓地から「極星獣」チューナー１体を除外して発動できる。\nこのカードを特殊召喚する。\n③：このカードの②の効果で特殊召喚した時に発動できる。\n相手に８００ダメージを与える。"
+        },
+        "en-US": {
+          "preErrata": "1 \"Nordic Beast\" Tuner + 2 or more non-Tuner monsters\nOnce per turn: You can negate the effects of all face-up monsters your opponent currently controls, until the End Phase. During the End Phase, if this face-up card on the field was destroyed by your opponent and sent to the GY this turn: You can banish 1 \"Nordic Beast\" Tuner from your GY; Special Summon this card from the GY. When Summoned this way: Inflict 800 damage to your opponent.",
+          "postErrata": "1 \"Nordic Beast\" Tuner + 2+ non-Tuner monsters\nOnce per turn: You can negate the effects of all face-up monsters your opponent currently controls, until the end of this turn. Once per turn, during the End Phase, if this face-up card you controlled was destroyed by your opponent's card and sent to your GY this turn: You can banish 1 \"Nordic Beast\" Tuner from your GY; Special Summon this card. When Summoned this way: You can inflict 800 damage to your opponent."
+        },
+        "ko-KR": {
+          "preErrata": "\"극성수\"라는 이름이 붙은 튜너 ＋ 튜너 이외의 몬스터 2장 이상\n1턴에 1번, 상대 필드 위에 앞면 표시로 존재하는 몬스터의 효과를 엔드 페이즈시까지 무효화할 수 있다. 필드 위에 앞면 표시로 존재하는 이 카드가 상대에 의해 파괴되어 묘지로 보내졌을 경우, 그 턴의 엔드 페이즈시에 자신 묘지에 존재하는 \"극성수\"라는 이름이 붙은 튜너 1장을 게임에서 제외하는 것으로, 이 카드를 묘지에서 특수 소환한다. 이 효과로 특수 소환에 성공했을 때, 상대 라이프에 800 포인트 데미지를 준다.",
+          "postErrata": "\"극성수\" 튜너 ＋ 튜너 이외의 몬스터 2장 이상\t\n①: 1턴에 1번, 자신 메인 페이즈에 발동할 수 있다. 상대 필드의 모든 앞면 표시 몬스터의 효과는 턴 종료시까지 무효화된다.\n②: 필드의 앞면 표시의 이 카드가 상대에 의해 파괴되어 묘지로 보내진 턴의 엔드 페이즈에, 자신 묘지에서 \"극성수\" 튜너 1장을 제외하고 발동할 수 있다. 이 카드를 묘지에서 특수 소환한다.\n③: 이 카드의 ②의 효과로 특수 소환에 성공했을 때에 발동할 수 있다. 상대에게 800 데미지를 준다."
+        }
+      }
+    },
+    {
+      "id": 93130021,
+      "errataDate": "2019.04.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡战斗破坏对方怪兽时，从以下效果选择1个发动。\n●这张卡的攻击力上升400。\n●选场上表侧表示存在的1张魔法或者陷阱卡破坏（不取对象）。\n●在自己场上把1只一直和这张卡相同种族·属性·等级·攻击力·守备力的「子机衍生物」特殊召唤。这张卡破坏或从场上离开时这衍生物消灭（非效果破坏）。",
+          "postErrata": "①：这张卡战斗破坏对方怪兽的场合，从以下效果选择1个发动。\n●这张卡的攻击力上升400。\n●以场上1张表侧表示的魔法·陷阱卡为对象发动。那张表侧表示卡破坏。\n●把持有一直和这张卡相同种族·属性·等级·攻击力·守备力的1只「子机衍生物」在自己场上特殊召唤。这张卡变成不在怪兽区域表侧表示存在时这衍生物破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが戦闘によって相手モンスターを破壊した時、\n次の効果から１つを選択して発動する。\n●このカードの攻撃力は４００ポイントアップする。\n●フィールド上に表側表示で存在する魔法または罠カード１枚を破壊する。\n●自分フィールド上に常にこのカードと同じ種族・属性・\nレベル・攻撃力・守備力の「オプショントークン」を１体特殊召喚する。",
+          "postErrata": "①：このカードが戦闘で相手モンスターを破壊した場合、以下の効果から１つを選択して発動する。\n●このカードの攻撃力は４００アップする。\n●フィールドの表側表示の魔法・罠カード１枚を対象として発動する。\nその表側表示カードを破壊する。\n●常にこのカードと同じ種族・属性・レベル・攻撃力・守備力を持つ「オプショントークン」１体を自分フィールドに特殊召喚する。\nこのカードがモンスターゾーンに表側表示で存在しなくなる時にこのトークンは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "When this card destroys an opponent's monster by battle: Activate 1 of these effects.\n●This card gains 400 ATK.\n●Destroy 1 face-up Spell or Trap Card on the field (does not target).\n●Special Summon 1 \"Option Token\". Its Type, Attribute, Level, ATK, and DEF are always the same as this card's (if this card is destroyed or leaves the field, the Token disappears without being destroyed).",
+          "postErrata": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n●This card gains 400 ATK.\n●Target 1 face-up Spell/Trap on the field; destroy that target.\n●Special Summon 1 \"Option Token\". Its Type, Attribute, Level, and ATK/DEF are always the same as this card, but destroy it if this card is no longer face-up on the field."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 전투에 의해서 상대 몬스터를 파괴했을 때, 다음 효과에서 1개를 선택하고 발동한다.\n● 이 카드의 공격력은 400 포인트 올린다.\n● 필드 위에 앞면 표시로 존재하는 마법 또는 함정 카드 1장을 고르고 파괴한다(대상 비지정).\n● 자신 필드 위에 항상 이 카드와 같은 종족/속성/레벨/공격력/수비력의 \"옵션 토큰\"을 1장 특수 소환한다(이 카드가 파괴되거나 필드에서 벗어나면 이 토큰은 파괴가 아닌 소멸한다).",
+          "postErrata": "①: 이 카드가 전투로 상대 몬스터를 파괴했을 경우, 이하의 효과에서 1개를 선택하고 발동한다.\n● 이 카드의 공격력은 400 올린다.\n● 필드의 앞면 표시 마법 / 함정 카드 1장을 대상으로 하고 발동한다. 그 앞면 표시 카드를 파괴한다.\n● 항상 이 카드와 같은 종족 / 속성 / 레벨 / 공격력 / 수비력을 가지는 \"옵션 토큰\" 1장을 자신 필드에 특수 소환한다. 이 카드가 몬스터 존에 앞면 표시로 존재하지 않게 될 때에 이 토큰은 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 96782886,
+      "errataDate": "2026.07.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "支付800基本分，把自己场上「精神脑魔」以外的1只念动力族怪兽解放发动。从自己的卡组把1只等级4以下的念动力族怪兽在自己场上以表侧攻击表示特殊召唤。",
+          "postErrata": "这个卡名的效果1回合只能使用1次。\n①：支付800基本分，把自己场上1只念动力族怪兽解放才能发动。从卡组把1只4星以下的念动力族怪兽攻击表示特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "８００ライフポイントを払い、\n自分フィールド上の「メンタルマスター」以外の\nサイキック族モンスター１体をリリースして発動する。\n自分のデッキからレベル４以下のサイキック族モンスター１体を\n自分フィールド上に表側攻撃表示で特殊召喚する。",
+          "postErrata": "このカード名の効果は１ターンに１度しか使用できない。\n①：８００ＬＰを払い、自分フィールドのサイキック族モンスター１体をリリースして発動できる。\nデッキからレベル４以下のサイキック族モンスター１体を攻撃表示で特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "You can pay 800 LP and Tribute 1 Psychic monster you control, except \"Mind Master\"; Special Summon 1 Level 4 or lower Psychic monster from your Deck in face-up Attack Position.",
+          "postErrata": "You can pay 800 LP and Tribute 1 Psychic monster; Special Summon 1 Level 4 or lower Psychic monster from your Deck in Attack Position. You can only use this effect of \"Mind Master\" once per turn."
+        },
+        "ko-KR": {
+          "preErrata": "800 라이프 포인트를 지불하여, 자신 필드 위의 \"멘탈마스터\" 이외의 사이킥족 몬스터 1장을 릴리스하고 발동한다. 자신의 덱에서 레벨 4 이하의 사이킥족 몬스터 1장을 자신 필드 위에 앞면 공격 표시로 특수 소환한다.",
+          "postErrata": "이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다.\n①: 800 LP를 지불하고, 자신 필드의 사이킥족 몬스터 1장을 릴리스하여 발동할 수 있다. 덱에서 레벨 4 이하의 사이킥족 몬스터 1장을 공격 표시로 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 5645210,
+      "errataDate": "2017.09.23",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "只要这张卡在场上表侧表示存在，场上表侧表示存在的天使族以外的全部怪兽的攻击力·守备力下降500。此外，自己控制的魔法·陷阱卡的发动和效果不会被无效化。",
+          "postErrata": "①：只要这张卡在怪兽区域存在，天使族以外的场上的怪兽的攻击力·守备力下降500，自己场上的魔法·陷阱卡的效果的发动以及那些发动的效果不会被无效化。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードがフィールド上に表側表示で存在する限り、\nフィールド上に表側表示で存在する天使族以外の全てのモンスターの\n攻撃力と守備力は５００ポイントダウンする。\nまた、自分がコントロールする魔法・罠カードの発動と効果は無効化されない。",
+          "postErrata": "①：このカードがモンスターゾーンに存在する限り、天使族以外のフィールドのモンスターの攻撃力・守備力は５００ダウンし、自分フィールドの魔法・罠カードの効果の発動及びその発動した効果は無効化されない。"
+        },
+        "en-US": {
+          "preErrata": "While this card is face-up on the field, all face-up non-Fairy monsters on the field lose 500 ATK and DEF. The activation and effects of Spell and Trap Cards you control cannot be negated.",
+          "postErrata": "All non-Fairy monsters lose 500 ATK/DEF. The activation and effects of Spell/Trap Cards activated on your field cannot be negated."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 필드 위에 앞면 표시로 존재하는 한, 필드 위에 앞면 표시로 존재하는 천사족 이외의 모든 몬스터의 공격력과 수비력은 500 포인트 내린다. 또한, 자신이 컨트롤하는 마법 / 함정 카드의 발동과 효과는 무효화되지 않는다.",
+          "postErrata": "①: 이 카드가 몬스터 존에 존재하는 한, 천사족 이외의 필드의 몬스터의 공격력 / 수비력은 500 내리고, 자신 필드의 마법 / 함정 카드의 효과 발동 및 그 발동한 효과는 무효화되지 않는다."
+        }
+      }
+    },
+    {
+      "id": 10248389,
+      "errataDate": "2016.11.26",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "「电子化明星」＋「利刃滑冰者」\n这只怪兽的融合召唤只能用上记的卡进行。对方控制的怪兽只有1只的场合，这张卡不会被战斗破坏。对方控制的怪兽只有2只的场合，这张卡的攻击力变成2倍。对方控制的怪兽只有3只的场合，这张卡把对方的魔法·陷阱·效果怪兽的效果无效（无效对方场上的永续效果及在场上发动的效果，不无效场上以外发动的效果）。",
+          "postErrata": "「电子化明星」＋「利刃滑冰者」\n这张卡的融合召唤不用上记的卡不能进行。\n①：对方场上的怪兽数量让这张卡得到以下效果。\n●1只：这张卡不会被战斗破坏。\n●2只：这张卡的攻击力变成2倍。\n●3只：对方发动的魔法·陷阱·怪兽的效果无效化。"
+        },
+        "ja-JP": {
+          "preErrata": "「エトワール・サイバー」＋「ブレード・スケーター」\nこのモンスターの融合召喚は上記のカードでしか行えない。\n相手のコントロールするモンスターが１体のみの場合、\nこのカードは戦闘によっては破壊されない。\n相手のコントロールするモンスターが２体のみの場合、\nこのカードの攻撃力は倍になる。\n相手のコントロールするモンスターが３体のみの場合、\nこのカードは相手の魔法・罠・効果モンスターの効果を無効にする。",
+          "postErrata": "「エトワール・サイバー」＋「ブレード・スケーター」\t\nこのカードの融合召喚は上記のカードでしか行えない。\n①：相手フィールドのモンスターの数によってこのカードは以下の効果を得る。\n●１体：このカードは戦闘では破壊されない。\n●２体：このカードの攻撃力は倍になる。\n●３体：相手が発動した魔法・罠・モンスターの効果は無効化される。"
+        },
+        "en-US": {
+          "preErrata": "\"Etoile Cyber\" + \"Blade Skater\"\nA Fusion Summon of this monster can only be conducted with the above Fusion Material Monsters. If your opponent controls only 1 monster, this card cannot be destroyed by battle. If your opponent controls only 2 monsters, double this card's ATK. If your opponent controls only 3 monsters, this card negates the effects of your opponent's Spell, Trap, and Effect Monster Cards on the field (including Continuous Effects, but not effects activated outside the field).",
+          "postErrata": "\"Etoile Cyber\" + \"Blade Skater\"\nA Fusion Summon of this card can only be done with the above Fusion Materials. This card gains the following effect, based on the number of monsters your opponent controls.\n●1: Cannot be destroyed by battle.\n●2: This card's ATK is doubled.\n●3: Your opponent's activated card effects are negated."
+        },
+        "ko-KR": {
+          "preErrata": "\"에뜨와르 사이버\" ＋ \"블레이드 스케이터\"\n이 몬스터의 융합 소환은 상기의 카드로밖에 실행할 수 없다. 상대가 컨트롤하는 몬스터가 1장뿐일 경우, 이 카드는 전투에 의해서는 파괴되지 않는다. 상대가 컨트롤하는 몬스터가 2장뿐일 경우, 이 카드의 공격력은 배가 된다. 상대가 컨트롤하는 몬스터가 3장뿐일 경우, 이 카드는 상대의 마법 / 함정 / 효과 몬스터의 효과를 무효로 한다(필드의 지속 효과 및 필드에서 발동한 효과를 무효화하며, 필드 이외에서 발동한 효과는 무효화하지 않는다).",
+          "postErrata": "\"에뜨와르 사이버\" ＋ \"블레이드 스케이터\"\t\n이 카드의 융합 소환은 상기의 카드로밖에 실행할 수 없다.\n①: 상대 필드의 몬스터 수에 따라서, 이 카드는 이하의 효과를 얻는다.\n● 1장: 이 카드는 전투로는 파괴되지 않는다.\n● 2장: 이 카드의 공격력은 배가 된다.\n● 3장: 상대가 발동한 카드의 효과는 무효화된다."
+        }
+      }
+    },
+    {
+      "id": 15894048,
+      "errataDate": "2017.02.25",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "自己战斗阶段开始时这张卡在场上表侧表示存在的场合，必须从这张卡开始进行攻击，向对方场上存在的全部怪兽各连续攻击1次。",
+          "postErrata": "①：自己战斗阶段有可以攻击的「究极恐兽」存在的场合，「究极恐兽」以外的怪兽不能攻击。\n②：这张卡可以向对方怪兽全部各作1次攻击。"
+        },
+        "ja-JP": {
+          "preErrata": "自分のバトルフェイズ開始時にこのカードが\nフィールド上に表側表示で存在する場合、このカードから攻撃を行い、\n相手フィールド上に存在する全てのモンスターに１回ずつ\n続けて攻撃しなければならない。",
+          "postErrata": "①：自分バトルフェイズに攻撃可能な「究極恐獣」が存在する場合、「究極恐獣」以外の自分のモンスターは攻撃できない。\n②：このカードは相手モンスター全てに１回ずつ攻撃できる。"
+        },
+        "en-US": {
+          "preErrata": "If this card is face-up on the field at the start of your Battle Phase, you must attack with this card first, and it must attack all monsters your opponent controls once each consecutively.",
+          "postErrata": "This card can attack all monsters your opponent controls, once each. During your Battle Phase, if you control an \"Ultimate Tyranno\" that can attack, monsters other than \"Ultimate Tyranno\" cannot attack."
+        },
+        "ko-KR": {
+          "preErrata": "자신의 배틀 페이즈 개시시에 이 카드가 필드 위에 앞면 표시로 존재할 경우, 이 카드부터 공격을 실행하고, 상대 필드 위에 존재하는 모든 몬스터에게 1회씩 이어서 공격해야 한다.",
+          "postErrata": "①: 자신 배틀 페이즈에 공격 가능한 \"궁극의 티라노\"가 존재할 경우, \"궁극의 티라노\" 이외의 몬스터는 공격할 수 없다.\n②: 이 카드는 상대 몬스터 전부에 1회씩 공격할 수 있다."
+        }
+      }
+    },
+    {
+      "id": 31829185,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。把自己墓地存在的3只恶魔族怪兽从游戏中除外的场合可以特殊召唤。这张卡被对方破坏送去墓地的回合的结束阶段时（不限在怪兽区域，手卡·卡组被破坏亦可），这张卡当作装备卡使用给对方场上表侧表示存在的1只怪兽装备。只有这个效果当作装备卡使用的场合，得到装备怪兽的控制权。",
+          "postErrata": "这张卡不能通常召唤。从自己墓地把3只恶魔族怪兽除外的场合可以特殊召唤。\n①：怪兽区域的这张卡被对方破坏送去墓地的回合的结束阶段，以对方场上1只表侧表示怪兽为对象发动。墓地的这张卡当作装备卡使用给那只对方怪兽装备。\n②：这张卡的效果让这张卡装备中的场合，得到装备怪兽的控制权。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。\n自分の墓地に存在する悪魔族モンスター３体を\nゲームから除外した場合に特殊召喚する事ができる。\nこのカードが相手によって破壊され墓地へ送られた\nターンのエンドフェイズ時、このカードを装備カード扱いとして\n相手フィールド上に表側表示で存在するモンスター１体に装備する。\nこの効果で装備カード扱いになっている場合のみ、\n装備モンスターのコントロールを得る。",
+          "postErrata": "このカードは通常召喚できない。\n自分の墓地から悪魔族モンスター３体を除外した場合に特殊召喚できる。\n①：モンスターゾーンのこのカードが相手によって破壊され墓地へ送られたターンのエンドフェイズ、相手フィールドの表側表示モンスター１体を対象として発動する。\n墓地のこのカードを装備魔法カード扱いでその相手モンスターに装備する。\n②：このカードの効果でこのカードが装備されている場合、装備モンスターのコントロールを得る。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 3 Fiend monsters from your GY. During the End Phase of the turn this card was destroyed by your opponent and sent to the GY (not limited to the Monster Zone; also triggers if destroyed in the hand or Deck): Target 1 face-up monster your opponent controls; equip this card to that target. While this card is equipped to a monster by this effect, take control of that monster.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 3 Fiend monsters from your GY. During the End Phase, if this card is in your GY because it was destroyed in your Monster Zone by an opponent's card and sent there this turn: Target 1 face-up monster your opponent controls; equip this card to that target. While this card is equipped to a monster by this effect, take control of that monster."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다.\n자신의 묘지에 존재하는 악마족 몬스터 3장을 게임에서 제외했을 경우에 특수 소환할 수 있다. 이 카드가 상대에 의해서 파괴되어 묘지로 보내진 턴의 엔드 페이즈시(몬스터 존에 한정되지 않으며, 패/덱에서 파괴된 경우도 포함), 이 카드를 장착 카드로 취급하여 상대 필드 위에 앞면 표시로 존재하는 몬스터 1장에 장착한다. 이 효과로 장착 카드 취급이 되어 있을 경우에만, 장착 몬스터의 컨트롤을 얻는다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 묘지에서 악마족 몬스터 3장을 제외했을 경우에 특수 소환할 수 있다.\n①: 몬스터 존의 이 카드가 상대에 의해 파괴되어 묘지로 보내진 턴의 엔드 페이즈에, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동한다. 묘지의 이 카드를 장착 카드로 취급하여 그 상대 몬스터에 장착한다.\n②: 이 카드의 효과로 이 카드가 장착되어 있을 경우, 장착 몬스터의 컨트롤을 얻는다."
+        }
+      }
+    },
+    {
+      "id": 33900648,
+      "errataDate": "2024.06.22",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡的控制者在每次自己结束阶段支付500基本分。或者不支付500基本分把这张卡破坏。双方按控制的怪兽属性适用以下效果（地·水·炎属性效果各自开启连锁，处理时不复查属性）。\n●光：自己手卡全部持续公开。\n●暗：自己场上的怪兽是2只以上的场合，自己不能攻击宣言。\n●地：自己准备阶段时，以自己1只表侧守备表示怪兽为对象发动。那只怪兽破坏。\n●水：自己结束阶段时发动。自己手卡丢弃1张。\n●炎：自己结束阶段时发动。自己受到1000分伤害。\n●风：自己不支付500基本分不能把魔法卡发动。",
+          "postErrata": "这张卡的控制者在每次自己结束阶段支付500基本分或把这张卡破坏。\n①：双方让自身场上的怪兽属性的以下效果对自身适用。\n●光：手卡全部持续公开。\n●暗：自己场上的怪兽是2只以上的场合，不能攻击宣言。\n●地：自己准备阶段把自己1只表侧守备表示怪兽破坏。\n●水：自己结束阶段选1张手卡丢弃。\n●炎：自己结束阶段受到1000伤害。\n●风：若不支付500基本分则不能把魔法卡发动。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードのコントローラーは自分のエンドフェイズ毎に５００ライフポイントを払う。\nまたは、５００ライフポイント払わずにこのカードを破壊する。\nお互いは、コントロールしている属性によって以下を適用する。\n●光：自分は手札を全て公開し続ける。\n●闇：自分フィールド上のモンスターが２体以上の場合、自分は攻撃宣言できない。\n●地：自分のスタンバイフェイズ時、自分の表側守備表示モンスター１体を破壊する。\n●水：自分のエンドフェイズ時、自分の手札を１枚捨てる。\n●炎：自分のエンドフェイズ時、自分は１０００ポイントダメージを受ける。\n●風：自分は５００ライフポイント払わなければ魔法カードを発動できない。",
+          "postErrata": "このカードのコントローラーは自分エンドフェイズ毎に、５００ＬＰを払うかこのカードを破壊する。\n①：お互いは自身のフィールドのモンスターの属性によって以下の効果を自身に適用する。\n●光：手札を全て公開し続ける。\n●闇：自分フィールドのモンスターが２体以上の場合、攻撃宣言できない。\n●地：自分スタンバイフェイズに自分の表側守備表示モンスター１体を破壊する。\n●水：自分エンドフェイズに手札を１枚選んで捨てる。\n●炎：自分エンドフェイズに１０００ダメージを受ける。\n●風：５００ＬＰ払わなければ魔法カードを発動できない。"
+        },
+        "en-US": {
+          "preErrata": "During each of your End Phases, pay 500 LP or destroy this card. Each player applies the following effects, depending on the monster Attributes they control (the EARTH, WATER, and FIRE effects each start a Chain separately and do not re-check Attributes at resolution).\n• LIGHT: Play with your hand revealed at all times.\n• DARK: If you control 2 or more monsters, you cannot declare an attack.\n• EARTH: During your Standby Phase: Target 1 face-up Defense Position monster you control; destroy it.\n• WATER: During your End Phase: Discard 1 card.\n• FIRE: During your End Phase: Take 1000 damage.\n• WIND: You must pay 500 LP to activate a Spell Card.",
+          "postErrata": "Once per turn, during your End Phase, pay 500 LP or destroy this card. Each player receives effects, depending on the monster Attributes they control.\n• LIGHT: Play with your hand revealed at all times.\n• DARK: If you control 2 or more monsters, you cannot declare an attack.\n• EARTH: During your Standby Phase, destroy 1 face-up Defense Position monster you control.\n• WATER: During your End Phase, discard 1 card.\n• FIRE: During your End Phase, take 1000 damage.\n• WIND: You must pay 500 LP to activate a Spell Card."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드의 컨트롤러는 자신의 엔드 페이즈마다 500 라이프 포인트를 지불한다. 또는, 500 라이프 포인트를 지불하지 않고 이 카드를 파괴한다. 양쪽 플레이어는 컨트롤하고 있는 속성에 따라 이하를 적용한다(땅/물/화염 속성 효과는 각각 체인 블록을 형성하며, 처리 시 속성을 재확인하지 않는다).\n● 빛: 자신은 패를 전부 계속해서 공개한다.\n● 어둠: 자신 필드 위의 몬스터가 2장 이상일 경우, 자신은 공격 선언할 수 없다.\n● 땅: 자신의 스탠바이 페이즈시, 자신의 앞면 수비 표시 몬스터 1장을 대상으로 하고 발동한다. 그 몬스터를 파괴한다.\n● 물: 자신의 엔드 페이즈시에 발동한다. 자신의 패를 1장 버린다.\n● 화염: 자신의 엔드 페이즈시에 발동한다. 자신은 1000 포인트 데미지를 받는다.\n● 바람: 자신은 500 라이프 포인트를 지불하지 않으면 마법 카드를 발동할 수 없다.",
+          "postErrata": "이 카드의 컨트롤러는 자신 엔드 페이즈마다, 500 LP를 지불하거나 이 카드를 파괴한다.\n①: 양쪽 플레이어는 자신 필드의 몬스터의 속성에 따라 이하의 효과를 자신에게 적용한다.\n● 빛: 패를 전부 계속해서 공개한다.\n● 어둠: 자신 필드의 몬스터가 2장 이상일 경우, 공격 선언할 수 없다.\n● 땅: 자신 스탠바이 페이즈에 자신의 앞면 수비 표시 몬스터 1장을 파괴한다.\n● 물: 자신 엔드 페이즈에 패를 1장 고르고 버린다.\n● 화염: 자신 엔드 페이즈에 1000 데미지를 받는다.\n● 바람: 500 LP 지불하지 않으면 마법 카드를 발동할 수 없다."
+        }
+      }
+    },
+    {
+      "id": 37580756,
+      "errataDate": "2017.10.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上存在的怪兽被送去自己墓地时才能发动。选择场上存在的1只怪兽破坏。",
+          "postErrata": "①：怪兽被战斗破坏送去自己墓地时或者场上的怪兽被送去自己墓地时，以场上1只怪兽为对象才能发动。那只怪兽破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上に存在するモンスターが自分の墓地へ送られた時に発動する事ができる。\nフィールド上に存在するモンスター１体を破壊する。",
+          "postErrata": "①：モンスターが戦闘で破壊され自分の墓地へ送られた時、またはモンスターがフィールドから自分の墓地へ送られた時、フィールドのモンスター１体を対象として発動できる。\nそのモンスターを破壊する。"
+        },
+        "en-US": {
+          "preErrata": "You can activate this card when a monster is sent from the field to your GY. Target 1 monster on the field; destroy it.",
+          "postErrata": "When a monster is sent from the field to your GY, even during the Damage Step: Target 1 monster on the field; destroy it."
+        },
+        "ko-KR": {
+          "preErrata": "몬스터가 필드 위에서 자신의 묘지로 보내졌을 때 발동 가능. 필드 위의 몬스터 1장을 파괴한다.",
+          "postErrata": "①: 몬스터가 전투로 파괴되어 자신의 묘지로 보내졌을 때, 또는 필드의 몬스터가 자신의 묘지로 보내졌을 때, 필드의 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 파괴한다."
+        }
+      }
+    },
+    {
+      "id": 45247637,
+      "errataDate": "2018.11.10",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "把自己墓地存在的1只植物族怪兽从游戏中除外才能发动。得到装备这张卡的1只对方怪兽的控制权。自己结束阶段时发动，把装备怪兽的控制权转移给对方。自己准备阶段时发动，得到装备怪兽的控制权。",
+          "postErrata": "从自己墓地把1只植物族怪兽除外，以对方场上1只表侧表示怪兽为对象才能把这张卡发动。\n①：得到装备怪兽的控制权。\n②：自己结束阶段发动。这张卡的①的效果直到下次的自己准备阶段无效。"
+        },
+        "ja-JP": {
+          "preErrata": "自分の墓地に存在する植物族モンスター１体をゲームから除外して発動する。\nこのカードを装備した相手モンスター１体のコントロールを得る。\n自分のエンドフェイズ時に装備モンスターのコントロールを相手に移す。\n自分のスタンバイフェイズ時に装備モンスターのコントロールを得る。",
+          "postErrata": "自分の墓地から植物族モンスター１体を除外し、相手フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。\n①：装備モンスターのコントロールを得る。\n②：自分エンドフェイズに発動する。\nこのカードの①の効果は次の自分スタンバイフェイズまで無効になる。"
+        },
+        "en-US": {
+          "preErrata": "Activate this card by banishing 1 Plant monster from your GY, then target 1 face-up monster your opponent controls; equip this card to it. Take control of the equipped monster. Once per turn, during your End Phase: Give control of the equipped monster to your opponent. Once per turn, during your Standby Phase: Take control of the equipped monster.",
+          "postErrata": "Activate this card by banishing 1 Plant monster from your GY, then target 1 face-up monster your opponent controls; equip this card to it. Take control of the equipped monster. Once per turn, during your End Phase: Negate this card's effect until your next Standby Phase."
+        },
+        "ko-KR": {
+          "preErrata": "자신 묘지에 존재하는 식물족 몬스터 1장을 게임에서 제외하고 발동한다. 이 카드를 장착한 상대 몬스터 1장의 컨트롤을 얻는다. 자신의 엔드 페이즈시에 발동하여, 장착 몬스터의 컨트롤을 상대에게 옮긴다. 자신의 스탠바이 페이즈시에 발동하여, 장착 몬스터의 컨트롤을 얻는다.",
+          "postErrata": "자신 묘지에서 식물족 몬스터 1장을 제외하고, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하여 이 카드를 발동할 수 있다.\n①: 장착 몬스터의 컨트롤을 얻는다.\n②: 자신 엔드 페이즈에 발동한다. 이 카드의 ①의 효과는 다음 자신 스탠바이 페이즈까지 무효가 된다."
+        }
+      }
+    },
+    {
+      "id": 45894482,
+      "errataDate": "2017.02.25",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡可以从手卡特殊召唤。这个效果特殊召唤成功的场合，对方可以以对方墓地存在的1只怪兽为对象发动并特殊召唤。",
+          "postErrata": "①：这张卡可以从手卡特殊召唤。\n②：这张卡的①的方法特殊召唤成功的场合发动。对方可以选自身墓地1只怪兽特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは手札から特殊召喚する事ができる。\nこの効果で特殊召喚に成功した場合、\n相手は相手の墓地に存在するモンスター１体を\n選択して特殊召喚する事ができる。",
+          "postErrata": "①：このカードは手札から特殊召喚できる。\n②：このカードの①の方法で特殊召喚した場合に発動する。\n相手は自身の墓地のモンスター１体を特殊召喚できる。"
+        },
+        "en-US": {
+          "preErrata": "You can Special Summon this card (from your hand). If Summoned this way: Your opponent can target 1 monster in their GY; they Special Summon that target.",
+          "postErrata": "You can Special Summon this card (from your hand). If Summoned this way: Activate this effect; your opponent can Special Summon 1 monster from their GY."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 패에서 특수 소환할 수 있다. 이 효과로 특수 소환에 성공했을 경우, 상대는 상대의 묘지에 존재하는 몬스터 1장을 선택하고 발동하여 특수 소환할 수 있다.",
+          "postErrata": "①: 이 카드는 패에서 특수 소환할 수 있다.\n②: 이 카드의 ①의 방법으로 특수 소환에 성공했을 경우에 발동한다. 상대는 자신 묘지의 몬스터 1장을 고르고 특수 소환할 수 있다."
+        }
+      }
+    },
+    {
+      "id": 48948935,
+      "errataDate": "2015.01.10",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。不把包含「假面咒术师 诅咒之喉」「梅尔基多四面兽」之内任意种的2只怪兽解放则不能特殊召唤。这张卡从场上送去墓地时，从卡组把1张「遗言之假面」给场上1只表侧表示怪兽装备，卡组洗切。",
+          "postErrata": "这张卡不能通常召唤。把包含「假面咒术师 诅咒之喉」「梅尔基多四面兽」之内任意种的自己场上2只怪兽解放的场合可以特殊召唤。\n①：这张卡从场上送去墓地的场合，以对方场上1只表侧表示怪兽为对象发动。从卡组把1张「遗言之假面」当作装备卡使用给作为对象的怪兽装备。"
+        },
+        "ja-JP": {
+          "preErrata": "「仮面呪術師カースド・ギュラ」「メルキド四面獣」どちらかを含む生け贄２体を捧げない限り特殊召喚できない。このカードがフィールドから墓地に行った時、デッキから「遺言の仮面」１枚をフィールド上モンスターに装備させ、デッキをシャッフルする。",
+          "postErrata": "このカードは通常召喚できない。\n「仮面呪術師カースド・ギュラ」「メルキド四面獣」のいずれかを含む自分フィールドのモンスター２体をリリースした場合に特殊召喚できる。\n①：このカードがフィールドから墓地へ送られた場合、相手フィールドの表側表示モンスター１体を対象として発動する。\nデッキから「遺言の仮面」１枚を装備魔法カード扱いで対象のモンスターに装備する。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, including at least 1 \"Grand Tiki Elder\" or \"Melchid the Four-Face Beast\". If this card is sent from the field to the Graveyard: Target 1 face-up monster on the field; equip 1 \"The Mask of Remnants\" from your Deck to that target, then shuffle your Deck.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, including at least 1 \"Grand Tiki Elder\" or \"Melchid the Four-Face Beast\". If this card is sent from the field to your GY: Target 1 face-up monster your opponent controls; equip 1 \"The Mask of Remnants\" from your Deck to it."
+        },
+        "ko-KR": {
+          "preErrata": "\"가면주술사 커스드 규라\" \"멜키드 사면수\" 중 어느 것을 포함하는 제물 2장을 바치지 않는 한 특수 소환할 수 없다. 이 카드가 필드에서 묘지로 갔을 때, 덱에서 \"유언의 가면\" 1장을 필드 위의 앞면 표시 몬스터 1장에 장착하고, 덱을 셔플한다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n\"가면주술사 커스드 규라\" \"멜키드 사면수\" 중 어느 것을 포함하는 자신 필드의 몬스터 2장을 릴리스했을 경우에 특수 소환할 수 있다.\n①: 이 카드가 필드에서 묘지로 보내졌을 경우, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동한다. 덱에서 \"유언의 가면\" 1장을 장착 카드로 취급하고 대상 몬스터에 장착한다."
+        }
+      }
+    },
+    {
+      "id": 80168720,
+      "errataDate": "2017.03.25",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "丢弃2张手卡。选择场上1只表侧表示怪兽，保持原表示形式变成里侧表示。",
+          "postErrata": "丢弃2张手卡。选择表侧表示的1只怪兽，变成里侧守备表示。"
+        },
+        "ja-JP": {
+          "preErrata": "手札を２枚捨てる。表側表示のモンスター１体を選択し、表示形式はそのままで裏側表示にする。",
+          "postErrata": "①：手札を２枚捨て、フィールドの表側表示モンスター１体を対象として発動できる。\nその表側表示モンスターを裏側守備表示にする。"
+        },
+        "en-US": {
+          "preErrata": "Discard 2 cards from your hand. Select 1 face-up monster and flip it face-down, but do not change its battle position.",
+          "postErrata": "Discard 2 cards from your hand. Select 1 face-up monster and change it to face-down Defense Position."
+        },
+        "ko-KR": {
+          "preErrata": "패를 2장 버린다. 앞면 표시의 몬스터 1장을 선택하여, 표시 형식은 그대로 하고 뒷면 표시로 한다.",
+          "postErrata": "①: 패를 2장 버리고, 필드의 앞면 표시 몬스터 1장을 대상으로 하여 발동할 수 있다.\n그 앞면 표시 몬스터를 뒷면 수비 표시로 한다."
+        }
+      }
+    },
+    {
+      "id": 53183600,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。仅在自己场上有「卡通世界」存在的场合才能特殊召唤（5星以上需要解放）。这张卡在特殊召唤的回合不能攻击。这张卡若不支付500基本分则不能攻击宣言。对方场上不存在卡通怪兽的场合，这张卡可以直接攻击对方玩家。存在的场合，必须选择卡通怪兽作为攻击对象。场上的「卡通世界」被破坏时，这张卡破坏。",
+          "postErrata": "这张卡不能通常召唤。自己场上有「卡通世界」存在的状态，把自己场上2只怪兽解放的场合可以特殊召唤。\n①：这张卡在特殊召唤的回合不能攻击。\n②：这张卡的攻击宣言之际，自己必须支付500基本分。\n③：这张卡在对方场上没有卡通怪兽存在的场合，可以直接攻击。存在的场合，只能选择卡通怪兽作为攻击对象。\n④：场上的「卡通世界」被破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。自分フィールド上に「トゥーン・ワールド」が存在する場合のみ特殊召喚できる（レベル５以上はリリースが必要）。このカードは特殊召喚したターンには攻撃できない。このカードは５００ライフポイントを払わなければ攻撃宣言できない。相手フィールド上にトゥーンモンスターが存在しない場合、このカードは相手プレイヤーに直接攻撃する事ができる。存在する場合、トゥーンモンスターを攻撃対象に選択しなければならない。フィールド上の「トゥーン・ワールド」が破壊された時、このカードを破壊する。",
+          "postErrata": "このカードは通常召喚できない。\n自分フィールドに「トゥーン・ワールド」が存在する状態で、自分フィールドのモンスター２体をリリースした場合に特殊召喚できる。\n①：このカードは特殊召喚したターンには攻撃できない。\n②：このカードの攻撃宣言の際に、自分は５００ＬＰを払わなければならない。\n③：このカードは、相手フィールドにトゥーンモンスターが存在しない場合、直接攻撃できる。\n存在する場合、トゥーンモンスターしか攻撃対象に選択できない。\n④：フィールドの「トゥーン・ワールド」が破壊された時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Can only be Special Summoned while you control \"Toon World\" (Tributes are required for monsters Level 5 or higher). Cannot attack the turn it is Special Summoned. You must pay 500 Life Points to declare an attack with this monster. If your opponent controls no Toon monsters, this card can attack your opponent directly. If they control a Toon monster, you must target a Toon monster for its attacks. If \"Toon World\" on the field is destroyed, destroy this card.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다. 자신 필드 위에 \"툰 월드\"가 존재할 경우에만 특수 소환할 수 있다(레벨 5 이상은 릴리스가 필요). 이 카드는 특수 소환한 턴에는 공격할 수 없다. 이 카드는 500 라이프 포인트를 지불하지 않으면 공격 선언할 수 없다. 상대 필드 위에 툰 몬스터가 존재하지 않을 경우, 이 카드는 상대 플레이어에게 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 선택해야 한다. 필드 위의 \"툰 월드\"가 파괴되었을 때, 이 카드를 파괴한다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 필드에 \"툰 월드\"가 존재하고, 자신 필드의 몬스터 2장을 릴리스했을 경우에 특수 소환할 수 있다.\n①: 이 카드는 특수 소환한 턴에는 공격할 수 없다.\n②: 이 카드의 공격 선언 시기에, 자신은 500 LP 를 지불해야 한다.\n③: 상대 필드에 툰 몬스터가 존재하지 않을 경우, 이 카드는 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 해야 한다.\n④: 필드의 \"툰 월드\"가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 91842653,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。仅在自己场上有「卡通世界」存在的场合才能特殊召唤（5星以上需要解放）。这张卡在特殊召唤的回合不能攻击。这张卡若不支付500基本分则不能攻击宣言。对方场上不存在卡通怪兽的场合，这张卡可以直接攻击对方玩家。存在的场合，必须选择卡通怪兽作为攻击对象。场上的「卡通世界」被破坏时，这张卡破坏。",
+          "postErrata": "这张卡不能通常召唤。自己场上有「卡通世界」存在的状态，把自己场上1只怪兽解放的场合可以特殊召唤。\n①：这张卡在特殊召唤的回合不能攻击。\n②：这张卡的攻击宣言之际，自己必须支付500基本分。\n③：这张卡在对方场上没有卡通怪兽存在的场合，可以直接攻击。存在的场合，只能选择卡通怪兽作为攻击对象。\n④：场上的「卡通世界」被破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。自分フィールド上に「トゥーン・ワールド」が存在する場合のみ特殊召喚できる（レベル５以上はリリースが必要）。このカードは特殊召喚したターンには攻撃できない。このカードは５００ライフポイントを払わなければ攻撃宣言できない。相手フィールド上にトゥーンモンスターが存在しない場合、このカードは相手プレイヤーに直接攻撃する事ができる。存在する場合、トゥーンモンスターを攻撃対象に選択しなければならない。フィールド上の「トゥーン・ワールド」が破壊された時、このカードを破壊する。",
+          "postErrata": "このカードは通常召喚できない。\n自分フィールドに「トゥーン・ワールド」が存在する状態で、自分フィールドのモンスター１体をリリースした場合に特殊召喚できる。\n①：このカードは特殊召喚したターンには攻撃できない。\n②：このカードの攻撃宣言の際に、自分は５００ＬＰを払わなければならない。\n③：このカードは、相手フィールドにトゥーンモンスターが存在しない場合、直接攻撃できる。\n存在する場合、トゥーンモンスターしか攻撃対象に選択できない。\n④：フィールドの「トゥーン・ワールド」が破壊される時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "(This card is always treated as an \"Archfiend\" card.)\nCannot be Normal Summoned/Set. Can only be Special Summoned while you control \"Toon World\" (Tributes are required for monsters Level 5 or higher). Cannot attack the turn it is Special Summoned. You must pay 500 Life Points to declare an attack with this monster. If your opponent controls no Toon monsters, this card can attack your opponent directly. If they control a Toon monster, you must target a Toon monster for its attacks. If \"Toon World\" on the field is destroyed, destroy this card.",
+          "postErrata": "(This card is always treated as an \"Archfiend\" card.)\nCannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 1 monster, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다. 자신 필드 위에 \"툰 월드\"가 존재할 경우에만 특수 소환할 수 있다(레벨 5 이상은 릴리스가 필요). 이 카드는 특수 소환한 턴에는 공격할 수 없다. 이 카드는 500 라이프 포인트를 지불하지 않으면 공격 선언할 수 없다. 상대 필드 위에 툰 몬스터가 존재하지 않을 경우, 이 카드는 상대 플레이어에게 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 선택해야 한다. 필드 위의 \"툰 월드\"가 파괴되었을 때, 이 카드를 파괴한다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 필드에 \"툰 월드\"가 존재하고, 자신 필드의 몬스터 1장을 릴리스했을 경우에 특수 소환할 수 있다.\n①: 이 카드는 특수 소환한 턴에는 공격할 수 없다.\n②: 이 카드의 공격 선언 시기에, 자신은 500 LP를 지불해야 한다.\n③: 상대 필드에 툰 몬스터가 존재하지 않을 경우, 이 카드는 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 해야 한다.\n④: 필드의 \"툰 월드\"가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 38369349,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。仅在自己场上有「卡通世界」存在的场合才能特殊召唤（5星以上需要解放）。这张卡在特殊召唤的回合不能攻击。这张卡若不支付500基本分则不能攻击宣言。对方场上不存在卡通怪兽的场合，这张卡可以直接攻击对方玩家。存在的场合，必须选择卡通怪兽作为攻击对象。场上的「卡通世界」被破坏时，这张卡破坏。",
+          "postErrata": "这张卡不能通常召唤。自己场上有「卡通世界」存在，把自己场上2只怪兽解放的场合可以特殊召唤。\n①：这张卡在特殊召唤的回合不能攻击。\n②：这张卡的攻击宣言之际，自己必须支付500基本分。\n③：对方场上没有卡通怪兽存在的场合，这张卡可以直接攻击。存在的场合，必须把卡通怪兽作为攻击对象。\n④：场上的「卡通世界」被破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。自分フィールド上に「トゥーン・ワールド」が存在する場合のみ特殊召喚できる（レベル５以上はリリースが必要）。このカードは特殊召喚したターンには攻撃できない。このカードは５００ライフポイントを払わなければ攻撃宣言できない。相手フィールド上にトゥーンモンスターが存在しない場合、このカードは相手プレイヤーに直接攻撃する事ができる。存在する場合、トゥーンモンスターを攻撃対象に選択しなければならない。フィールド上の「トゥーン・ワールド」が破壊された時、このカードを破壊する。",
+          "postErrata": "このカードは通常召喚できない。\n自分フィールドに「トゥーン・ワールド」が存在する状態で、自分フィールドのモンスター２体をリリースした場合に特殊召喚できる。\n①：このカードは特殊召喚したターンには攻撃できない。\n②：このカードの攻撃宣言の際に、自分は５００ＬＰを払わなければならない。\n③：このカードは、相手フィールドにトゥーンモンスターが存在しない場合、直接攻撃できる。\n存在する場合、トゥーンモンスターしか攻撃対象に選択できない。\n④：フィールドの「トゥーン・ワールド」が破壊される時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "(This card is always treated as a \"Toon\" card.)\nCannot be Normal Summoned/Set. Can only be Special Summoned while you control \"Toon World\" (Tributes are required for monsters Level 5 or higher). Cannot attack the turn it is Special Summoned. You must pay 500 Life Points to declare an attack with this monster. If your opponent controls no Toon monsters, this card can attack your opponent directly. If they control a Toon monster, you must target a Toon monster for its attacks. If \"Toon World\" on the field is destroyed, destroy this card.",
+          "postErrata": "(This card is always treated as a \"Toon\" card.)\nCannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다. 자신 필드 위에 \"툰 월드\"가 존재할 경우에만 특수 소환할 수 있다(레벨 5 이상은 릴리스가 필요). 이 카드는 특수 소환한 턴에는 공격할 수 없다. 이 카드는 500 라이프 포인트를 지불하지 않으면 공격 선언할 수 없다. 상대 필드 위에 툰 몬스터가 존재하지 않을 경우, 이 카드는 상대 플레이어에게 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 선택해야 한다. 필드 위의 \"툰 월드\"가 파괴되었을 때, 이 카드를 파괴한다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 필드에 \"툰 월드\"가 존재하고, 자신 필드의 몬스터 2장을 릴리스했을 경우에 특수 소환할 수 있다.\n①: 이 카드는 특수 소환한 턴에는 공격할 수 없다.\n②: 이 카드의 공격 선언 시기에, 자신은 500 LP를 지불해야 한다.\n③: 상대 필드에 툰 몬스터가 존재하지 않을 경우, 이 카드는 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 해야 한다.\n④: 필드의 \"툰 월드\"가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 65458948,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。仅在自己场上有「卡通世界」存在的场合才能特殊召唤（5星以上需要解放）。这张卡在特殊召唤的回合不能攻击。这张卡若不支付500基本分则不能攻击宣言。对方场上不存在卡通怪兽的场合，这张卡可以直接攻击对方玩家。存在的场合，必须选择卡通怪兽作为攻击对象。场上的「卡通世界」被破坏时，这张卡破坏。",
+          "postErrata": "这张卡不能通常召唤。自己场上有「卡通世界」存在的场合可以特殊召唤。\n①：这张卡在特殊召唤的回合不能攻击。\n②：这张卡若不支付500基本分则不能攻击宣言。\n③：对方场上没有卡通怪兽存在的场合，这张卡可以直接攻击。存在的场合，必须把卡通怪兽作为攻击对象。\n④：场上的「卡通世界」被破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。自分フィールド上に「トゥーン・ワールド」が存在する場合のみ特殊召喚できる（レベル５以上はリリースが必要）。このカードは特殊召喚したターンには攻撃できない。このカードは５００ライフポイントを払わなければ攻撃宣言できない。相手フィールド上にトゥーンモンスターが存在しない場合、このカードは相手プレイヤーに直接攻撃する事ができる。存在する場合、トゥーンモンスターを攻撃対象に選択しなければならない。フィールド上の「トゥーン・ワールド」が破壊された時、このカードを破壊する。",
+          "postErrata": "このカードは通常召喚できない。\n自分フィールドに「トゥーン・ワールド」が存在する場合に特殊召喚できる。\n①：このカードは特殊召喚したターンには攻撃できない。\n②：このカードの攻撃宣言の際に、自分は５００ＬＰを払わなければならない。\n③：このカードは、相手フィールドにトゥーンモンスターが存在しない場合、直接攻撃できる。\n存在する場合、トゥーンモンスターしか攻撃対象に選択できない。\n④：フィールドの「トゥーン・ワールド」が破壊される時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Can only be Special Summoned while you control \"Toon World\" (Tributes are required for monsters Level 5 or higher). Cannot attack the turn it is Special Summoned. You must pay 500 Life Points to declare an attack with this monster. If your opponent controls no Toon monsters, this card can attack your opponent directly. If they control a Toon monster, you must target a Toon monster for its attacks. If \"Toon World\" on the field is destroyed, destroy this card.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand), while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 통상 소환할 수 없다. 자신 필드 위에 \"툰 월드\"가 존재할 경우에만 특수 소환할 수 있다(레벨 5 이상은 릴리스가 필요). 이 카드는 특수 소환한 턴에는 공격할 수 없다. 이 카드는 500 라이프 포인트를 지불하지 않으면 공격 선언할 수 없다. 상대 필드 위에 툰 몬스터가 존재하지 않을 경우, 이 카드는 상대 플레이어에게 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 선택해야 한다. 필드 위의 \"툰 월드\"가 파괴되었을 때, 이 카드를 파괴한다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 필드에 \"툰 월드\"가 존재할 경우에 특수 소환할 수 있다.\n①: 이 카드는 특수 소환한 턴에는 공격할 수 없다.\n②: 이 카드는 500 LP를 지불하지 않으면 공격 선언할 수 없다.\n③: 상대 필드에 툰 몬스터가 존재하지 않을 경우, 이 카드는 직접 공격할 수 있다. 존재할 경우, 툰 몬스터를 공격 대상으로 해야만 한다.\n④: 필드의 \"툰 월드\"가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 42386471,
+      "errataDate": "2015.06.06",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡在召唤·反转召唤·特殊召唤的回合不能攻击。自己场上有「卡通世界」存在，对方场上没有卡通怪兽存在的场合，这张卡可以直接攻击对方玩家。场上的「卡通世界」被破坏时，这张卡破坏。这张卡给与对方基本分战斗伤害时，随机丢弃对方1张手卡。",
+          "postErrata": "①：这张卡在召唤·反转召唤·特殊召唤的回合不能攻击。\n②：自己场上有「卡通世界」存在，对方场上没有卡通怪兽存在的场合，这张卡可以直接攻击。\n③：这张卡给与对方战斗伤害时才能发动。对方手卡随机选1张丢弃。\n④：场上的「卡通世界」被破坏时这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは召喚・反転召喚・特殊召喚したターンには攻撃できない。自分フィールド上に「トゥーン・ワールド」が存在し、相手フィールド上にトゥーンモンスターが存在しない場合、このカードは相手プレイヤーに直接攻撃する事ができる。フィールド上の「トゥーン・ワールド」が破壊された時、このカードを破壊する。このカードが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに１枚捨てる。",
+          "postErrata": "①：このカードは召喚・反転召喚・特殊召喚したターンには攻撃できない。\n②：自分フィールドに「トゥーン・ワールド」が存在し、相手フィールドにトゥーンモンスターが存在しない場合、このカードは直接攻撃できる。\n③：このカードが相手に戦闘ダメージを与えた時に発動できる。\n相手の手札をランダムに１枚捨てる。\n④：フィールドの「トゥーン・ワールド」が破壊される時にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "Cannot attack the turn it is Normal Summoned, Flip Summoned, or Special Summoned. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If \"Toon World\" on the field is destroyed, destroy this card. When this card inflicts battle damage to your opponent: Discard 1 random card from your opponent's hand.",
+          "postErrata": "Cannot attack the turn it is Normal Summoned, Flip Summoned, or Special Summoned. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack your opponent directly. If this card inflicts battle damage to your opponent: You can discard 1 random card from your opponent's hand. If \"Toon World\" on the field is destroyed, destroy this card."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 일반 소환 / 반전 소환 / 특수 소환한 턴에는 공격할 수 없다. 자신 필드 위에 \"툰 월드\"가 존재하고, 상대 필드 위에 툰 몬스터가 존재하지 않을 경우, 이 카드는 상대 플레이어에게 직접 공격할 수 있다. 필드 위의 \"툰 월드\"가 파괴되었을 때, 이 카드를 파괴한다. 이 카드가 상대 라이프에 전투 데미지를 주었을 때, 상대의 패를 무작위로 1장 버린다.",
+          "postErrata": "①: 이 카드는 일반 소환 / 반전 소환 / 특수 소환한 턴에는 공격할 수 없다.\n②: 자신 필드에 \"툰 월드\"가 존재하고, 상대 필드에 툰 몬스터가 존재하지 않을 경우, 이 카드는 직접 공격할 수 있다.\n③: 이 카드가 상대에게 전투 데미지를 주었을 때에 발동할 수 있다. 상대의 패를 무작위로 1장 고르고 버린다.\n④: 필드의 \"툰 월드\"가 파괴되었을 때에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 18605135,
+      "errataDate": "2017.01.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上有「海」存在的场合才能发动。只要场上有「海」存在，来自攻击怪兽的对自己的战斗伤害变成0。「海」不在场上存在时，这张卡破坏。",
+          "postErrata": "场上有「海」存在的场合才能把这张卡发动。\n①：只要场上有「海」存在，自己受到的战斗伤害变成0。\n②：场上没有「海」存在的场合这张卡破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上に「海」が存在する場合のみ発動する事ができる。フィールド上に「海」が存在する限り、攻撃モンスターから自分への戦闘ダメージは０になる。「海」がフィールド上に存在しなくなった時、このカードを破壊する。",
+          "postErrata": "フィールドに「海」が存在する場合にこのカードを発動できる。\n①：フィールドに「海」が存在する限り、自分が受ける戦闘ダメージは０になる。\n②：フィールドに「海」が存在しない場合にこのカードは破壊される。"
+        },
+        "en-US": {
+          "preErrata": "Activate only while \"Umi\" is on the field. As long as \"Umi\" remains face-up on the field, any battle damage you take from attacking monsters becomes 0. When \"Umi\" is removed from the field, destroy this card.",
+          "postErrata": "Activate only if \"Umi\" is on the field. While \"Umi\" is on the field, you take no battle damage. If \"Umi\" is not on the field, destroy this card."
+        },
+        "ko-KR": {
+          "preErrata": "필드 위에 \"바다\"가 존재할 경우에만 발동할 수 있다. 필드 위에 \"바다\"가 존재하는 한, 공격 몬스터로부터 자신에게로의 전투 데미지는 0 이 된다. \"바다\"가 필드 위에 존재하지 않게 되었을 때, 이 카드를 파괴한다.",
+          "postErrata": "필드에 \"바다\"가 존재할 경우에 이 카드를 발동할 수 있다.\n①: 필드에 \"바다\"가 존재하는 한, 자신이 받는 전투 데미지는 0 이 된다.\n②: 필드에 \"바다\"가 존재하지 않을 경우에 이 카드는 파괴된다."
+        }
+      }
+    },
+    {
+      "id": 47355498,
+      "errataDate": "2016.12.17",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上的名字带有「守墓」的怪兽的攻击力·守备力上升500。此外，对墓地的卡有涉及的魔法·陷阱·效果怪兽的效果无效化（仅移动自身的效果与改变墓地种族·属性的效果除外），双方不能把墓地的卡从游戏中除外。",
+          "postErrata": "①：场上的「守墓」怪兽的攻击力·守备力上升500。\n②：只要这张卡在场地区域存在，双方不能把墓地的卡除外，对墓地的卡有涉及的效果无效化并且不适用。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上の「墓守の」と名のついたモンスターの攻撃力・守備力は５００ポイントアップする。また、墓地のカードに効果が及ぶ魔法・罠・効果モンスターの効果は無効化され、お互いに墓地のカードをゲームから除外できない。",
+          "postErrata": "①：フィールドの「墓守」モンスターの攻撃力・守備力は５００アップする。\n②：このカードがフィールドゾーンに存在する限り、お互いに墓地のカードを除外できず、墓地のカードへ及ぶ効果は無効化され、適用されない。"
+        },
+        "en-US": {
+          "preErrata": "All \"Gravekeeper's\" monsters on the field gain 500 ATK and DEF. Cards in either player's Graveyard cannot be banished. Negate any card effect that would move a card in the Graveyard, other than itself, to a different place.",
+          "postErrata": "All \"Gravekeeper's\" monsters on the field gain 500 ATK/DEF. Cards in the GY cannot be banished. Negate any card effect that would move a card in the GY to a different place. Negate any card effect that changes Types or Attributes in the GY."
+        },
+        "ko-KR": {
+          "preErrata": "필드 위의 \"묘지기\"라는 이름이 붙은 몬스터의 공격력 / 수비력은 500 포인트 올린다. 또한, 묘지의 카드에 효과가 미치는 마법 / 함정 / 효과 몬스터의 효과는 무효화되며(자신만을 이동시키는 효과 및 묘지의 종족 / 속성을 변경하는 효과는 제외), 서로 묘지의 카드를 게임에서 제외할 수 없다.",
+          "postErrata": "①: 필드의 \"묘지기\" 몬스터의 공격력 / 수비력은 500 올린다.\n②: 이 카드가 필드 존에 존재하는 한, 서로 묘지의 카드를 제외할 수 없으며, 묘지의 카드에 미치는 효과는 무효화되고, 적용되지 않는다."
+        }
+      }
+    },
+    {
+      "id": 2926176,
+      "errataDate": "2017.07.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "包含把1张魔法·陷阱卡破坏的效果的魔法·陷阱卡的发动无效并破坏。",
+          "postErrata": "①：只以场上的魔法·陷阱卡1张为对象并要让那张卡破坏的魔法·陷阱卡发动时才能发动。那个发动无效并破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "魔法・罠カード１枚を破壊する効果を含む魔法・罠カードの発動を無効にし破壊する。",
+          "postErrata": "①：フィールドの魔法・罠カード１枚のみを対象として、そのカードを破壊する魔法・罠カードが発動した時に発動できる。\nその発動を無効にし破壊する。"
+        },
+        "en-US": {
+          "preErrata": "Negate the activation and the effect of a Spell or Trap Card that includes the effect of destroying 1 Spell or Trap Card and destroy it.",
+          "postErrata": "When a Spell/Trap Card is activated that targets only 1 Spell/Trap on the field to destroy it: Negate the activation, and if you do, destroy it."
+        },
+        "ko-KR": {
+          "preErrata": "마법/함정 카드 1장을 파괴하는 효과를 포함하는 마법/함정 카드의 발동과 효과를 무효로 하고, 그 카드를 파괴한다.",
+          "postErrata": "①: 필드의 마법 / 함정 카드 1장만을 대상으로 하고, 그 카드를 파괴하는 마법 / 함정 카드가 발동했을 때에 발동할 수 있다.\n그 발동을 무효로 하고 파괴한다."
+        }
+      }
+    },
+    {
+      "id": 5220687,
+      "errataDate": "2014.03.21",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "反转：可以从自己卡组把1只3星以下的兽族怪兽里侧守备表示特殊召唤。（反转时必发，发动时选择是否特殊召唤。）",
+          "postErrata": "①：这张卡反转的场合才能发动。从卡组把1只3星以下的兽族怪兽里侧守备表示特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "リバース：自分のデッキからレベル３以下の獣族モンスター１体を裏側守備表示で特殊召喚する事ができる。",
+          "postErrata": "①：このカードがリバースした場合に発動できる。\nデッキからレベル３以下の獣族モンスター１体を裏側守備表示で特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "FLIP: You can Special Summon 1 Level 3 or lower Beast-Type monster from your Deck in face-down Defense Position. (Activates mandatorily when flipped; choose at activation whether to Special Summon.)",
+          "postErrata": "If this card is flipped face-up: You can Special Summon 1 Level 3 or lower Beast monster from your Deck in face-down Defense Position."
+        },
+        "ko-KR": {
+          "preErrata": "리버스: 자신의 덱에서 레벨 3 이하의 야수족 몬스터 1장을 뒷면 수비 표시로 특수 소환할 수 있다. (리버스 시 강제 발동하며, 발동 시 특수 소환할지 선택한다.)",
+          "postErrata": "①: 이 카드가 리버스했을 경우에 발동할 수 있다.\n덱에서 레벨 3 이하의 야수족 몬스터 1장을 뒷면 수비 표시로 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 5861892,
+      "errataDate": "2026.07.25",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡不能通常召唤。把自己场上存在的3只怪兽送去墓地的场合才能特殊召唤。这张卡特殊召唤成功时，进行1次投掷硬币得到以下效果。\n●表：战斗破坏对方怪兽送去墓地时，可以从自己墓地把1张卡加入手卡。\n●里：这张卡为对象的效果怪兽的效果·魔法·陷阱卡的发动无效并破坏。每次这个效果把卡的发动无效，这张卡的攻击力下降1000。",
+          "postErrata": "这张卡不能通常召唤。仅在把自己场上3只怪兽送去墓地的场合才能特殊召唤。\n①：这张卡特殊召唤的场合发动。进行1次投掷硬币，根据那个正反面让这张卡得到以下效果。\n●表：这张卡战斗破坏对方怪兽送去墓地时，以自己墓地1张卡为对象才能发动。那张卡加入手卡。\n●里：以这张卡为对象的怪兽的效果·魔法·陷阱卡发动时发动。这张卡的攻击力下降1000，那个发动无效并破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードは通常召喚できない。自分フィールド上に存在するモンスター３体を墓地へ送った場合のみ特殊召喚する事ができる。このカードが特殊召喚に成功した時、コイントスを１回行い以下の効果を得る。\n●表：相手モンスターを戦闘によって破壊し墓地へ送った時、自分の墓地からカード１枚を選択して手札に加える事ができる。\n●裏：このカードを対象にする効果モンスターの効果・魔法・罠カードの発動を無効にし破壊する。この効果でカードの発動を無効にする度に、このカードの攻撃力は１０００ポイントダウンする。",
+          "postErrata": "このカードは通常召喚できない。\n自分フィールドのモンスター３体を墓地へ送った場合のみ特殊召喚できる。\n①：このカードが特殊召喚した場合に発動する。\nコイントスを１回行い、その裏表によってこのカードは以下の効果を得る。\n●表：このカードが戦闘で相手モンスターを破壊し墓地へ送った時、自分の墓地のカード１枚を対象として発動できる。\nそのカードを手札に加える。\n●裏：このカードを対象とするモンスターの効果・魔法・罠カードが発動した時に発動する。\nこのカードの攻撃力を１０００ダウンし、その発動を無効にし破壊する。"
+        },
+        "en-US": {
+          "preErrata": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by sending 3 monsters you control to the Graveyard, and cannot be Special Summoned by other ways. When this card is Special Summoned, toss a coin:\n●Heads: When this card destroys an opponent's monster by battle and sends it to the Graveyard, you can target 1 card in your Graveyard; add that target to your hand.\n●Tails: Negate the activation of a Spell Card, Trap Card, or Effect Monster's effect that targets this card, and destroy it. Each time an effect is negated by this effect, this card loses 1000 ATK.",
+          "postErrata": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by sending 3 monsters you control to the GY. If this card is Special Summoned: Toss a coin.\n●Heads: When this card destroys an opponent's monster by battle and sends it to the GY: You can target 1 card in your GY; add that target to your hand.\n●Tails: When a Spell/Trap Card, or monster effect, that targets this card is activated (Quick Effect): This card loses exactly 1000 ATK and you negate the activation, and if you do, destroy it."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드는 일반 소환/세트할 수 없다. 자신 필드 위에 존재하는 몬스터 3장을 묘지로 보냈을 경우에만 특수 소환할 수 있다. 이 카드가 특수 소환에 성공했을 때, 코인 토스를 1회 실행하고 이하의 효과를 얻는다.\n● 앞: 상대 몬스터를 전투에 의해서 파괴하고 묘지로 보냈을 때, 자신의 묘지에서 카드 1장을 패에 넣을 수 있다.\n● 뒤: 이 카드를 대상으로 하는 효과 몬스터의 효과/마법/함정 카드의 발동을 무효로 하고 파괴한다. 이 효과로 카드의 발동을 무효로 할 때마다, 이 카드의 공격력은 1000 포인트 내린다.",
+          "postErrata": "이 카드는 통상 소환할 수 없다.\n자신 필드의 몬스터 3장을 묘지로 보냈을 경우에만 특수 소환할 수 있다.\n①: 이 카드가 특수 소환했을 경우에 발동한다.\n코인 토스를 1회 실행하고, 그 앞뒷면에 따라 이 카드는 이하의 효과를 얻는다.\n● 앞: 이 카드가 전투로 상대 몬스터를 파괴하고 묘지로 보냈을 때, 자신 묘지의 카드 1장을 대상으로 하고 발동할 수 있다.\n그 카드를 패에 넣는다.\n● 뒤: 이 카드를 대상으로 하는 몬스터의 효과 / 마법 / 함정 카드가 발동했을 때에 발동한다.\n이 카드의 공격력을 1000 내리고, 그 발동을 무효로 하여 파괴한다."
+        }
+      }
+    },
+    {
+      "id": 16227556,
+      "errataDate": "2016.06.30",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "每次对方的准备阶段可以支付500基本分，随机看对方1张手卡。（同一个准备阶段中可以多次发动。）",
+          "postErrata": "①：对方准备阶段支付500基本分才能发动（同一准备阶段仅1次）。随机确认对方1张手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "相手のスタンバイフェイズ毎に５００ライフポイントを払う事で、ランダムに１枚相手の手札を見る事ができる。",
+          "postErrata": "①：相手スタンバイフェイズに５００ＬＰを払って発動できる。\n相手の手札をランダムに１枚確認する。"
+        },
+        "en-US": {
+          "preErrata": "During your opponent's Standby Phase, you can pay 500 Life Points to look at 1 random card in your opponent's hand (can be activated multiple times during the same Standby Phase).",
+          "postErrata": "Once per turn, during your opponent's Standby Phase: You can pay 500 LP; look at 1 random card in your opponent's hand."
+        },
+        "ko-KR": {
+          "preErrata": "상대의 스탠바이 페이즈마다 500 라이프 포인트를 지불하는 것으로, 무작위로 상대의 패를 1장 볼 수 있다. (동일한 스탠바이 페이즈 중에 몇 번이라도 발동할 수 있다.)",
+          "postErrata": "①: 상대 스탠바이 페이즈에 500 LP를 지불하고 발동할 수 있다(동일한 스탠바이 페이즈 중 1번만). 상대의 패를 무작위로 1장 확인한다."
+        }
+      }
+    },
+    {
+      "id": 42940404,
+      "errataDate": "2020.02.22",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "这张卡召唤成功时，可以从自己卡组把「机甲机械骨架」以外的1只名字带有「机甲」的怪兽加入手卡。1回合1次，自己的主要阶段时可以当作装备卡使用给自己场上的机械族怪兽装备，或者把装备解除以表侧攻击表示特殊召唤。（1只怪兽可以装备的同盟最多1张。装备怪兽被破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：这张卡召唤成功时才能发动。从卡组把「机甲机械骨架」以外的1只「机甲」怪兽加入手卡。\n②：1回合1次，可以从以下效果选择1个发动。\n●以自己场上1只机械族怪兽为对象，把这张卡当作装备卡使用给那只怪兽装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备的这张卡特殊召唤。"
+        },
+        "ja-JP": {
+          "preErrata": "このカードが召喚に成功した時、自分のデッキから「マシンナーズ・ギアフレーム」以外の「マシンナーズ」と名のついたモンスター１体を手札に加える事ができる。１ターンに１度、自分のメインフェイズ時に装備カード扱いとして自分フィールド上の機械族モンスターに装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが破壊される場合、代わりにこのカードを破壊する。）",
+          "postErrata": "①：このカードが召喚した時に発動できる。\nデッキから「マシンナーズ・ギアフレーム」以外の「マシンナーズ」モンスター１体を手札に加える。\n②：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの機械族モンスター１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。"
+        },
+        "en-US": {
+          "preErrata": "When this card is Normal Summoned, you can add 1 \"Machina\" monster from your Deck to your hand, except \"Machina Gearframe\". Once per turn, during your Main Phase, if you control this card on the field, you can equip it to a Machine-Type monster you control as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster would be destroyed, destroy this card instead.)",
+          "postErrata": "When this card is Normal Summoned: You can add 1 \"Machina\" monster from your Deck to your hand, except \"Machina Gearframe\". Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. If the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "이 카드가 일반 소환에 성공했을 때, 자신의 덱에서 \"머시너즈 기어프레임\" 이외의 \"머시너즈\"라는 이름이 붙은 몬스터 1장을 패에 넣을 수 있다. 1턴에 1번, 자신의 메인 페이즈시에 장착 카드로 취급하여 자신 필드 위의 기계족 몬스터에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 파괴될 경우, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 이 카드가 일반 소환에 성공했을 때에 발동할 수 있다. 덱에서 \"머시너즈 기어프레임\" 이외의 \"머시너즈\" 몬스터 1장을 패에 넣는다.\n②: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의 기계족 몬스터 1장을 대상으로 하고, 이 카드를 장착 카드로 취급하여 그 몬스터에 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착되어 있는 이 카드를 특수 소환한다."
+        }
+      }
+    },
+    {
+      "id": 78349103,
+      "errataDate": "2020.02.22",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "场上存在的这张卡被破坏送去墓地时，可以从自己卡组把1只同盟怪兽加入手卡。1回合1次，自己的主要阶段时可以当作装备卡使用给自己场上的机械族怪兽装备，或者把装备解除以表侧攻击表示特殊召唤。（1只怪兽可以装备的同盟最多1张。装备怪兽被破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以从以下效果选择1个发动。\n●以自己场上1只机械族怪兽为对象，把这张卡当作装备卡使用给那只怪兽装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备的这张卡特殊召唤。\n②：场上的这张卡被破坏送去墓地时才能发动。从卡组把1只同盟怪兽加入手卡。"
+        },
+        "ja-JP": {
+          "preErrata": "フィールド上に存在するこのカードが破壊され墓地へ送られた時、自分のデッキからユニオンモンスター１体を手札に加える事ができる。１ターンに１度、自分のメインフェイズ時に装備カード扱いとして自分フィールド上の機械族モンスターに装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが破壊される場合、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの機械族モンスター１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：フィールドのこのカードが破壊され墓地へ送られた時に発動できる。\nデッキからユニオンモンスター１体を手札に加える。"
+        },
+        "en-US": {
+          "preErrata": "When this card on the field is destroyed and sent to the Graveyard, you can add 1 Union Monster from your Deck to your hand. Once per turn, during your Main Phase, if you control this card on the field, you can equip it to a Machine-Type monster you control as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster would be destroyed, destroy this card instead.)",
+          "postErrata": "When this card on the field is destroyed and sent to the GY: You can add 1 Union monster from your Deck to your hand. Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. If the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "필드 위에 존재하는 이 카드가 파괴되어 묘지로 보내졌을 때, 자신의 덱에서 유니온 몬스터 1장을 패에 넣을 수 있다. 1턴에 1번, 자신의 메인 페이즈시에 장착 카드로 취급하여 자신 필드 위의 기계족 몬스터에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 파괴될 경우, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의 기계족 몬스터 1장을 대상으로 하고, 이 카드를 장착 카드로 취급하여 그 몬스터에 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착되어 있는 이 카드를 특수 소환한다.\n②: 필드의 이 카드가 파괴되어 묘지로 보내졌을 때에 발동할 수 있다. 덱에서 유니온 몬스터 1장을 패에 넣는다."
+        }
+      }
+    },
+    {
+      "id": 23265594,
+      "errataDate": "2016.06.18",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "1回合1次，自己的主要阶段时可以当作装备卡使用给自己场上的机械族怪兽装备，或者把装备解除以表侧攻击表示特殊召唤。只有用这个效果当作装备卡使用的场合，装备怪兽的攻击力·守备力上升500。（1只怪兽可以装备的同盟最多1张。装备怪兽被破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以从以下效果选择1个发动。\n●以自己场上1只机械族怪兽为对象，把这张卡当作装备卡使用给那只怪兽装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备的这张卡特殊召唤。\n②：装备怪兽的攻击力·守备力上升500。"
+        },
+        "ja-JP": {
+          "preErrata": "１ターンに１度、自分のメインフェイズ時に装備カード扱いとして自分フィールド上の機械族モンスターに装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。この効果で装備カード扱いになっている場合のみ、装備モンスターの攻撃力・守備力は５００ポイントアップする。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが破壊される場合、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの機械族モンスター１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：装備モンスターの攻撃力・守備力は５００アップする。"
+        },
+        "en-US": {
+          "preErrata": "Once per turn, during your Main Phase, if you control this card on the field, you can equip it to a Machine-Type monster you control as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. While equipped to a monster by this card's effect, increase the ATK and DEF of the equipped monster by 500 points. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster would be destroyed, destroy this card instead.)",
+          "postErrata": "Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. A monster equipped with this card gains 500 ATK/DEF, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "1턴에 1번, 자신의 메인 페이즈시에 장착 카드로 취급하여 자신 필드 위의 기계족 몬스터에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. 이 효과로 장착 카드 취급이 되어 있을 경우에만, 장착 몬스터의 공격력 / 수비력은 500 포인트 올린다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 파괴될 경우, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의 기계족 몬스터 1장을 대상으로 하고, 이 카드를 장착 카드 취급하여 그 몬스터에 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착되어 있는 이 카드를 특수 소환한다.\n②: 장착 몬스터의 공격력 / 수비력은 500 올린다."
+        }
+      }
+    },
+    {
+      "id": 67159705,
+      "errataDate": "2017.10.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "1回合1次，自己的主要阶段时可以当作装备卡使用给自己的「电子龙」以及以「电子龙」为融合素材的融合怪兽装备，或者把装备解除以表侧攻击表示特殊召唤。只有用这个效果当作装备卡使用的场合，1回合1次，可以让装备怪兽的攻击力下降1000（直到这张装备卡离场），把场上表侧表示存在的1只怪兽破坏。（1只怪兽可以装备的同盟最多1张。装备怪兽被破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以从以下效果选择1个发动。\n●以自己场上1只需以「电子龙」为素材的融合怪兽或者「电子龙」为对象，把这张卡当作装备卡使用给那只怪兽装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备的这张卡特殊召唤。\n②：1回合1次，以场上1只表侧表示怪兽为对象才能发动。装备怪兽的攻击力下降1000，作为对象的表侧表示怪兽破坏。"
+        },
+        "ja-JP": {
+          "preErrata": "１ターンに１度、自分のメインフェイズ時に装備カード扱いとして自分の「サイバー・ドラゴン」及び「サイバー・ドラゴン」を融合素材とする融合モンスターに装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。この効果で装備カード扱いになっている場合のみ、１ターンに１度、装備モンスターの攻撃力を１０００ポイントダウンし、フィールド上に表側表示で存在するモンスター１体を破壊できる。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが破壊される場合は、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの、「サイバー・ドラゴン」またはそのモンスターを素材とする融合モンスター１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：１ターンに１度、フィールドの表側表示モンスター１体を対象として発動できる。\n装備モンスターの攻撃力を１０００ダウンし、対象の表側表示モンスターを破壊する。"
+        },
+        "en-US": {
+          "preErrata": "Once per turn, during your Main Phase, if you control this card on the field, you can equip it to your \"Cyber Dragon\" or a Fusion Monster that lists \"Cyber Dragon\" as a Fusion Material Monster as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. While equipped to a monster by this card's effect, once per turn, you can have the equipped monster lose 1000 ATK (while equipped with this card) to destroy 1 face-up monster on the field. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster would be destroyed, destroy this card instead.)",
+          "postErrata": "Once per turn, you can either: Target 1 \"Cyber Dragon\" you control, or 1 Fusion Monster you control that lists \"Cyber Dragon\" as Fusion Material; equip this card to that target, OR: Unequip this card and Special Summon it. Once per turn, while equipped to a monster by this effect: You can target 1 face-up monster on the field; the equipped monster loses exactly 1000 ATK (even if this card leaves the field), and if it does, destroy that target. If the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "1턴에 1번, 자신의 메인 페이즈시에 장착 카드로 취급하여 자신의 \"사이버 드래곤\" 및 \"사이버 드래곤\"을 융합 소재로 하는 융합 몬스터에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. 이 효과로 장착 카드 취급이 되어 있을 경우에만, 1턴에 1번, 장착 몬스터의 공격력을 1000 포인트 내리고(이 카드가 필드를 벗어날 때까지), 필드 위에 앞면 표시로 존재하는 몬스터 1장을 파괴할 수 있다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 파괴될 경우에는, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의, \"사이버 드래곤\"을 소재로 하는 융합 몬스터 또는 \"사이버 드래곤\" 1장을 대상으로 하고, 이 카드를 장착 카드로 취급하여 그 몬스터에 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착되어 있는 이 카드를 특수 소환한다.\n②: 1턴에 1번, 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 장착 몬스터의 공격력을 1000 내리고, 대상의 앞면 표시 몬스터를 파괴한다."
+        }
+      }
+    },
+    {
+      "id": 64500000,
+      "errataDate": "2016.06.18",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "1回合只有1次在自己的主要阶段可以当作装备卡使用给自己的「X-首领加农」「Y-龙头」装备，或者把装备解除以表侧攻击表示特殊召唤。只有用这个效果当作装备卡使用时，装备怪兽的攻击力·守备力上升600。（1只怪兽可以装备的同盟最多1张。装备怪兽被战斗破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以把1个以下效果发动。\n●以自己场上1只「X-首领加农」或「Y-龙头」为对象，把这张卡当作装备魔法卡使用来装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备状态的这张卡特殊召唤。\n②：装备怪兽的攻击力·守备力上升600。"
+        },
+        "ja-JP": {
+          "preErrata": "１ターンに１度だけ自分のメインフェイズに装備カード扱いとして自分の「Ｘ－ヘッド・キャノン」「Ｙ－ドラゴン・ヘッド」に装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。この効果で装備カード扱いになっている時のみ、装備モンスターの攻撃力・守備力は６００ポイントアップする。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが戦闘によって破壊される場合は、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの、「Ｘ－ヘッド・キャノン」か「Ｙ－ドラゴン・ヘッド」１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：装備モンスターの攻撃力・守備力は６００アップする。"
+        },
+        "en-US": {
+          "preErrata": "Once per turn, during your Main Phase, if you control this card on the field, you can equip it to your \"X-Head Cannon\" or \"Y-Dragon Head\" as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. While equipped to a monster by this card's effect, increase the ATK and DEF of the equipped monster by 600 points. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster is destroyed as a result of battle, destroy this card instead.)",
+          "postErrata": "Once per turn, you can either: Target 1 \"X-Head Cannon\" or \"Y-Dragon Head\" you control; equip this card to that target, OR: Unequip this card and Special Summon it. A monster equipped with this card gains 600 ATK/DEF, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "1턴에 1번만 자신의 메인 페이즈에 장착 카드로 취급하여 자신의 \"X－헤드 캐논\" \"Y－드래곤 헤드\"에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. 이 효과로 장착 카드 취급이 되어 있을 때에만, 장착 몬스터의 공격력 / 수비력은 600 포인트 올린다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 전투에 의해서 파괴될 경우에는, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과를 1개 발동할 수 있다.\n● 자신 필드의, \"X－헤드 캐논\"이나 \"Y－드래곤 헤드\" 1장을 대상으로 하고, 이 카드를 장착 마법 카드로 취급하여 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착 상태의 이 카드를 특수 소환한다.\n②: 장착 몬스터의 공격력 / 수비력은 600 올린다."
+        }
+      }
+    },
+    {
+      "id": 65622692,
+      "errataDate": "2016.06.18",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "1回合只有1次在自己的主要阶段可以当作装备卡使用给自己的「X-首领加农」装备，或者把装备解除以表侧攻击表示特殊召唤。只有用这个效果当作装备卡使用时，装备怪兽的攻击力·守备力上升400。（1只怪兽可以装备的同盟最多1张。装备怪兽被战斗破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以把1个以下效果发动。\n●以自己场上1只「X-首领加农」为对象，把这张卡当作装备魔法卡使用来装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备状态的这张卡特殊召唤。\n②：装备怪兽的攻击力·守备力上升400。"
+        },
+        "ja-JP": {
+          "preErrata": "１ターンに１度だけ自分のメインフェイズに装備カード扱いとして自分の「Ｘ－ヘッド・キャノン」に装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。この効果で装備カード扱いになっている時のみ、装備モンスターの攻撃力・守備力は４００ポイントアップする。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが戦闘によって破壊される場合は、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの「Ｘ－ヘッド・キャノン」１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：装備モンスターの攻撃力・守備力は４００アップする。"
+        },
+        "en-US": {
+          "preErrata": "Once per turn, during your Main Phase, if you control this card on the field, you can equip it to your \"X-Head Cannon\" as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. While equipped to a monster by this card's effect, increase the ATK and DEF of the equipped monster by 400 points. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster is destroyed as a result of battle, destroy this card instead.)",
+          "postErrata": "Once per turn, you can either: Target 1 \"X-Head Cannon\" you control; equip this card to that target, OR: Unequip this card and Special Summon it. A monster equipped with this card gains 400 ATK/DEF, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead."
+        },
+        "ko-KR": {
+          "preErrata": "1턴에 1번만 자신의 메인 페이즈에 장착 카드로 취급하여 자신의 \"X－헤드 캐논\"에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. 이 효과로 장착 카드 취급이 되어 있을 때에만, 장착 몬스터의 공격력 / 수비력은 400 포인트 올린다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 전투에 의해서 파괴될 경우에는, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과를 1개 발동할 수 있다.\n● 자신 필드의 \"X－헤드 캐논\" 1장을 대상으로 하고, 이 카드를 장착 마법 카드로 취급하여 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착 상태의 이 카드를 특수 소환한다.\n②: 장착 몬스터의 공격력 / 수비력은 400 올린다."
+        }
+      }
+    },
+    {
+      "id": 96300057,
+      "errataDate": "2016.07.01",
+      "locales": {
+        "zh-CN": {
+          "preErrata": "1回合只有1次在自己的主要阶段可以当作装备卡使用给自己的「V-喷气虎」装备，或者把装备解除以表侧攻击表示特殊召唤。只有用这个效果当作装备卡使用时，装备怪兽的攻击力·守备力上升400。（1只怪兽可以装备的同盟最多1张。装备怪兽被战斗破坏的场合，作为代替把这张卡破坏。）",
+          "postErrata": "①：1回合1次，可以从以下效果选择1个发动。\n●以自己场上1只「V-喷气虎」为对象，把这张卡当作装备卡使用给那只怪兽装备。装备怪兽被战斗·效果破坏的场合，作为代替把这张卡破坏。\n●装备的这张卡特殊召唤。\n②：装备怪兽的攻击力·守备力上升400。"
+        },
+        "ja-JP": {
+          "preErrata": "１ターンに１度だけ自分のメインフェイズに装備カード扱いとして自分の「Ｖ－タイガー・ジェット」に装備、または装備を解除して表側攻撃表示で特殊召喚する事ができる。この効果で装備カード扱いになっている時のみ、装備モンスターの攻撃力・守備力は４００ポイントアップする。（１体のモンスターが装備できるユニオンは１枚まで。装備モンスターが戦闘によって破壊される場合は、代わりにこのカードを破壊する。）",
+          "postErrata": "①：１ターンに１度、以下の効果を１つ発動できる。\n●自分フィールドの「Ｖ－タイガー・ジェット」１体を対象とし、このカードを装備魔法カード扱いで装備する。\n装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。\n●装備状態のこのカードを特殊召喚する。\n②：装備モンスターの攻撃力・守備力は４００アップする。"
+        },
+        "en-US": {
+          "preErrata": "Once per turn, during your Main Phase, if you control this card on the field, you can equip it to your \"V-Tiger Jet\" as an Equip Card, OR unequip the Union equipment and Special Summon this card in face-up Attack Position. While equipped to a monster by this card's effect, increase the ATK and DEF of the equipped monster by 400 points. (1 monster can only be equipped with 1 Union Monster at a time. If the equipped monster is destroyed as a result of battle, destroy this card instead.)",
+          "postErrata": "Once per turn, you can either: Target 1 \"V-Tiger Jet\" you control; equip this card to that target, OR: Unequip this card and Special Summon it. If the equipped monster would be destroyed by battle or card effect, destroy this card instead. The equipped monster gains 400 ATK/DEF."
+        },
+        "ko-KR": {
+          "preErrata": "1턴에 1번만 자신의 메인 페이즈에 장착 카드로 취급하여 자신의 \"V－타이거 제트\"에 장착하거나, 장착을 해제하고 앞면 공격 표시로 특수 소환할 수 있다. 이 효과로 장착 카드 취급이 되어 있을 때에만, 장착 몬스터의 공격력 / 수비력은 400 포인트 올린다. (1장의 몬스터가 장착할 수 있는 유니온은 1장까지. 장착 몬스터가 전투에 의해서 파괴될 경우에는, 대신에 이 카드를 파괴한다.)",
+          "postErrata": "①: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.\n● 자신 필드의 \"V－타이거 제트\" 1장을 대상으로 하고, 이 카드를 장착 카드로 취급하여 그 몬스터에 장착한다. 장착 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴한다.\n● 장착되어 있는 이 카드를 특수 소환한다.\n②: 장착 몬스터의 공격력 / 수비력은 400 올린다."
+        }
+      }
+    }
+  ]
+}
