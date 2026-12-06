@@ -7,6 +7,7 @@ import { sendSelectEffectYnResponse } from "@/api";
 import { getUIContainer } from "@/container/compat";
 import { matStore } from "@/stores";
 
+import { closeCardModal } from "../CardModal";
 import { NeosModal } from "../NeosModal";
 
 interface YesNoModalProps {
@@ -67,6 +68,7 @@ export const YesNoModal: React.FC = () => {
 let rs: (response: boolean) => void = () => {};
 
 export const displayYesNoModal = async (msg: string) => {
+  closeCardModal();
   localStore.msg = msg;
   localStore.isOpen = true;
   const response = await new Promise<boolean>((resolve) => (rs = resolve));
