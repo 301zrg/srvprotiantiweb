@@ -56,6 +56,7 @@ export const SidebarFrame = ({
 }) => {
   const [expanded, setExpanded] = useState(false);
   const [active, setActive] = useState(tabs[0]?.key);
+  const sidebarRef = useRef<HTMLElement>(null);
   const content = useRef<HTMLDivElement>(null);
   const controls = useRef<HTMLDivElement>(null);
   const feedbackSlot = useRef<HTMLDivElement>(null);
@@ -85,9 +86,33 @@ export const SidebarFrame = ({
   useLayoutEffect(() => {
     if (!wide || !content.current) return;
     const update = () => {
+      const contentTop = content.current?.getBoundingClientRect().top ?? 180;
+      const sidebarHeight =
+        sidebarRef.current?.getBoundingClientRect().height ||
+        window.visualViewport?.height ||
+        window.innerHeight ||
+        0;
+      const controlsRect = controls.current?.getBoundingClientRect();
+      const lifeEl = controls.current?.firstElementChild as
+        | HTMLElement
+        | null
+        | undefined;
+      const lifeBottom =
+        lifeEl && lifeEl.offsetHeight > 0
+          ? Math.ceil((controlsRect?.top ?? 6) + lifeEl.offsetHeight + 6)
+          : Math.ceil((controlsRect?.top ?? 6) + 120);
+      const panelTop =
+        sidebarHeight > 0 &&
+        (sidebarHeight - contentTop < 420 || contentTop > sidebarHeight * 0.5)
+          ? Math.min(contentTop, lifeBottom)
+          : contentTop;
       document.documentElement.style.setProperty(
         "--duel-sidebar-content-top",
-        `${content.current?.getBoundingClientRect().top ?? 180}px`,
+        `${contentTop}px`,
+      );
+      document.documentElement.style.setProperty(
+        "--duel-sidebar-panel-top",
+        `${panelTop}px`,
       );
       document.documentElement.style.setProperty(
         "--duel-feedback-top",
@@ -105,11 +130,13 @@ export const SidebarFrame = ({
       document.documentElement.style.removeProperty(
         "--duel-sidebar-content-top",
       );
+      document.documentElement.style.removeProperty("--duel-sidebar-panel-top");
     };
   }, [wide, expanded]);
 
   return (
     <aside
+      ref={sidebarRef}
       className={wide ? styles.sidebar : styles.shell}
       data-testid={wide ? "duel-sidebar" : undefined}
       data-duel-sidebar={wide ? "true" : undefined}

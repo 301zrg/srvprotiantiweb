@@ -96,7 +96,11 @@
 
 .actions {
   display: flex;
-  flex: none;
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
   gap: 8px;
   margin-left: auto;
 }
