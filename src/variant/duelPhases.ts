@@ -58,3 +58,19 @@ export function phaseAction(
     if (target === "ep" && state.enableEp) return { source, response: 3 };
   }
 }
+
+/** Visual turn owner for PhaseBar: "self" highlights the near (bottom) side. */
+export function phaseTurnOwner({
+  observing,
+  currentPlayer,
+  observerView,
+  isSelfTurn,
+}: {
+  observing: boolean;
+  currentPlayer: number;
+  observerView: number;
+  isSelfTurn: boolean;
+}): "self" | "opponent" {
+  if (observing) return currentPlayer === observerView ? "self" : "opponent";
+  return isSelfTurn ? "self" : "opponent";
+}

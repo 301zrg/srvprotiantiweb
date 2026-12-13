@@ -8,6 +8,7 @@ import { getUIContainer } from "@/container/compat";
 import { useI18N } from "@/ui/I18N";
 import { getLanguage } from "@/variant";
 
+import { closeCardModal } from "../CardModal";
 import { NeosModal } from "../NeosModal";
 import styles from "./index.module.scss";
 
@@ -156,6 +157,7 @@ let rs: (arg?: any) => void = () => {};
 export const displayPositionModal = async (
   positions: ygopro.CardPosition[],
 ) => {
+  closeCardModal();
   localStore.positions = positions;
   localStore.isOpen = true;
   await new Promise<void>((resolve) => (rs = resolve));

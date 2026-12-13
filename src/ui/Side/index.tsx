@@ -2,12 +2,17 @@ import {
   CheckOutlined,
   FileSearchOutlined,
   MessageOutlined,
+  RetweetOutlined,
+  SettingOutlined,
+  SwapOutlined,
   UndoOutlined,
 } from "@ant-design/icons";
 import { App, Badge, Button } from "antd";
+import { shuffle } from "lodash-es";
 import { HTML5toTouch } from "rdndmb-html5-to-touch";
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { DndProvider } from "react-dnd-multi-backend";
+import { useTranslation } from "react-i18next";
 import { LoaderFunction, useNavigate } from "react-router-dom";
 import { useSnapshot } from "valtio";
 
@@ -18,10 +23,12 @@ import { useMediaQuery } from "@/hook";
 import { AudioActionType, changeScene } from "@/infra/audio";
 import { IDeck, matStore, roomStore, SideStage, sideStore } from "@/stores";
 import { requireSession } from "@/ui/requireSession";
+import { openSettingPanel } from "@/ui/Setting";
 import { deckMessages } from "@/variant/deckMessages";
 import { mobileMessages } from "@/variant/mobileMessages";
 
 import { CardDetail } from "../BuildDeck/CardDetail";
+import { compareCards } from "../BuildDeck/utils";
 import { ActionHistoryContent } from "../Duel/Message/ActionHistory";
 import { EndModal } from "../Duel/Message/EndModal";
 import { useI18N } from "../I18N";
@@ -43,6 +50,7 @@ export const Component: React.FC = () => {
   // Siding is part of the match: same chat order as the duel.
   const chat = useChat(false, true);
   const { language } = useI18N();
+  const { t: i18n } = useTranslation("BuildDeck");
   const text = deckMessages(language);
   const container = getUIContainer();
   const { message } = App.useApp();
@@ -113,6 +121,34 @@ export const Component: React.FC = () => {
     }
     updated[destination].push(card.id);
     // Save synchronously: a close event may follow before React commits.
+    sideStore.getEditor().draft = updated;
+    setDeck(updated);
+  };
+  const onShuffle = () => {
+    if (sideStore.stage !== SideStage.SIDE_CHANGING) return;
+    setFeedback(undefined);
+    const current = sideStore.getEditor().draft;
+    const updated = {
+      ...current,
+      main: shuffle(current.main),
+      extra: [...current.extra],
+      side: [...current.side],
+    };
+    sideStore.getEditor().draft = updated;
+    setDeck(updated);
+  };
+  const onSort = () => {
+    if (sideStore.stage !== SideStage.SIDE_CHANGING) return;
+    setFeedback(undefined);
+    const current = sideStore.getEditor().draft;
+    const sortZone = (ids: number[]) =>
+      [...ids].sort((a, b) => compareCards(fetchCard(a), fetchCard(b)));
+    const updated = {
+      ...current,
+      main: sortZone(current.main),
+      extra: sortZone(current.extra),
+      side: sortZone(current.side),
+    };
     sideStore.getEditor().draft = updated;
     setDeck(updated);
   };
@@ -256,6 +292,34 @@ export const Component: React.FC = () => {
                     />
                   </Badge>
                 )}
+                <Button
+                  data-testid="side-settings"
+                  size="small"
+                  icon={<SettingOutlined />}
+                  aria-label={mobileMessages(language).settings}
+                  title={mobileMessages(language).settings}
+                  onClick={() => openSettingPanel({ defaultKey: "operations" })}
+                >
+                  {!compact && mobileMessages(language).settings}
+                </Button>
+                <Button
+                  data-testid="side-shuffle"
+                  size="small"
+                  icon={<SwapOutlined />}
+                  disabled={stage !== SideStage.SIDE_CHANGING}
+                  onClick={onShuffle}
+                >
+                  {i18n("Shuffle")}
+                </Button>
+                <Button
+                  data-testid="side-sort"
+                  size="small"
+                  icon={<RetweetOutlined />}
+                  disabled={stage !== SideStage.SIDE_CHANGING}
+                  onClick={onSort}
+                >
+                  {text.autoSort}
+                </Button>
                 <Button
                   data-testid="side-reset"
                   size="small"

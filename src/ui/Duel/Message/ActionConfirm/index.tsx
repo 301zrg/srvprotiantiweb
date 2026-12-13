@@ -11,6 +11,8 @@ import { settingStore } from "@/stores/settingStore";
 import { useI18N } from "@/ui/I18N";
 import { duelInteractionMessages } from "@/variant/duelInteraction";
 
+import { closeCardModal } from "../CardModal";
+
 const store = proxy({ open: false, label: "" });
 let finish: (accepted: boolean) => void = () => {};
 
@@ -58,6 +60,7 @@ export const ActionConfirm = () => {
 
 function confirmAction(label: string, signal: AbortSignal) {
   if (signal.aborted) return Promise.resolve(false);
+  closeCardModal();
   finish(false);
   return new Promise<boolean>((resolve) => {
     store.label = label;
@@ -103,6 +106,7 @@ export async function runActiveAction(
     )
       return false;
     return lease.submit(() => {
+      closeCardModal();
       if (action.responseSource === "battle")
         sendSelectBattleCmdResponse(container.conn, action.response);
       else sendSelectIdleCmdResponse(container.conn, action.response);

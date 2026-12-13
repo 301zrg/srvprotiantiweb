@@ -305,11 +305,22 @@ export const PracticeBoard = ({
       data-fixed-view="0"
     >
       <div className="practice-life-bars">
-        {[0, 1].map((player) => (
-          <span key={player} data-turn={frame.turnPlayer === player}>
-            {frame.names[player]} · {frame.lp[player]} LP
-          </span>
-        ))}
+        {[1, 0].map((player) => {
+          const side = player === 1 ? "far" : "near";
+          return (
+            <span
+              key={player}
+              data-player={player}
+              data-side={side}
+              data-turn={frame.turnPlayer === player}
+            >
+              <em className="practice-life-side" data-side={side}>
+                {side === "far" ? `▲ ${words.topSide}` : `▼ ${words.bottomSide}`}
+              </em>{" "}
+              {frame.names[player]} · {frame.lp[player]} LP
+            </span>
+          );
+        })}
       </div>
       <SceneBoard
         className="practice-play-area"

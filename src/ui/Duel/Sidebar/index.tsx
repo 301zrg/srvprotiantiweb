@@ -26,8 +26,14 @@ export const DuelSidebar = ({ wide }: { wide: boolean }) => {
   const { language } = useI18N();
   const text = previewMessages(language);
   const revision = clientRevisionMessages(language);
-  const { turnCount, currentPlayer, selfType, observerSwapped, phase } =
-    useSnapshot(matStore);
+  const {
+    turnCount,
+    currentPlayer,
+    selfType,
+    observerView,
+    observerSwapped,
+    phase,
+  } = useSnapshot(matStore);
   const room = useSnapshot(roomStore);
   const game = useSnapshot(matchGame);
   const observing =
@@ -77,9 +83,24 @@ export const DuelSidebar = ({ wide }: { wide: boolean }) => {
               ),
             })}
           </div>
-          {!observing && currentPlayer >= 0 && (
-            <strong>
-              {matStore.isMe(currentPlayer)
+          {currentPlayer >= 0 && (
+            <strong
+              data-testid="duel-turn-owner"
+              data-side={
+                (
+                  observing
+                    ? currentPlayer === observerView
+                    : matStore.isMe(currentPlayer)
+                )
+                  ? "near"
+                  : "far"
+              }
+            >
+              {observing
+                ? currentPlayer === observerView
+                  ? `▼ ${text.bottomSide}`
+                  : `▲ ${text.topSide}`
+                : matStore.isMe(currentPlayer)
                 ? text.yourAction
                 : text.opponentAction}
             </strong>

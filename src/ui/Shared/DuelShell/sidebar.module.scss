@@ -33,6 +33,7 @@
 }
 .status { margin: 6px 0; font-size: 12px; line-height: 1.35; overflow-wrap: anywhere; }
 .status strong { display: block; color: #a8d4ff; font-weight: 500; }
+.status strong[data-side="far"] { color: #ffc2ce; }
 .tabs { display: flex; gap: 4px; flex: 0 0 auto; }
 .tabs button { flex: 1; min-width: 0; min-height: 44px; height: auto; padding: 4px; white-space: normal; font-size: 12px; }
 .content { flex: 1; min-height: 0; overflow-x: hidden; overflow-y: auto; scrollbar-width: thin; overscroll-behavior: contain; }

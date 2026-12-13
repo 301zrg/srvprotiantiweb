@@ -28,8 +28,14 @@
 .practice-card-power { position:absolute; bottom:-23px; left:0; right:0; background:#152333ed; font-size:15px; line-height:21px; pointer-events:none; white-space:nowrap; }
 .practice-mat-viewport > .practice-play-area { position:absolute; inset:36px 0 0; }
 .practice-life-bars { position:absolute; top:0; left:0; right:0; height:28px; display:flex; gap:8px; justify-content:space-between; pointer-events:none; font-size:12px; }
-.practice-life-bars span { max-width:48%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; background:#172436e6; padding:4px 6px; border-radius:5px; box-sizing:border-box; }
-.practice-life-bars span[data-turn="true"] { border:1px solid #8bddff; }
+.practice-life-bars span { max-width:48%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; background:#172436e6; padding:3px 6px; border-radius:5px; border:1px solid transparent; border-left-width:3px; box-sizing:border-box; }
+.practice-life-bars span[data-side="far"] { border-left-color:#c95f7a; }
+.practice-life-bars span[data-side="near"] { border-left-color:#36b9b0; }
+.practice-life-bars span[data-side="far"][data-turn="true"] { border-color:#ff9bb2; background:#462332eb; }
+.practice-life-bars span[data-side="near"][data-turn="true"] { border-color:#8bddff; background:#16384beb; }
+.practice-life-side { font-style:normal; font-size:10px; font-weight:700; padding:0 4px; border-radius:3px; }
+.practice-life-side[data-side="far"] { color:#ffd3dd; background:rgba(180,62,92,0.34); }
+.practice-life-side[data-side="near"] { color:#c2f4ff; background:rgba(20,130,150,0.34); }
 .practice-material-count { position:absolute; right:-4px; bottom:-4px; min-width:24px; padding:2px 4px; border:1px solid #ffd978; border-radius:5px; background:#29231af5; color:#fff0bb; font:bold 17px/20px sans-serif; pointer-events:none; }
 .practice-history { padding-left:22px; }
 .practice-history li { margin-bottom:12px; line-height:1.5; overflow-wrap:anywhere; }

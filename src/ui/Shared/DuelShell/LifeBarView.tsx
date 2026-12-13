@@ -4,7 +4,9 @@ import React, { type ReactNode, useEffect, useState } from "react";
 import { useSnapshot } from "valtio";
 
 import { settingStore } from "@/stores/settingStore";
+import { useI18N } from "@/ui/I18N";
 import { displayPlayerId } from "@/variant/playerIds";
+import { previewMessages } from "@/variant/previewMessages";
 
 import styles from "./lifeBar.module.scss";
 
@@ -59,11 +61,16 @@ const LifeBarItem: React.FC<LifeBarPlayer & { isMe: boolean }> = ({
   extra,
 }) => {
   const { hidePlayerIds } = useSnapshot(settingStore);
+  const { language } = useI18N();
+  const words = previewMessages(language);
   const animatedLife = useAnimatedLifeNumber(life);
+  const side = isMe ? "near" : "far";
   return (
     <div
       data-testid="duel-player-life"
       data-player={isMe ? "me" : "op"}
+      data-side={side}
+      data-active={active}
       data-controller={controller}
       data-life={life}
       style={{
@@ -75,12 +82,22 @@ const LifeBarItem: React.FC<LifeBarPlayer & { isMe: boolean }> = ({
       }}
     >
       <div
-        className={classNames(styles["life-bar"], {
+        className={classNames(styles["life-bar"], styles[side], {
+          [styles["life-bar-activated"]]: active,
           "life-bar-activated": active,
         })}
       >
-        <div className={styles.name} data-testid="duel-player-name">
-          {displayPlayerId(name, hidePlayerIds)}
+        <div className={styles.header}>
+          <span
+            className={styles.side}
+            data-testid="duel-player-side"
+            data-side={side}
+          >
+            {isMe ? `▼ ${words.bottomSide}` : `▲ ${words.topSide}`}
+          </span>
+          <div className={styles.name} data-testid="duel-player-name">
+            {displayPlayerId(name, hidePlayerIds)}
+          </div>
         </div>
         <div
           className={styles.life}

@@ -8,7 +8,7 @@ import { useSnapshot } from "valtio";
 import { Region, sendSelectMultiResponse } from "@/api";
 import { fetchStrings, getCardStr, ygopro } from "@/api";
 import { getUIContainer } from "@/container/compat";
-import { useMediaQuery, useMobileInterface } from "@/hook";
+import { useMobileInterface } from "@/hook";
 import { eventbus, Task } from "@/infra";
 import {
   cardStore,
@@ -26,7 +26,11 @@ import {
   onlineFieldSpot,
   toggleFieldSelection,
 } from "@/stores/fieldSelectionStore";
-import { showCardModal as displayCardModal } from "@/ui/Duel/Message/CardModal";
+import { settingStore } from "@/stores/settingStore";
+import {
+  closeCardModal,
+  showCardModal as displayCardModal,
+} from "@/ui/Duel/Message/CardModal";
 import { useI18N } from "@/ui/I18N";
 import { YgoCard } from "@/ui/Shared";
 import { counterDescription } from "@/ui/Shared/CardInformation";
@@ -75,9 +79,9 @@ export const Card: React.FC<{
   deckReversed: boolean;
 }> = React.memo(({ idx, overlayCount, hostPosition, deckReversed }) => {
   const container = getUIContainer();
-  const portrait = useMediaQuery("(orientation: portrait)");
   const mobile = useMobileInterface();
-  const actionFirst = portrait && mobile;
+  const { actionFirstCardMenu } = useSnapshot(settingStore);
+  const actionFirst = mobile || actionFirstCardMenu;
   const { language } = useI18N();
   const words = previewMessages(language);
   const card = cardStore.inner[idx];
@@ -282,6 +286,7 @@ export const Card: React.FC<{
         onClick: (event) => {
           // The menu is portaled; bubbling to the card would reopen its drawer.
           event.domEvent.stopPropagation();
+          closeCardModal();
           void runActiveAction(container, async (lease) => {
             // Freeze the response before a candidate window or confirmation.
             const candidates = cards
@@ -339,6 +344,7 @@ export const Card: React.FC<{
       icon: interactTypeToIcon(InteractType.ACTIVATE),
       onClick: (event) => {
         event.domEvent.stopPropagation();
+        closeCardModal();
         void runActiveAction(container, async (lease) => {
           const candidates = cards
             .map((card) => ({
@@ -445,6 +451,7 @@ export const Card: React.FC<{
     const onCardClick = (card: CardType) => {
       const selectInfo = card.selectInfo;
       if (selectInfo.selectable || selectInfo.selected) {
+        closeCardModal();
         if (selectInfo.response !== undefined) {
           sendSelectMultiResponse(container.conn, [selectInfo.response]);
           clearSelectInfo();

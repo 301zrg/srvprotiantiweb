@@ -93,6 +93,28 @@ try {
     }
     await page.locator(".replay-card").first().click();
     await expect(page.getByTestId("replay-card-detail")).toBeVisible();
+    if (name === "tablet") {
+      const detailWrapper = page
+        .getByTestId("replay-card-detail")
+        .locator("xpath=ancestor::div[contains(@class,'ant-drawer-content-wrapper')]");
+      const detailRect = await detailWrapper.boundingBox();
+      assert.ok(
+        detailRect.y < start.height * 0.45 && detailRect.height >= 420,
+        `Docked replay card detail too low or short: y=${detailRect.y}, h=${detailRect.height}`,
+      );
+      const lifeRects = await page
+        .getByTestId("duel-player-life")
+        .evaluateAll((els) =>
+          els.map((el) => {
+            const r = el.getBoundingClientRect();
+            return { top: r.top, bottom: r.bottom };
+          }),
+        );
+      assert.ok(
+        lifeRects.every((r) => r.bottom <= detailRect.y + 1),
+        "Docked replay card detail must not cover life bars",
+      );
+    }
     await page.getByTestId("replay-card-detail-close").click();
     await page.waitForTimeout(800);
 
