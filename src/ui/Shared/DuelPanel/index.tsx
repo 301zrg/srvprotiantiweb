@@ -108,7 +108,7 @@ export function DuelPanel({
           ? {
               top: shortSidebar
                 ? "max(8px, env(safe-area-inset-top))"
-                : "var(--duel-sidebar-content-top, 180px)",
+                : "var(--duel-sidebar-panel-top, var(--duel-sidebar-content-top, 180px))",
               bottom: shortSidebar
                 ? "max(8px, env(safe-area-inset-bottom))"
                 : 0,

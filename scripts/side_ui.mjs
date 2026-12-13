@@ -193,7 +193,13 @@ try {
       if (mobile) {
         assert.equal(density.columns, profile.columns);
         assert.ok(density.cardWidth >= 44 && density.cardWidth < 75);
-        for (const id of ["side-reset", "side-confirm"])
+        for (const id of [
+          "side-settings",
+          "side-shuffle",
+          "side-sort",
+          "side-reset",
+          "side-confirm",
+        ])
           assert.ok((await page.getByTestId(id).boundingBox()).height >= 44);
       }
       const scroll = page.getByTestId("side-scroll-area");
@@ -229,6 +235,30 @@ try {
         );
       };
       await checkBottom();
+      if (lang === "zh" && (profile.name === "desktop" || profile.name === "portrait")) {
+        await page.getByTestId("side-settings").click();
+        await expect(page.getByTestId("settings-close")).toBeVisible();
+        await page.getByTestId("settings-close").click();
+        await expect(page.getByTestId("settings-close")).toHaveCount(0);
+        await page.getByTestId("side-shuffle").click();
+        const shuffled = await snapshot();
+        assert.deepEqual(
+          [...shuffled.main].sort((a, b) => a - b),
+          [...fixture.main].sort((a, b) => a - b),
+          "Side shuffle must preserve main deck cards",
+        );
+        await page.getByTestId("side-sort").click();
+        const sortedOnce = await snapshot();
+        assert.deepEqual(
+          [...sortedOnce.main].sort((a, b) => a - b),
+          [...fixture.main].sort((a, b) => a - b),
+          "Side sort must preserve main deck cards",
+        );
+        await page.getByTestId("side-sort").click();
+        assert.deepEqual(await snapshot(), sortedOnce, "Side sort must be deterministic");
+        await page.getByTestId("side-reset").click();
+        assert.deepEqual(await snapshot(), fixture);
+      }
       if (mobile && lang === "zh") {
         // Exercise the last column repeatedly: a tap must move exactly one card,
         // with no auto-aligned popup appearing or competing with the touch target.
@@ -411,6 +441,9 @@ try {
         submitted,
       );
       await expect(page.getByTestId("side-confirm")).toBeDisabled();
+      await expect(page.getByTestId("side-shuffle")).toBeDisabled();
+      await expect(page.getByTestId("side-sort")).toBeDisabled();
+      await expect(page.getByTestId("side-settings")).toBeEnabled();
       await expect(page.getByTestId("side-feedback")).toHaveAttribute(
         "role",
         "status",
@@ -492,6 +525,9 @@ try {
       await page.evaluate(() => window.__sideTest.receive([2, 0, 19, 7]));
       await page.evaluate(() => window.__sideTest.receive([1, 0, 8]));
       await expect(page.getByTestId("side-confirm")).toBeDisabled();
+      await expect(page.getByTestId("side-shuffle")).toBeDisabled();
+      await expect(page.getByTestId("side-sort")).toBeDisabled();
+      await expect(page.getByTestId("side-settings")).toBeEnabled();
       await page.evaluate((deck) => window.__sideTest.prepare(deck), fixture);
       await page.evaluate(() => window.__sideTest.receive([2, 0, 19, 1]));
       // Core may send DUEL_START + MSG_WIN + DUEL_END when the peer leaves
