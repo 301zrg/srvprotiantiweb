@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "resources-staging" / "1103"
 ERRATA_OVERRIDES = SOURCE / "errata-text-overrides.json"
 AUDIT = ROOT / "docs" / "1103-resource-audit.json"
-REVISION = "1103-201103-v4"
+REVISION = "1103-201103-v5"
 OUTPUT = ROOT / "public" / "environment"
 REVISION_DIR = OUTPUT / REVISION
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -106,12 +106,17 @@ def load_display_edits(canonical_data, dual):
                 if cid in desc[locale] or cid in dual[locale]:
                     raise ValueError(f"Overlapping display edit: {locale} {cid}")
                 desc[locale][cid] = edit
+    approved_hints = json.loads(AUDIT.read_text(encoding="utf-8"))["displayRevisionV5"]["effectHintFields"]
+    seen_hints = set()
     for card in data["effectHints"]:
         base = int(card["id"])
-        if base != 80402389 or set(card["locales"]) != set(LOCALES):
-            raise ValueError("Unapproved effect hint card or locale")
+        expected = approved_hints.get(str(base))
+        actual = {locale: sorted(edits) for locale, edits in card["locales"].items()}
+        if base in seen_hints or not actual or actual != expected or not set(actual) <= set(LOCALES):
+            raise ValueError("Unapproved or duplicate effect hint card or locale")
+        seen_hints.add(base)
         for locale, edits in card["locales"].items():
-            if set(edits) != {f"str{i}" for i in range(2, 14)}:
+            if not edits or not set(edits) <= {f"str{i}" for i in range(1, 17)}:
                 raise ValueError("Unapproved effect hint fields")
             for field, edit in edits.items():
                 validate(edit)
@@ -121,6 +126,8 @@ def load_display_edits(canonical_data, dual):
                 if cid in hints[locale]:
                     raise ValueError("Duplicate effect hints")
                 hints[locale][cid] = edits
+    if seen_hints != {int(cid) for cid in approved_hints}:
+        raise ValueError("Missing approved hint cards")
     return desc, hints
 
 

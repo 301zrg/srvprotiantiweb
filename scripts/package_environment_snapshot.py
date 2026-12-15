@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = "1103-201103-v4"
+REVISION = "1103-201103-v5"
 # One snapshot per immutable revision; older snapshots stay in Git as published records.
 SNAPSHOT = "environment-" + REVISION.rsplit("-", 1)[1]
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")

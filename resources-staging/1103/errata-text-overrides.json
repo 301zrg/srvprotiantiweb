@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "1103-201103-v4",
+  "revision": "1103-201103-v5",
   "headers": {
     "zh-CN": {
       "active": "【1103 生效效果（勘误前）】",
@@ -6329,6 +6329,171 @@
           "reason": "historic face-up condition"
         }
       }
+    },
+    {
+      "id": 16304628,
+      "locales": {
+        "zh-CN": {
+          "before": "「元素英雄」怪兽＋地属性怪兽\n这张卡不用融合召唤不能特殊召唤。\n①：这张卡融合召唤成功的场合，以对方场上1只表侧表示怪兽为对象发动。直到回合结束时，那只怪兽的攻击力变成一半，这张卡的攻击力上升那个数值。",
+          "after": "「元素英雄」怪兽＋地属性怪兽\n这张卡不用融合召唤不能特殊召唤。\n①：这张卡融合召唤成功的场合，以对方场上1只表侧表示怪兽为对象发动。直到这个回合的结束阶段时，那只怪兽的攻击力变成一半，这张卡的攻击力上升那个数值。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/08 21:33:50 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A5%E3%83%BB%EF%BC%A8%EF%BC%A5%EF%BC%B2%EF%BC%AF%20%E3%82%AC%E3%82%A4%E3%82%A2%E3%80%8B&age=66"
+        },
+        "ja-JP": {
+          "before": "「Ｅ・ＨＥＲＯ」モンスター＋地属性モンスター\t\nこのカードは融合召喚でしか特殊召喚できない。\n①：このカードが融合召喚した場合、相手フィールドの表側表示モンスター１体を対象として発動する。\nターン終了時まで、そのモンスターの攻撃力を半分にし、このカードの攻撃力はその数値分アップする。",
+          "after": "「Ｅ・ＨＥＲＯ」モンスター＋地属性モンスター\t\nこのカードは融合召喚でしか特殊召喚できない。\n①：このカードが融合召喚した場合、相手フィールドの表側表示モンスター１体を対象として発動する。\nこのターンのエンドフェイズ時まで、そのモンスターの攻撃力を半分にし、このカードの攻撃力はその数値分アップする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/08 21:33:50 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A5%E3%83%BB%EF%BC%A8%EF%BC%A5%EF%BC%B2%EF%BC%AF%20%E3%82%AC%E3%82%A4%E3%82%A2%E3%80%8B&age=66"
+        },
+        "en-US": {
+          "before": "1 \"Elemental HERO\" monster + 1 EARTH monster\nMust be Fusion Summoned. If this card is Fusion Summoned: Target 1 face-up monster your opponent controls; until the end of this turn, its ATK is halved, and if it is, this card gains that lost ATK.",
+          "after": "1 \"Elemental HERO\" monster + 1 EARTH monster\nMust be Fusion Summoned. If this card is Fusion Summoned: Target 1 face-up monster your opponent controls; until the End Phase of this turn, its ATK is halved, and if it is, this card gains that lost ATK.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/08 21:33:50 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A5%E3%83%BB%EF%BC%A8%EF%BC%A5%EF%BC%B2%EF%BC%AF%20%E3%82%AC%E3%82%A4%E3%82%A2%E3%80%8B&age=66"
+        },
+        "ko-KR": {
+          "before": "\"엘리멘틀 히어로\" 몬스터 ＋ 땅 속성 몬스터\t\n이 카드는 융합 소환으로밖에 특수 소환할 수 없다.\n①: 이 카드가 융합 소환에 성공했을 경우, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동한다. 턴 종료시까지, 그 몬스터의 공격력을 절반으로 하고, 이 카드의 공격력은 그 수치만큼 올린다.",
+          "after": "\"엘리멘틀 히어로\" 몬스터 ＋ 땅 속성 몬스터\t\n이 카드는 융합 소환으로밖에 특수 소환할 수 없다.\n①: 이 카드가 융합 소환에 성공했을 경우, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동한다. 이 턴의 엔드 페이즈시까지, 그 몬스터의 공격력을 절반으로 하고, 이 카드의 공격력은 그 수치만큼 올린다.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/08 21:33:50 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A5%E3%83%BB%EF%BC%A8%EF%BC%A5%EF%BC%B2%EF%BC%AF%20%E3%82%AC%E3%82%A4%E3%82%A2%E3%80%8B&age=66"
+        }
+      }
+    },
+    {
+      "id": 34022290,
+      "locales": {
+        "zh-CN": {
+          "before": "①：自己墓地没有怪兽存在的场合，这张卡可以从手卡特殊召唤。\n②：把这张卡装备的自己场上1张装备魔法卡送去墓地，以对方墓地最多3只怪兽为对象才能发动。那些怪兽除外。这张卡的攻击力直到回合结束时上升这个效果除外的怪兽数量×500。",
+          "after": "①：自己墓地没有怪兽存在的场合，这张卡可以从手卡特殊召唤。\n②：把这张卡装备的自己场上1张装备魔法卡送去墓地，以对方墓地最多3只怪兽为对象才能发动。那些怪兽除外。这张卡的攻击力直到这个回合的结束阶段时上升这个效果除外的怪兽数量×500。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/12 09:59:30 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%A2%E3%83%88%E3%82%B9%E3%80%8B&age=52"
+        },
+        "ja-JP": {
+          "before": "①：自分の墓地にモンスターが存在しない場合、このカードは手札から特殊召喚できる。\n②：このカードに装備された自分フィールドの装備魔法カード１枚を墓地へ送り、相手の墓地のモンスターを３体まで対象として発動できる。\nそのモンスターを除外する。\nこのカードの攻撃力はターン終了時まで、この効果で除外したモンスターの数×５００アップする。",
+          "after": "①：自分の墓地にモンスターが存在しない場合、このカードは手札から特殊召喚できる。\n②：このカードに装備された自分フィールドの装備魔法カード１枚を墓地へ送り、相手の墓地のモンスターを３体まで対象として発動できる。\nそのモンスターを除外する。\nこのカードの攻撃力はこのターンのエンドフェイズ時まで、この効果で除外したモンスターの数×５００アップする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/12 09:59:30 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%A2%E3%83%88%E3%82%B9%E3%80%8B&age=52"
+        },
+        "en-US": {
+          "before": "If you have no monsters in your GY, you can Special Summon this card (from your hand). You can send 1 of your Equip Spells equipped to this card to the GY, then target up to 3 monsters in your opponent's GY; banish those targets, and if you do, this card gains 500 ATK for each monster banished by this effect, until the end of this turn.",
+          "after": "If you have no monsters in your GY, you can Special Summon this card (from your hand). You can send 1 of your Equip Spells equipped to this card to the GY, then target up to 3 monsters in your opponent's GY; banish those targets, and if you do, this card gains 500 ATK for each monster banished by this effect, until the End Phase of this turn.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/12 09:59:30 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%A2%E3%83%88%E3%82%B9%E3%80%8B&age=52"
+        }
+      }
+    },
+    {
+      "id": 74825788,
+      "locales": {
+        "zh-CN": {
+          "before": "①：以自己场上1只表侧表示怪兽为对象才能发动。那只怪兽的攻击力直到回合结束时上升500，这个回合那只怪兽向守备表示怪兽攻击的场合，给与对方为攻击力超过那个守备力的数值的战斗伤害。",
+          "after": "①：以自己场上1只表侧表示怪兽为对象才能发动。那只怪兽的攻击力直到这个回合的结束阶段时上升500，且在此期间那只怪兽向守备表示怪兽攻击的场合，给与对方为攻击力超过那个守备力的数值的战斗伤害。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/24 16:55:14 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A8%E2%88%92%E3%83%92%E3%83%BC%E3%83%88%E3%83%8F%E3%83%BC%E3%83%88%E3%80%8B&age=51"
+        },
+        "ja-JP": {
+          "before": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。\nそのモンスターの攻撃力はターン終了時まで５００アップし、このターンそのモンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。",
+          "after": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。\nそのモンスターの攻撃力はこのターンのエンドフェイズ時まで５００アップし、その間そのモンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/24 16:55:14 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A8%E2%88%92%E3%83%92%E3%83%BC%E3%83%88%E3%83%8F%E3%83%BC%E3%83%88%E3%80%8B&age=51"
+        },
+        "en-US": {
+          "before": "Target 1 face-up monster you control; until the end of this turn, it gains 500 ATK, and if it attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
+          "after": "Target 1 face-up monster you control; until the End Phase of this turn, it gains 500 ATK, and if it attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/24 16:55:14 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A8%E2%88%92%E3%83%92%E3%83%BC%E3%83%88%E3%83%8F%E3%83%BC%E3%83%88%E3%80%8B&age=51"
+        },
+        "ko-KR": {
+          "before": "①: 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 공격력은 턴 종료시까지 500 올리고, 이 턴에 그 몬스터가 수비 표시 몬스터를 공격했을 경우, 그 수비력을 공격력이 넘은 만큼만 상대에게 전투 데미지를 준다.",
+          "after": "①: 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 공격력은 이 턴의 엔드 페이즈시까지 500 올리고, 그 동안 그 몬스터가 수비 표시 몬스터를 공격했을 경우, 그 수비력을 공격력이 넘은 만큼만 상대에게 전투 데미지를 준다.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/24 16:55:14 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A8%E2%88%92%E3%83%92%E3%83%BC%E3%83%88%E3%83%8F%E3%83%BC%E3%83%88%E3%80%8B&age=51"
+        }
+      }
+    },
+    {
+      "id": 75498415,
+      "locales": {
+        "zh-CN": {
+          "before": "①：对方场上有怪兽存在，自己场上没有怪兽存在的场合，这张卡可以不用解放作通常召唤。\n②：1回合1次，自己主要阶段1以自己场上1只「黑羽」怪兽为对象才能发动。那只怪兽的攻击力直到回合结束时上升那只怪兽以外的场上的「黑羽」怪兽的攻击力的合计数值。这个效果发动的回合，不用作为对象的怪兽不能攻击。",
+          "after": "①：对方场上有怪兽存在，自己场上没有怪兽存在的场合，这张卡可以不用解放作通常召唤。\n②：1回合1次，自己主要阶段1以自己场上1只「黑羽」怪兽为对象才能发动。那只怪兽的攻击力直到这个回合的结束阶段时上升那只怪兽以外的场上的「黑羽」怪兽的攻击力的合计数值。这个效果发动的回合，不用作为对象的怪兽不能攻击。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/06/02 13:33:08 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A2%EF%BC%A6%E2%88%92%E6%9A%81%E3%81%AE%E3%82%B7%E3%83%AD%E3%83%83%E3%82%B3%E3%80%8B&age=76"
+        },
+        "ja-JP": {
+          "before": "①：相手フィールドにのみモンスターが存在する場合、このカードはリリースなしで通常召喚できる。\n②：１ターンに１度、自分メインフェイズ１に自分フィールドの「ＢＦ」モンスター１体を対象として発動できる（この効果を発動するターン、対象のモンスターしか攻撃できない）。\nそのモンスターの攻撃力はターン終了時まで、そのモンスター以外のフィールドの「ＢＦ」モンスターの攻撃力の合計分アップする。",
+          "after": "①：相手フィールドにのみモンスターが存在する場合、このカードはリリースなしで通常召喚できる。\n②：１ターンに１度、自分メインフェイズ１に自分フィールドの「ＢＦ」モンスター１体を対象として発動できる（この効果を発動するターン、対象のモンスターしか攻撃できない）。\nそのモンスターの攻撃力はこのターンのエンドフェイズ時まで、そのモンスター以外のフィールドの「ＢＦ」モンスターの攻撃力の合計分アップする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/06/02 13:33:08 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A2%EF%BC%A6%E2%88%92%E6%9A%81%E3%81%AE%E3%82%B7%E3%83%AD%E3%83%83%E3%82%B3%E3%80%8B&age=76"
+        },
+        "en-US": {
+          "before": "If only your opponent controls a monster, you can Normal Summon/Set this card without Tributing. Once per turn, during your Main Phase 1: You can target 1 \"Blackwing\" monster you control; until the end of this turn, it gains ATK equal to the combined ATK of all \"Blackwing\" monsters currently on the field, except itself, also for the rest of this turn, you can only attack with that monster.",
+          "after": "If only your opponent controls a monster, you can Normal Summon/Set this card without Tributing. Once per turn, during your Main Phase 1: You can target 1 \"Blackwing\" monster you control; until the End Phase of this turn, it gains ATK equal to the combined ATK of all \"Blackwing\" monsters currently on the field, except itself, also for the rest of this turn, you can only attack with that monster.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/06/02 13:33:08 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A2%EF%BC%A6%E2%88%92%E6%9A%81%E3%81%AE%E3%82%B7%E3%83%AD%E3%83%83%E3%82%B3%E3%80%8B&age=76"
+        },
+        "ko-KR": {
+          "before": "①: 상대 필드에 몬스터가 존재하고, 자신 필드에 몬스터가 존재하지 않을 경우, 이 카드는 릴리스 없이 통상 소환할 수 있다.\n②: 1턴에 1번, 자신 메인 페이즈 1에 자신 필드의 \"BF(블랙 페더)\" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 공격력은 턴 종료시까지, 그 몬스터 이외의 필드의 \"BF(블랙 페더)\" 몬스터의 공격력의 합계만큼 올린다. 이 효과를 발동하는 턴에, 대상의 몬스터밖에 공격할 수 없다.",
+          "after": "①: 상대 필드에 몬스터가 존재하고, 자신 필드에 몬스터가 존재하지 않을 경우, 이 카드는 릴리스 없이 통상 소환할 수 있다.\n②: 1턴에 1번, 자신 메인 페이즈 1에 자신 필드의 \"BF(블랙 페더)\" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 공격력은 이 턴의 엔드 페이즈시까지, 그 몬스터 이외의 필드의 \"BF(블랙 페더)\" 몬스터의 공격력의 합계만큼 올린다. 이 효과를 발동하는 턴에, 대상의 몬스터밖에 공격할 수 없다.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/06/02 13:33:08 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%EF%BC%A2%EF%BC%A6%E2%88%92%E6%9A%81%E3%81%AE%E3%82%B7%E3%83%AD%E3%83%83%E3%82%B3%E3%80%8B&age=76"
+        }
+      }
+    },
+    {
+      "id": 78211862,
+      "locales": {
+        "zh-CN": {
+          "before": "①：丢弃1张手卡，以场上1只表侧表示怪兽为对象才能发动。那只怪兽的攻击力直到回合结束时上升1500。",
+          "after": "①：丢弃1张手卡，以场上1只表侧表示怪兽为对象才能发动。那只怪兽的攻击力直到这个回合的结束阶段时上升1500。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/05/16 11:30:06 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%80%8B&age=22"
+        },
+        "ja-JP": {
+          "before": "①：手札を１枚捨て、フィールドの表側表示モンスター１体を対象として発動できる。\nそのモンスターの攻撃力はターン終了時まで１５００アップする。",
+          "after": "①：手札を１枚捨て、フィールドの表側表示モンスター１体を対象として発動できる。\nそのモンスターの攻撃力はこのターンのエンドフェイズ時まで１５００アップする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/05/16 11:30:06 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%80%8B&age=22"
+        },
+        "en-US": {
+          "before": "Discard 1 card, then target 1 face-up monster on the field; that target gains 1500 ATK until the end of this turn.",
+          "after": "Discard 1 card, then target 1 face-up monster on the field; that target gains 1500 ATK until the End Phase of this turn.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/05/16 11:30:06 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%80%8B&age=22"
+        }
+      }
+    },
+    {
+      "id": 81059524,
+      "locales": {
+        "zh-CN": {
+          "before": "①：这张卡战斗破坏对方怪兽送去墓地的场合发动。给与对方500伤害。\n②：只要这张卡在怪兽区域存在，每次自己或者对方把通常·速攻魔法卡发动，直到回合结束时这张卡的攻击力上升各200。",
+          "after": "①：这张卡战斗破坏对方怪兽送去墓地的场合发动。给与对方500伤害。\n②：只要这张卡在怪兽区域存在，每次自己或者对方把通常·速攻魔法卡发动，直到这个回合的结束阶段时这张卡的攻击力上升各200。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/23 23:18:15 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%87%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%82%B9%E3%83%88%E3%82%AC%E3%83%AB%E3%83%95%E3%80%8B&age=45"
+        },
+        "ja-JP": {
+          "before": "①：このカードが戦闘で相手モンスターを破壊し墓地へ送った場合に発動する。\n相手に５００ダメージを与える。\n②：このカードがモンスターゾーンに存在する限り、自分か相手が通常・速攻魔法カードを発動する度に、このカードの攻撃力はターン終了時まで２００アップする。",
+          "after": "①：このカードが戦闘で相手モンスターを破壊し墓地へ送った場合に発動する。\n相手に５００ダメージを与える。\n②：このカードがモンスターゾーンに存在する限り、自分か相手が通常・速攻魔法カードを発動する度に、このカードの攻撃力はこのターンのエンドフェイズ時まで２００アップする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/23 23:18:15 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%87%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%82%B9%E3%83%88%E3%82%AC%E3%83%AB%E3%83%95%E3%80%8B&age=45"
+        },
+        "en-US": {
+          "before": "If this card destroys an opponent's monster by battle and sends it to the Graveyard: Inflict 500 damage to your opponent. Each time a Normal or Quick-Play Spell Card resolves, this card gains 200 ATK until the end of this turn.",
+          "after": "If this card destroys an opponent's monster by battle and sends it to the Graveyard: Inflict 500 damage to your opponent. Each time a Normal or Quick-Play Spell Card resolves, this card gains 200 ATK until the End Phase of this turn.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/23 23:18:15 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%87%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%82%B9%E3%83%88%E3%82%AC%E3%83%AB%E3%83%95%E3%80%8B&age=45"
+        },
+        "ko-KR": {
+          "before": "①: 이 카드가 전투로 상대 몬스터를 파괴하고 묘지로 보냈을 경우에 발동한다. 상대에게 500 데미지를 준다.\n②: 이 카드가 몬스터 존에 존재하는 한, 자신 또는 상대가 일반 / 속공 마법 카드를 발동할 때마다, 턴 종료시까지 이 카드의 공격력은 200 씩 올린다.",
+          "after": "①: 이 카드가 전투로 상대 몬스터를 파괴하고 묘지로 보냈을 경우에 발동한다. 상대에게 500 데미지를 준다.\n②: 이 카드가 몬스터 존에 존재하는 한, 자신 또는 상대가 일반 / 속공 마법 카드를 발동할 때마다, 이 턴의 엔드 페이즈시까지 이 카드의 공격력은 200 씩 올린다.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/07/23 23:18:15 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%83%87%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%82%B9%E3%83%88%E3%82%AC%E3%83%AB%E3%83%95%E3%80%8B&age=45"
+        }
+      }
+    },
+    {
+      "id": 85087012,
+      "locales": {
+        "zh-CN": {
+          "before": "①：1回合1次，从自己卡组上面把最多3张卡送去墓地才能发动。这张卡的攻击力直到回合结束时上升因为这个效果发动而送去墓地的卡数量×500。\n②：自己场上的这张卡被破坏送去墓地的场合发动。自己抽1张。",
+          "after": "①：1回合1次，从自己卡组上面把最多3张卡送去墓地才能发动。这张卡的攻击力直到这个回合的结束阶段时上升因为这个效果发动而送去墓地的卡数量×500。\n②：自己场上的这张卡被破坏送去墓地的场合发动。自己抽1张。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/04 20:47:29 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%8B&age=45"
+        },
+        "ja-JP": {
+          "before": "①：１ターンに１度、自分のデッキの上からカードを３枚まで墓地へ送って発動できる。\nこのカードの攻撃力はターン終了時まで、この効果を発動するために墓地へ送ったカードの数×５００アップする。\n②：自分フィールドのこのカードが破壊され墓地へ送られた場合に発動する。\n自分は１枚ドローする。",
+          "after": "①：１ターンに１度、自分のデッキの上からカードを３枚まで墓地へ送って発動できる。\nこのカードの攻撃力はこのターンのエンドフェイズ時まで、この効果を発動するために墓地へ送ったカードの数×５００アップする。\n②：自分フィールドのこのカードが破壊され墓地へ送られた場合に発動する。\n自分は１枚ドローする。",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/04 20:47:29 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%8B&age=45"
+        },
+        "en-US": {
+          "before": "Once per turn: You can choose a number from 1 to 3, then send that many cards from the top of your Deck to the GY; this card gains 500 ATK for each card sent to the GY this way, until the end of this turn. If this card you control is destroyed and sent to your GY: Draw 1 card.",
+          "after": "Once per turn: You can choose a number from 1 to 3, then send that many cards from the top of your Deck to the GY; this card gains 500 ATK for each card sent to the GY this way, until the End Phase of this turn. If this card you control is destroyed and sent to your GY: Draw 1 card.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/04 20:47:29 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%8B&age=45"
+        },
+        "ko-KR": {
+          "before": "①: 1턴에 1번, 자신의 덱 위에서 카드를 3장까지 묘지로 보내고 발동할 수 있다. 이 카드의 공격력은 턴 종료시까지, 이 효과를 발동하기 위해 묘지로 보낸 카드의 수 × 500 올린다.\n②: 자신 필드의 이 카드가 파괴되어 묘지로 보내졌을 경우에 발동한다. 자신은 덱에서 1장 드로우한다.",
+          "after": "①: 1턴에 1번, 자신의 덱 위에서 카드를 3장까지 묘지로 보내고 발동할 수 있다. 이 카드의 공격력은 이 턴의 엔드 페이즈시까지, 이 효과를 발동하기 위해 묘지로 보낸 카드의 수 × 500 올린다.\n②: 자신 필드의 이 카드가 파괴되어 묘지로 보내졌을 경우에 발동한다. 자신은 덱에서 1장 드로우한다.",
+          "reason": "旧卡文或当期裁定明确为结束阶段内到期；仅调整期限，不改其他条款。历史证据：2011/08/04 20:47:29 https://yugioh-wiki.net/index.php?cmd=backup&page=%E3%80%8A%E3%82%AB%E3%83%BC%E3%83%89%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%8B&age=45"
+        }
+      }
     }
   ],
   "effectHints": [
@@ -6533,6 +6698,1016 @@
           "str13": {
             "before": "",
             "after": "레벨 12 곤충족을 패에 넣는다"
+          }
+        }
+      }
+    },
+    {
+      "id": 1845204,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 4081825,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 8581705,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 10591919,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 11760174,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Prevent Spell/Trap Card activations"
+          }
+        }
+      }
+    },
+    {
+      "id": 14644902,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 14878871,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 18302224,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 24644634,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 27821104,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 28890974,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 30860696,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Reduce ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": 30936186,
+      "locales": {
+        "zh-CN": {
+          "str5": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str5": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str5": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str5": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 32314730,
+      "locales": {
+        "zh-CN": {
+          "str5": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str5": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str5": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str5": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 33900648,
+      "locales": {
+        "zh-CN": {
+          "str5": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str5": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str5": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str5": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 37630732,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "受到效果伤害"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果ダメージを受ける"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Take effect damage"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과 데미지를 받는다"
+          }
+        }
+      }
+    },
+    {
+      "id": 40240595,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "更新回合计数"
+          },
+          "str1": {
+            "before": "",
+            "after": "装备"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "ターンカウントを進める"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Advance the turn counter"
+          },
+          "str1": {
+            "before": "",
+            "after": "Equip"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "턴 카운트를 진행한다"
+          },
+          "str1": {
+            "before": "",
+            "after": "장착"
+          }
+        }
+      }
+    },
+    {
+      "id": 41201555,
+      "locales": {
+        "zh-CN": {
+          "str5": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str5": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str5": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str5": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 52248570,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          },
+          "str1": {
+            "before": "",
+            "after": "Gain ATK"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 53039326,
+      "locales": {
+        "zh-CN": {
+          "str4": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str4": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str4": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str4": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 57728570,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "更新回合计数"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "ターンカウントを進める"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Advance the turn counter"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "턴 카운트를 진행한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 59023523,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Make ATK 2000"
+          }
+        }
+      }
+    },
+    {
+      "id": 59042331,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Halve ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": 61740673,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 63749102,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Reduce ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": 64437633,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "将效果适用的怪兽返回手牌"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを手札に戻す"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Return the affected monster to the hand"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 패로 되돌린다"
+          }
+        }
+      }
+    },
+    {
+      "id": 65450690,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 66165755,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "除外效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを除外する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Banish the affected monster"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 제외한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 72204747,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 73729209,
+      "locales": {
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Gain ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": 77565204,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "处理融合召唤的回合计数"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "融合召喚のターンカウントを処理する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Process the Fusion Summon turn counter"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "융합 소환의 턴 카운트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 78387742,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "将效果适用的怪兽返回手牌"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを手札に戻す"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Return the affected monster to the hand"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 패로 되돌린다"
+          }
+        }
+      }
+    },
+    {
+      "id": 78552773,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "将效果适用的怪兽返回手牌"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを手札に戻す"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Return the affected monster to the hand"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 패로 되돌린다"
+          }
+        }
+      }
+    },
+    {
+      "id": 80367387,
+      "locales": {
+        "zh-CN": {
+          "str5": {
+            "before": "",
+            "after": "维持处理"
+          }
+        },
+        "ja-JP": {
+          "str5": {
+            "before": "",
+            "after": "維持コストの処理"
+          }
+        },
+        "en-US": {
+          "str5": {
+            "before": "",
+            "after": "Resolve maintenance cost"
+          }
+        },
+        "ko-KR": {
+          "str5": {
+            "before": "",
+            "after": "유지 코스트를 처리한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 85138716,
+      "locales": {
+        "zh-CN": {
+          "str2": {
+            "before": "",
+            "after": "破坏效果适用的怪兽"
+          }
+        },
+        "ja-JP": {
+          "str2": {
+            "before": "",
+            "after": "効果を適用したモンスターを破壊する"
+          }
+        },
+        "en-US": {
+          "str2": {
+            "before": "",
+            "after": "Destroy the affected monster(s)"
+          }
+        },
+        "ko-KR": {
+          "str2": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 파괴한다"
+          }
+        }
+      }
+    },
+    {
+      "id": 86742443,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "给予对方1000伤害"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "相手に1000ダメージを与える"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Inflict 1000 damage to your opponent"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "상대에게 1000 데미지를 준다"
+          }
+        }
+      }
+    },
+    {
+      "id": 94484482,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "将效果适用的怪兽返回手牌"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "効果を適用したモンスターを手札に戻す"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Return the affected monster to the hand"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "효과를 적용한 몬스터를 패로 되돌린다"
+          }
+        }
+      }
+    },
+    {
+      "id": 95507060,
+      "locales": {
+        "zh-CN": {
+          "str1": {
+            "before": "",
+            "after": "破坏自己场上所有表侧植物族怪兽"
+          }
+        },
+        "ja-JP": {
+          "str1": {
+            "before": "",
+            "after": "自分フィールドの表側表示の植物族モンスターを全て破壊する"
+          }
+        },
+        "en-US": {
+          "str1": {
+            "before": "",
+            "after": "Destroy all face-up Plant monsters you control"
+          }
+        },
+        "ko-KR": {
+          "str1": {
+            "before": "",
+            "after": "자신 필드의 앞면 표시 식물족 몬스터를 전부 파괴한다"
           }
         }
       }

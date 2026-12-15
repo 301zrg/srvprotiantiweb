@@ -13,7 +13,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "public" / "environment" / "1103-201103-v4"
+BASE = ROOT / "public" / "environment" / "1103-201103-v5"
 OVERRIDES = json.loads((ROOT / "resources-staging" / "1103" / "errata-text-overrides.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((BASE / "manifest.json").read_text(encoding="utf-8"))
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -45,7 +45,7 @@ def verify_v3_diff(canonical):
     data = {row[0]: row for row in canonical}
     dual, _ = load_errata_overrides(data)
     singles, hints = load_display_edits(data, dual)
-    approved = set(json.loads((ROOT / "docs" / "1103-resource-audit.json").read_text(encoding="utf-8"))["displayRevisionV4"]["approvedCanonicalIds"])
+    approved = set(json.loads((ROOT / "docs" / "1103-resource-audit.json").read_text(encoding="utf-8"))["displayRevisionV5"]["approvedCanonicalIds"])
     allowed = approved | {row[0] for row in canonical if row[2] in approved}
     changed = set()
     assert json.loads((BASE.parent / "current.json").read_text(encoding="utf-8"))["revision"] == BASE.name
@@ -73,14 +73,14 @@ def verify_v3_diff(canonical):
                         index = 2 + int(field[3:])
                         assert (old[index] or "") == edit["before"]
                         expected[index] = edit["after"]
-                    assert tuple(expected) == new, f"Unexpected v3/v4 difference: {locale} {cid}"
+                    assert tuple(expected) == new, f"Unexpected v3/v5 difference: {locale} {cid}"
                     if old != new:
                         assert cid in allowed, f"Unapproved change: {locale} {cid}"
                         changed.add(cid)
                         count += 1
                 record = MANIFEST["locales"][locale]
                 assert record["singleTextCorrectionCount"] == len(singles[locale])
-                assert record["effectHintFieldCount"] == sum(map(len, hints[locale].values())) == 12
+                assert record["effectHintFieldCount"] == sum(map(len, hints[locale].values()))
                 print(f"{locale}: {count} changed rows; every field checked against immutable v3")
     assert changed == allowed, (sorted(allowed - changed), sorted(changed - allowed))
     print(f"Approved changes only: {len(approved)} canonical cards, {len(changed)} raw IDs")
