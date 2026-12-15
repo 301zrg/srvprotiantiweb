@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "1103-201103-v6",
+  "revision": "1103-201103-v7",
   "headers": {
     "zh-CN": {
       "active": "【1103 生效效果（勘误前）】",
@@ -4204,11 +4204,11 @@
           "postErrata": "只要这张卡在自己场上表侧表示存在，每次对方把魔法·陷阱卡发动，自己场上表侧表示存在的名字带有「自然」的怪兽的攻击力直到那个回合结束时上升500。"
         },
         "ja-JP": {
-          "preErrata": "①：相手が魔法・罠カードを発動する度に、このカードはエンドフェイズ時まで以下の効果を得る。\n●自分フィールドの「ナチュル」モンスターの攻撃力は５００アップする。\nチェーンブロックを作らない永続効果で、相手の魔法・罠カードの効果処理後に適用する。既に表側表示の魔法・罠の効果の発動には適用しない。",
+          "preErrata": "このカードが自分フィールド上に表側表示で存在する限り、相手が魔法・罠カードを発動する度に、自分フィールド上に表側表示で存在する「ナチュル」と名のついたモンスターの攻撃力はそのターンのエンドフェイズ時まで５００ポイントアップする。\nチェーンブロックを作らない永続効果で、相手の魔法・罠カードの効果処理後に適用する。既に表側表示の魔法・罠の効果の発動には適用しない。",
           "postErrata": "①：相手が魔法・罠カードを発動する度に、このカードはターン終了時まで以下の効果を得る。\n●自分フィールドの「ナチュル」モンスターの攻撃力は５００アップする。"
         },
         "en-US": {
-          "preErrata": "Each time your opponent activates a Spell/Trap Card, until the End Phase all \"Naturia\" monsters you control will gain 500 ATK.\nThis is a Continuous Effect that does not start a Chain; apply the gain after the opponent’s Spell/Trap Card resolves, not when an effect of an already face-up Spell/Trap is activated.",
+          "preErrata": "While this card is face-up on your field, each time your opponent activates a Spell/Trap Card, the face-up \"Naturia\" monsters you control gain 500 ATK until the End Phase.\nThis is a Continuous Effect that does not start a Chain; apply the gain after the opponent’s Spell/Trap Card resolves, not when an effect of an already face-up Spell/Trap is activated.",
           "postErrata": "Each time your opponent activates a Spell/Trap Card, for the rest of this turn all \"Naturia\" monsters you control will gain 500 ATK."
         },
         "ko-KR": {
@@ -4358,7 +4358,7 @@
           "postErrata": "自己场上名字带有「六武众」的怪兽进行过战斗的场合，直到这个回合结束时自己场上名字带有「六武众」的怪兽的攻击力上升300。"
         },
         "ja-JP": {
-          "preErrata": "①：このカードが魔法＆罠ゾーンに存在する限り、自分の「六武衆」モンスターが戦闘を行ったダメージステップ終了時に存在していた、自分フィールドの「六武衆」モンスターの攻撃力はエンドフェイズ時まで３００アップする。\nこの効果はチェーンブロックを作らない。",
+          "preErrata": "自分フィールド上の「六武衆」と名のついたモンスターが戦闘を行った場合、このターンのエンドフェイズ時まで自分フィールド上の「六武衆」と名のついたモンスターの攻撃力は３００ポイントアップする。\nこの効果はチェーンブロックを作らない。",
           "postErrata": "①：このカードが魔法＆罠ゾーンに存在する限り、自分の「六武衆」モンスターが戦闘を行ったダメージステップ終了時に存在していた、自分フィールドの「六武衆」モンスターの攻撃力はターン終了時まで３００アップする。"
         },
         "en-US": {
@@ -4992,19 +4992,19 @@
       "errataDate": "2014.07.10",
       "locales": {
         "zh-CN": {
-          "preErrata": "把这张卡解放发动。自己场上表侧表示存在的1只名字带有「正义盟军」的怪兽的攻击力直到这个回合的结束阶段时变成其原本攻击力的2倍。",
+          "preErrata": "把这张卡解放发动。自己场上表侧表示存在的1只名字带有「正义盟军」的怪兽的原本攻击力直到这个回合的结束阶段时变成2倍。",
           "postErrata": "把这张卡解放发动。自己场上表侧表示存在的1只名字带有「正义盟军」的怪兽的攻击力直到这个回合结束时变成其原本攻击力的2倍。"
         },
         "ja-JP": {
-          "preErrata": "①：このカードをリリースし、自分フィールドの「Ａ・Ｏ・Ｊ」モンスター１体を対象として発動できる。\nその自分の「Ａ・Ｏ・Ｊ」モンスターの攻撃力をエンドフェイズ時まで元々の攻撃力の倍にする。",
+          "preErrata": "このカードをリリースして発動する。\n自分フィールド上に表側表示で存在する「Ａ・Ｏ・Ｊ」と名のついたモンスター１体の元々の攻撃力をこのターンのエンドフェイズ時まで倍にする。",
           "postErrata": "①：このカードをリリースし、自分フィールドの「Ａ・Ｏ・Ｊ」モンスター１体を対象として発動できる。\nその自分の「Ａ・Ｏ・Ｊ」モンスターの攻撃力をターン終了時まで元々の攻撃力の倍にする。"
         },
         "en-US": {
-          "preErrata": "You can Tribute this card, then target 1 \"Ally of Justice\" monster you control; that target's ATK becomes double its original ATK until the End Phase.",
+          "preErrata": "You can Tribute this card, then target 1 face-up \"Ally of Justice\" monster you control; double that monster’s original ATK until the End Phase.",
           "postErrata": "You can Tribute this card, then target 1 \"Ally of Justice\" monster you control; that target's ATK becomes double its original ATK until the end of this turn."
         },
         "ko-KR": {
-          "preErrata": "이 카드를 릴리스하고 발동한다. 자신 필드 위에 앞면 표시로 존재하는 \"A·O·J\"라는 이름이 붙은 몬스터 1장의 공격력을 이 턴의 엔드 페이즈시까지 원래 공격력의 배로 한다.",
+          "preErrata": "이 카드를 릴리스하고 발동한다. 자신 필드 위에 앞면 표시로 존재하는 \"A·O·J\"라는 이름이 붙은 몬스터 1장의 원래 공격력을 이 턴의 엔드 페이즈시까지 배로 한다.",
           "postErrata": "이 카드를 릴리스하고 발동한다. 자신 필드 위에 앞면 표시로 존재하는 \"A·O·J\"라는 이름이 붙은 몬스터 1장의 공격력을 이 턴 종료시까지 원래 공격력의 배로 한다."
         }
       }
