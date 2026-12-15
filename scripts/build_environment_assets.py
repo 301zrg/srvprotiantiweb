@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "resources-staging" / "1103"
 ERRATA_OVERRIDES = SOURCE / "errata-text-overrides.json"
 AUDIT = ROOT / "docs" / "1103-resource-audit.json"
-REVISION = "1103-201103-v5"
+REVISION = "1103-201103-v6"
 OUTPUT = ROOT / "public" / "environment"
 REVISION_DIR = OUTPUT / REVISION
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -106,7 +106,7 @@ def load_display_edits(canonical_data, dual):
                 if cid in desc[locale] or cid in dual[locale]:
                     raise ValueError(f"Overlapping display edit: {locale} {cid}")
                 desc[locale][cid] = edit
-    approved_hints = json.loads(AUDIT.read_text(encoding="utf-8"))["displayRevisionV5"]["effectHintFields"]
+    approved_hints = json.loads(AUDIT.read_text(encoding="utf-8"))["displayRevisionV6"]["effectHintFields"]
     seen_hints = set()
     for card in data["effectHints"]:
         base = int(card["id"])

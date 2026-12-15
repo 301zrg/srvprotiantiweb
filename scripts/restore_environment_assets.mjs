@@ -1,5 +1,5 @@
 // Restore the exact reviewed resource bytes without Python's optional sqlite3.
-// Also restores the previous immutable v2, v3 and v4 directories (without overwriting current.json)
+// Also restores the previous immutable v2, v3, v4 and v5 directories (without overwriting current.json)
 // so published MCP v0.1.0 clients pinned to v2 keep working during migration.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -9,12 +9,13 @@ import { fileURLToPath } from "node:url";
 import { gunzipSync } from "node:zlib";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const revision = "1103-201103-v5";
-const snapshot = "environment-v5";
+const revision = "1103-201103-v6";
+const snapshot = "environment-v6";
 const compatRevisions = [
   { revision: "1103-201103-v2", snapshot: "environment-v2" },
   { revision: "1103-201103-v3", snapshot: "environment-v3" },
   { revision: "1103-201103-v4", snapshot: "environment-v4" },
+  { revision: "1103-201103-v5", snapshot: "environment-v5" },
 ];
 const locales = ["zh-CN", "en-US", "ja-JP", "ko-KR"];
 const staged = join(root, "resources-staging", "1103");
