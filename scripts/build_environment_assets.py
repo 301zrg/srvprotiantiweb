@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "resources-staging" / "1103"
 ERRATA_OVERRIDES = SOURCE / "errata-text-overrides.json"
 AUDIT = ROOT / "docs" / "1103-resource-audit.json"
-REVISION = "1103-201103-v3"
+REVISION = "1103-201103-v4"
 OUTPUT = ROOT / "public" / "environment"
 REVISION_DIR = OUTPUT / REVISION
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -47,7 +47,7 @@ def lf_digest(path: Path) -> str:
 
 def load_errata_overrides(canonical_data: dict[int, tuple]) -> tuple[dict[str, dict[int, str]], int]:
     data = json.loads(ERRATA_OVERRIDES.read_text(encoding="utf-8"))
-    if data.get("schemaVersion") != 1 or data.get("revision") != REVISION:
+    if data.get("schemaVersion") != 2 or data.get("revision") != REVISION:
         raise ValueError("Errata overrides schema/revision mismatch")
     headers = data["headers"]
     alias_groups: dict[int, list[int]] = {}
@@ -81,6 +81,47 @@ def load_errata_overrides(canonical_data: dict[int, tuple]) -> tuple[dict[str, d
                     raise ValueError(f"Overlapping errata alias id: {cid}")
                 expanded[locale][cid] = dual
     return expanded, len(expanded["zh-CN"])
+
+
+def load_display_edits(canonical_data, dual):
+    data = json.loads(ERRATA_OVERRIDES.read_text(encoding="utf-8"))
+    desc = {locale: {} for locale in LOCALES}
+    hints = {locale: {} for locale in LOCALES}
+    def group(base):
+        if base not in canonical_data:
+            raise ValueError(f"Unknown display edit card: {base}")
+        return [base, *(cid for cid, row in canonical_data.items() if cid != base and row[2] == base)]
+    def validate(edit):
+        before, after = edit["before"], edit["after"]
+        if not isinstance(before, str) or not isinstance(after, str) or not after.strip() or before == after:
+            raise ValueError("Invalid display edit")
+        if "\r" in before + after or "\ufffd" in before + after:
+            raise ValueError("Invalid display edit character")
+    for card in data["singleTextCorrections"]:
+        for locale, edit in card["locales"].items():
+            validate(edit)
+            if not edit.get("reason"):
+                raise ValueError("Missing text correction reason")
+            for cid in group(int(card["id"])):
+                if cid in desc[locale] or cid in dual[locale]:
+                    raise ValueError(f"Overlapping display edit: {locale} {cid}")
+                desc[locale][cid] = edit
+    for card in data["effectHints"]:
+        base = int(card["id"])
+        if base != 80402389 or set(card["locales"]) != set(LOCALES):
+            raise ValueError("Unapproved effect hint card or locale")
+        for locale, edits in card["locales"].items():
+            if set(edits) != {f"str{i}" for i in range(2, 14)}:
+                raise ValueError("Unapproved effect hint fields")
+            for field, edit in edits.items():
+                validate(edit)
+                if edit["before"] != "":
+                    raise ValueError("Effect hints may only fill empty fields")
+            for cid in group(base):
+                if cid in hints[locale]:
+                    raise ValueError("Duplicate effect hints")
+                hints[locale][cid] = edits
+    return desc, hints
 
 
 def read_only(path: Path) -> sqlite3.Connection:
@@ -194,6 +235,7 @@ def main() -> None:
     banlist = SOURCE / "lflist.conf"
     verify_banlist(banlist)
     errata_overrides, expected_errata_count = load_errata_overrides(canonical_data)
+    single_overrides, hint_overrides = load_display_edits(canonical_data, errata_overrides)
     prospective = {"environment": "1103-706", "revision": REVISION, "poolCutoff": "2011-08-31",
                    "banlist": "2011.3.1", "banlistProtocolHash": "0x73ec4051", "cardCount": len(canonical_data),
                    "source": {locale: digest(path) for locale, path in source_cdb.items()},
@@ -205,7 +247,7 @@ def main() -> None:
         target = target_dir / "cards.cdb"
         shutil.copyfile(source_cdb["zh-CN"], target)
         missing_texts = []
-        suffix_count = bullet_count = text_fix_count = errata_count = 0
+        suffix_count = bullet_count = text_fix_count = errata_count = single_count = hint_count = 0
         with sqlite3.connect(target) as conn:
             conn.execute("DELETE FROM texts")
             placeholders = ",".join("?" for _ in TEXT_FIELDS)
@@ -232,7 +274,20 @@ def main() -> None:
                     errata_count += 1
                 if "\ufffd" in description:
                     raise ValueError(f"Unreviewed replacement character in {locale} card {card_id}")
-                conn.execute(query, (text_row[0], text_row[1], description, *text_row[3:]))
+                single = single_overrides[locale].get(card_id)
+                if single is not None:
+                    if description.replace("\r\n", "\n") != single["before"]:
+                        raise ValueError(f"Single text source mismatch: {locale} {card_id}")
+                    description = single["after"]
+                    single_count += 1
+                effect_texts = list(text_row[3:])
+                for field, edit in hint_overrides[locale].get(card_id, {}).items():
+                    index = int(field[3:]) - 1
+                    if (effect_texts[index] or "") != edit["before"]:
+                        raise ValueError(f"Effect hint source mismatch: {locale} {card_id} {field}")
+                    effect_texts[index] = edit["after"]
+                    hint_count += 1
+                conn.execute(query, (text_row[0], text_row[1], description, *effect_texts))
             conn.commit()
             conn.execute("VACUUM")
         if locale in REVIEWED_SUFFIX_COUNT and suffix_count != REVIEWED_SUFFIX_COUNT[locale]:
@@ -244,6 +299,8 @@ def main() -> None:
             raise ValueError(f"Unexpected {locale} text correction count: {text_fix_count}")
         if errata_count != expected_errata_count:
             raise ValueError(f"Unexpected {locale} errata dual-text count: {errata_count}")
+        if single_count != len(single_overrides[locale]) or hint_count != sum(map(len, hint_overrides[locale].values())):
+            raise ValueError(f"Unexpected display edit counts: {locale}")
         output_data = source_rows(target, "datas")
         output_texts = source_rows(target, "texts")
         if output_data != canonical_data or set(output_texts) != set(canonical_data):
@@ -259,6 +316,7 @@ def main() -> None:
             "recoveredAlternativeArtTextCount": len(missing_texts),
             "removedSearchSuffixCount": suffix_count, "correctedBulletCount": bullet_count,
             "correctedTextCount": text_fix_count, "errataDualTextCardCount": errata_count,
+            "singleTextCorrectionCount": single_count, "effectHintFieldCount": hint_count,
         }
 
     shutil.copyfile(banlist, REVISION_DIR / "lflist.conf")

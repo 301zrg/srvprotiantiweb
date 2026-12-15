@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import gzip
 import hashlib
+import tempfile
+from contextlib import closing
 import json
 import re
 import sqlite3
@@ -10,7 +13,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "public" / "environment" / "1103-201103-v3"
+BASE = ROOT / "public" / "environment" / "1103-201103-v4"
 OVERRIDES = json.loads((ROOT / "resources-staging" / "1103" / "errata-text-overrides.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((BASE / "manifest.json").read_text(encoding="utf-8"))
 LOCALES = ("zh-CN", "en-US", "ja-JP", "ko-KR")
@@ -22,6 +25,65 @@ def sha(path: Path) -> str:
 
 def rows(db: sqlite3.Connection, table: str):
     return db.execute(f"SELECT * FROM {table} ORDER BY id").fetchall()
+
+
+def verify_v3_diff(canonical):
+    staged = ROOT / "resources-staging" / "1103"
+    lock = json.loads((staged / "environment-v3.json").read_text(encoding="utf-8"))
+    packed = (staged / "environment-v3.data").read_bytes()
+    assert hashlib.sha256(packed).hexdigest() == lock["archive"]["sha256"]
+    blob = gzip.decompress(packed)
+    offset = 0
+    files = {}
+    for record in lock["files"]:
+        value = blob[offset:offset + record["bytes"]]
+        assert hashlib.sha256(value).hexdigest() == record["sha256"]
+        files[record["path"]] = value
+        offset += record["bytes"]
+    assert offset == len(blob)
+    from build_environment_assets import load_errata_overrides, load_display_edits
+    data = {row[0]: row for row in canonical}
+    dual, _ = load_errata_overrides(data)
+    singles, hints = load_display_edits(data, dual)
+    approved = set(json.loads((ROOT / "docs" / "1103-resource-audit.json").read_text(encoding="utf-8"))["displayRevisionV4"]["approvedCanonicalIds"])
+    allowed = approved | {row[0] for row in canonical if row[2] in approved}
+    changed = set()
+    assert json.loads((BASE.parent / "current.json").read_text(encoding="utf-8"))["revision"] == BASE.name
+    assert (BASE / "lflist.conf").read_bytes() == files["1103-201103-v3/lflist.conf"]
+    with tempfile.TemporaryDirectory() as tmp:
+        for locale in LOCALES:
+            old_path = Path(tmp) / f"{locale}.cdb"
+            old_path.write_bytes(files[f"1103-201103-v3/{locale}/cards.cdb"])
+            assert (BASE / locale / "strings.conf").read_bytes() == files[f"1103-201103-v3/{locale}/strings.conf"]
+            with closing(sqlite3.connect(old_path)) as previous, closing(sqlite3.connect(BASE / locale / "cards.cdb")) as current:
+                assert rows(previous, "datas") == rows(current, "datas") == canonical
+                old_rows = rows(previous, "texts")
+                new_rows = rows(current, "texts")
+                count = 0
+                for old, new in zip(old_rows, new_rows, strict=True):
+                    cid = old[0]
+                    expected = list(old)
+                    if cid in dual[locale]:
+                        expected[2] = dual[locale][cid]
+                    if cid in singles[locale]:
+                        edit = singles[locale][cid]
+                        assert (old[2] or "").replace("\r\n", "\n") == edit["before"]
+                        expected[2] = edit["after"]
+                    for field, edit in hints[locale].get(cid, {}).items():
+                        index = 2 + int(field[3:])
+                        assert (old[index] or "") == edit["before"]
+                        expected[index] = edit["after"]
+                    assert tuple(expected) == new, f"Unexpected v3/v4 difference: {locale} {cid}"
+                    if old != new:
+                        assert cid in allowed, f"Unapproved change: {locale} {cid}"
+                        changed.add(cid)
+                        count += 1
+                record = MANIFEST["locales"][locale]
+                assert record["singleTextCorrectionCount"] == len(singles[locale])
+                assert record["effectHintFieldCount"] == sum(map(len, hints[locale].values())) == 12
+                print(f"{locale}: {count} changed rows; every field checked against immutable v3")
+    assert changed == allowed, (sorted(allowed - changed), sorted(changed - allowed))
+    print(f"Approved changes only: {len(approved)} canonical cards, {len(changed)} raw IDs")
 
 
 def main() -> None:
@@ -64,16 +126,16 @@ def main() -> None:
     assert MANIFEST["locales"]["zh-CN"]["correctedTextCount"] == 1
     assert all(MANIFEST["locales"][locale]["correctedTextCount"] == 0 for locale in LOCALES if locale != "zh-CN")
 
-    # Reviewed v3 errata dual-text verification (60 base cards + all alias alt arts).
+    # Reviewed v4 errata dual-text verification.
     headers = OVERRIDES["headers"]
     errata_base_cards = {int(c["id"]): c for c in OVERRIDES["cards"]}
-    assert len(errata_base_cards) == 60
+    assert len(errata_base_cards) == 268
     alias_pairs: list[tuple[int, int]] = []
     for row in canonical:
         if row[2] in errata_base_cards:
             alias_pairs.append((row[0], row[2]))
     expected_ids = set(errata_base_cards) | {alt for alt, _ in alias_pairs}
-    assert len(alias_pairs) == 5 and len(expected_ids) == 65
+    assert len(alias_pairs) == 8 and len(expected_ids) == 276
     for locale in LOCALES:
         assert MANIFEST["locales"][locale]["errataDualTextCardCount"] == len(expected_ids)
         h = headers[locale]
@@ -98,6 +160,8 @@ def main() -> None:
                 assert h["active"] not in desc, f"Unexpected dual header in {locale} {cid}"
         for alt_id, base_id in alias_pairs:
             assert all_texts[alt_id] == all_texts[base_id], f"Alt-art mismatch in {locale}: {alt_id} vs {base_id}"
+
+    verify_v3_diff(canonical)
 
     sample = ROOT / "neos-assets" / "structure-decks" / "1103-sample.ydk"
     ids = [int(line) for line in sample.read_text(encoding="utf-8").splitlines() if line.isdigit()]

@@ -17,13 +17,12 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const temporaryRoot = join(root, ".audit-tmp");
 mkdirSync(temporaryRoot, { recursive: true });
 const fixture = mkdtempSync(join(temporaryRoot, "environment-snapshot-"));
-const lockPath = "resources-staging/1103/environment-v3.json";
-const archivePath = "resources-staging/1103/environment-v3.data";
-const compatLockPath = "resources-staging/1103/environment-v2.json";
-const compatArchivePath = "resources-staging/1103/environment-v2.data";
+const lockPath = "resources-staging/1103/environment-v4.json";
+const archivePath = "resources-staging/1103/environment-v4.data";
+const compatPaths = [2, 3].flatMap((v) => ["json", "data"].map((ext) => `resources-staging/1103/environment-v${v}.${ext}`));
 const originalLock = readFileSync(join(root, lockPath));
 const lock = JSON.parse(originalLock);
-const compatLock = JSON.parse(readFileSync(join(root, compatLockPath)));
+const compatLocks = compatPaths.filter((p) => p.endsWith(".json")).map((p) => JSON.parse(readFileSync(join(root, p))));
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const run = () =>
   spawnSync(process.execPath, ["scripts/restore_environment_assets.mjs"], {
@@ -38,7 +37,7 @@ const assertUnchanged = () => {
       file.sha256,
     );
   }
-  for (const file of compatLock.files) {
+  for (const file of compatLocks.flatMap((lock) => lock.files)) {
     if (file.path === "current.json") continue;
     assert.equal(
       sha(readFileSync(join(fixture, "public/environment", file.path))),
@@ -57,8 +56,7 @@ try {
     ...Object.keys(lock.inputs),
     lockPath,
     archivePath,
-    compatLockPath,
-    compatArchivePath,
+    ...compatPaths,
     "scripts/restore_environment_assets.mjs",
   ]) {
     mkdirSync(dirname(join(fixture, path)), { recursive: true });
