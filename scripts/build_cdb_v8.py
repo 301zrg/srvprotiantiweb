@@ -67,7 +67,7 @@ def build(locale, dest):
         assert rows(db, "texts", 5392) == texts
         assert all(texts[i][2] == original for i, original in dual.items())
     print(locale, sha(target.read_bytes()), "5392 pairs, 276 protected, 0 unexpected changes")
-    return card_table(target)
+    return card_table(target), data
 
 
 def main():
@@ -80,13 +80,18 @@ def main():
         parser.error("candidate must stay outside public/")
     assert len(PLAN["art"]) == 125 and len(set(PLAN["art"].values())) == 78
     assert set(PLAN["str1"]) == {"14878872", "36354008", "84080939"}
-    assert sum(len(PLAN[l]["category"]) for l in PLAN["v7"]) == 267
+    assert len(PLAN["zh-CN"]["category"]) == 69
+    assert all(PLAN[l]["category"] == PLAN["zh-CN"]["category"] for l in PLAN["v7"])
     assert all(PLAN[l]["setcode"] == PLAN["zh-CN"]["setcode"] for l in PLAN["v7"])
     assert len(PLAN["zh-CN"]["setcode"]) == 18
     dest.mkdir(parents=True)
-    tables = {build(locale, dest) for locale in PLAN["v7"]}
-    assert len(tables) == 1
-    table = tables.pop()
+    table, reference = build("zh-CN", dest)
+    for locale in ("ja-JP", "en-US", "ko-KR"):
+        other, data = build(locale, dest)
+        # CardReader omits fields such as category that the search importer compares.
+        for code, row in reference.items():
+            assert data.get(code) == row, (locale, code, "datas mismatch")
+        assert other == table, (locale, "CardReader mismatch")
     assert len(table) == 5392 * 80
     (dest / "cards.data").write_bytes(table)
     print("cards.data", sha(table))
