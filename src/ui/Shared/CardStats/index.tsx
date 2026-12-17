@@ -12,10 +12,14 @@ export function StatNumber({
   current,
   original,
   direction = false,
+  prefix = "",
+  stat,
 }: {
   current?: number;
   original?: number;
   direction?: boolean;
+  prefix?: string;
+  stat?: string;
 }) {
   const trend = statTrend(current, original);
   return (
@@ -23,7 +27,9 @@ export function StatNumber({
       className="card-stat-number"
       data-trend={trend}
       data-value={statText(current)}
+      data-stat={stat}
     >
+      {prefix}
       {statText(current)}
       {direction && (trend === "higher" ? " ↑" : trend === "lower" ? " ↓" : "")}
     </span>
@@ -32,11 +38,29 @@ export function StatNumber({
 export function CompactCardStats({ stats }: { stats: CardStats }) {
   return (
     <span className="card-stats-compact" data-testid="field-card-stats">
-      <StatNumber current={stats.attack} original={stats.baseAttack} />
+      {stats.level !== undefined && (
+        <>
+          <StatNumber
+            current={stats.level}
+            original={stats.baseLevel}
+            prefix={stats.isRank ? "☆" : "★"}
+            stat={stats.isRank ? "rank" : "level"}
+          />{" "}
+        </>
+      )}
+      <StatNumber
+        current={stats.attack}
+        original={stats.baseAttack}
+        stat="atk"
+      />
       {stats.hasDefense !== false && (
         <>
-          {" "}
-          / <StatNumber current={stats.defense} original={stats.baseDefense} />
+          /
+          <StatNumber
+            current={stats.defense}
+            original={stats.baseDefense}
+            stat="def"
+          />
         </>
       )}
     </span>
