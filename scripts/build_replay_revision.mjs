@@ -59,15 +59,19 @@ const v1ScriptsSha256 = v1Profile.files["scripts.data"].sha256;
 const unpacked = pack(set, { base: v1ScriptsSha256, delete: del });
 if (unpacked.length > LIMITS.maxUnpackedBytes) throw new Error("delta exceeds unpacked size limit");
 const delta = zlib.gzipSync(unpacked, { level: 9 });
+const cards = process.argv.includes("--cards") ? fs.readFileSync(arg("cards")) : null;
+if (cards && (!cards.length || cards.length % 80 || cards.length > 16 * 1024 * 1024))
+  throw new Error("invalid CardReader table size");
 const profile = {
-  format: 1,
+  format: cards ? 2 : 1,
   id,
   effectiveFromUnix,
   evidence: arg("evidence"),
   base: { revision: v1Profile.revision, scriptsDataSha256: v1ScriptsSha256, profileSha256: v1ProfileSha256 },
   specials: { commit: arg("specials"), tree706: arg("tree706") },
   core: v1Profile.core,
-  cardsDataSha256: v1Profile.files["cards.data"].sha256,
+  ...(cards && { cardsDataBytes: cards.length }),
+  cardsDataSha256: cards ? sha256(cards) : v1Profile.files["cards.data"].sha256,
   luaTreeSha256: expected,
   scriptCount: mergedTree.length,
   delta: { bytes: delta.length, sha256: sha256(delta), unpackedBytes: unpacked.length, set: set.length, delete: del.length },
@@ -109,7 +113,8 @@ if (existing) {
   if (existing.effectiveFromUnix !== entry.effectiveFromUnix || existing.profileSha256 !== entry.profileSha256 ||
       !fs.readFileSync(path.join(dir, "profile.json")).equals(Buffer.from(profileText)) ||
       !fs.readFileSync(path.join(dir, "delta.data")).equals(delta) ||
-      fs.readdirSync(dir).some((name) => !["profile.json", "delta.data"].includes(name)))
+      (cards && !fs.readFileSync(path.join(dir, "cards.data")).equals(cards)) ||
+      fs.readdirSync(dir).length !== (cards ? 3 : 2))
     throw new Error(`existing environment ${id} is immutable; use a new id if content differs`);
 } else {
   if (fs.existsSync(dir)) throw new Error(`existing unindexed environment directory: ${id}`);
@@ -121,6 +126,7 @@ if (existing) {
   fs.mkdirSync(dir); // Exclusive creation also refuses a concurrently created ID.
   fs.writeFileSync(path.join(dir, "delta.data"), delta, { flag: "wx" });
   fs.writeFileSync(path.join(dir, "profile.json"), profileText, { flag: "wx" });
+  if (cards) fs.writeFileSync(path.join(dir, "cards.data"), cards, { flag: "wx" });
   fs.writeFileSync(indexFile, indexText);
   fs.writeFileSync(SRC_INDEX, indexText);
 }

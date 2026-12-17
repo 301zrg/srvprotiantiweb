@@ -1,7 +1,5 @@
-import { unpackScripts } from "../replay/engine";
+import { loadDuelResources } from "../replay/engine";
 import profile from "../replay/profile.json";
-import { loadEnvironmentScripts } from "../replay/revisions";
-import { loadReplayResource, loadReplayRuntime } from "../replay/runtime";
 import { PracticeEngine } from "./engine";
 
 let engine: PracticeEngine | undefined;
@@ -12,22 +10,14 @@ self.onmessage = async ({ data }) => {
   try {
     if (data.type === "open") {
       const status = () => self.postMessage({ type: "status" });
-      const [runtime, cards, scripts] = await Promise.all([
-        loadReplayRuntime(data.base, profile, status),
-        loadReplayResource(data.base, profile, "cards.data", status),
-        loadReplayResource(data.base, profile, "scripts.data", status),
-      ]);
-      engine = new PracticeEngine(runtime);
-      let unpacked = unpackScripts(scripts, profile.unpackedScriptBytes);
-      // The environment is fixed when the game opens and never changes mid-game (02 §3.6).
-      if (data.environment)
-        unpacked = await loadEnvironmentScripts(
-          data.environment.revisionsBase,
-          data.environment.id,
-          unpacked,
-          status,
-        );
-      engine.install(cards, unpacked);
+      const { core, cards, scripts } = await loadDuelResources(
+        data.base,
+        profile,
+        status,
+        data.environment,
+      );
+      engine = new PracticeEngine(core);
+      engine.install(cards, scripts);
       engine.setChainMode(data.chainMode);
       self.postMessage({ type: "frame", frame: engine.open(data.config) });
     } else if (data.type === "next" && engine) {
