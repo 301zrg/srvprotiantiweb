@@ -767,7 +767,8 @@
     0,
     473
    ]
-  }
+  },
+  "hints": {}
  },
  "ja-JP": {
   "category": {
@@ -1121,6 +1122,11 @@
     0,
     473
    ]
+  },
+  "hints": {
+   "10000000": {
+    "str3": "モンスター3体をリリースして召喚する"
+   }
   }
  },
  "en-US": {
@@ -1475,6 +1481,24 @@
     0,
     473
    ]
+  },
+  "hints": {
+   "10000000": {
+    "str3": "Tribute 3 monsters to Summon"
+   },
+   "13722870": {
+    "str1": "Special Summon"
+   },
+   "34294855": {
+    "str1": "Special Summon",
+    "str2": "Increase ATK"
+   },
+   "40555959": {
+    "str3": "Activate and apply the effect"
+   },
+   "78734254": {
+    "str1": "Check your opponent's hand"
+   }
   }
  },
  "ko-KR": {
@@ -1829,7 +1853,8 @@
     0,
     473
    ]
-  }
+  },
+  "hints": {}
  },
  "setNames": {
   "source": "https://code.moenext.com/nanahira/ygopro-database/-/tree/9d3ee8ea1f7cd94f38d34965c05453a881a825b6/locales",
