@@ -42,6 +42,27 @@ def build_strings(locale, source, target, codes):
     target.write_bytes(original + lines.encode("utf8"))
 
 
+def fill_hints(db, locale, data, texts, cols):
+    def fill(code, field, value):
+        assert field in ("str1", "str2", "str3") and value.strip()
+        index = cols.index(field)
+        assert texts[code][index] == "", (locale, code, field)
+        texts[code][index] = value
+        db.execute(f"UPDATE texts SET {field}=? WHERE id=?", (value, code))
+
+    for code, hints in PLAN[locale]["hints"].items():
+        for field, value in hints.items():
+            fill(int(code), field, value)
+    # Marine and Aqua Dolphin use the same opponent-hand monster selection.
+    if locale != "ja-JP":
+        fill(78734254, "str2", texts[17955766][cols.index("str2")])
+    # Existing Obelisk artworks need the same procedure label as the new clones.
+    if locale in ("en-US", "ja-JP"):
+        for code in texts:
+            if data[code][2] == 10000000:
+                fill(code, "str3", texts[10000000][cols.index("str3")])
+
+
 def build(locale, dest):
     source = ROOT / "public/environment/1103-201103-v7" / locale / "cards.cdb"
     raw = source.read_bytes()
@@ -71,6 +92,8 @@ def build(locale, dest):
                     assert records[int(code)][k] != records[base][k]
                     records[int(code)][k] = records[base][k]
                     db.execute("UPDATE texts SET str1=? WHERE id=?", (records[base][k], int(code)))
+            if table == "texts":
+                fill_hints(db, locale, data, texts, cols)
             for code, base in PLAN["art"].items():
                 assert int(code) not in records and not data[base][2]
                 clone = records[base][:]
@@ -85,6 +108,12 @@ def build(locale, dest):
         assert rows(db, "datas", 5392) == data
         assert rows(db, "texts", 5392) == texts
         assert all(texts[i][2] == original for i, original in dual.items())
+    # Validate the five scripts and every Obelisk artwork against the output database.
+    required = {10000000: 3, 13722870: 1, 34294855: 2, 40555959: 3, 78734254: 2}
+    required.update({code: 3 for code, row in data.items() if row[2] == 10000000})
+    for code, count in required.items():
+        for slot in range(1, count + 1):
+            assert texts[code][cols.index(f"str{slot}")].strip(), (locale, code, slot)
     # Each packed setcode needs its own client label, including subseries.
     codes = {row[3] >> shift & 0xffff for row in data.values() for shift in range(0, 64, 16)} - {0}
     build_strings(locale, source.with_name("strings.conf"), target.with_name("strings.conf"), codes)
