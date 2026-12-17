@@ -13,6 +13,17 @@ const initialId = "706-20260907";
 const nextId = "706-20261112";
 const names = ["public/replay/revisions/index.json", "src/replay/revisions.json"];
 
+test("revision pins a separate immutable CardReader", () => fixture(({ dir, generate }) => {
+  const cards = path.join(dir, "input.data");
+  fs.writeFileSync(cards, Buffer.alloc(79));
+  assert.notEqual(generate({ cards }).status, 0);
+  fs.writeFileSync(cards, Buffer.alloc(80, 1));
+  assert.equal(generate({ cards }).status, 0);
+  assert.equal(generate({ cards }).status, 0);
+  fs.writeFileSync(path.join(dir, "public/replay/revisions", nextId, "cards.data"), Buffer.alloc(80));
+  assert.notEqual(generate({ cards }).status, 0);
+}));
+
 function fixture(run) {
   const tempRoot = fs.realpathSync(os.tmpdir());
   const dir = fs.mkdtempSync(path.join(tempRoot, "replay-revision-test-"));

@@ -2,7 +2,7 @@ import { Gunzip } from "fflate";
 
 import { inspectReplay, parseReplayBody, type ReplayBody } from "./format";
 import { parseQuery, type ReplayCard, splitCoreMessages } from "./messages";
-import { loadEnvironmentScripts } from "./revisions";
+import { loadEnvironmentResources } from "./revisions";
 import {
   loadReplayResource,
   loadReplayRuntime,
@@ -320,25 +320,44 @@ export class ReplayEngine {
  * @param environment  a rule environment applied as a delta over the v1 bundle
  *   (plan 02 §3); omitted, the plain v1 bundle is used (existing fixtures and tests).
  */
+export async function loadDuelResources(
+  base: string,
+  profile: ReplayProfile,
+  status: (text: string) => void,
+  environment?: { id: string; revisionsBase: string },
+) {
+  const [core, compressed] = await Promise.all([
+    loadReplayRuntime(base, profile, status),
+    loadReplayResource(base, profile, "scripts.data", status),
+  ]);
+  const baseScripts = unpackScripts(compressed, profile.unpackedScriptBytes);
+  const resources = environment
+    ? await loadEnvironmentResources(
+        environment.revisionsBase,
+        environment.id,
+        baseScripts,
+        status,
+      )
+    : undefined;
+  const scripts = resources?.scripts ?? baseScripts;
+  const cards =
+    resources?.cards ??
+    (await loadReplayResource(base, profile, "cards.data", status));
+  return { core, cards, scripts };
+}
+
 export async function loadReplayEngine(
   base: string,
   profile: ReplayProfile,
   status: (text: string) => void,
   environment?: { id: string; revisionsBase: string },
 ): Promise<ReplayEngine> {
-  const [core, cards, compressed] = await Promise.all([
-    loadReplayRuntime(base, profile, status),
-    loadReplayResource(base, profile, "cards.data", status),
-    loadReplayResource(base, profile, "scripts.data", status),
-  ]);
-  let scripts = unpackScripts(compressed, profile.unpackedScriptBytes);
-  if (environment)
-    scripts = await loadEnvironmentScripts(
-      environment.revisionsBase,
-      environment.id,
-      scripts,
-      status,
-    );
+  const { core, cards, scripts } = await loadDuelResources(
+    base,
+    profile,
+    status,
+    environment,
+  );
   status("正在初始化旧裁定脚本");
   const engine = new ReplayEngine(core);
   engine.install(cards, scripts);

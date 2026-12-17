@@ -73,7 +73,9 @@ export function selectEnvironment(
 }
 
 interface RevisionProfile {
-  format: 1;
+  format: 1 | 2;
+  effectiveFromUnix: number | null;
+  cardsDataBytes?: number;
   id: string;
   base: { revision: string; scriptsDataSha256: string };
   core: string;
@@ -254,12 +256,12 @@ async function loadProfile(
 }
 
 /** Loads one environment's profile and delta, verifies the chain, and merges it into v1. */
-export async function loadEnvironmentScripts(
+export async function loadEnvironmentResources(
   revisionsBase: string,
   id: string,
   v1Unpacked: Uint8Array,
   status: (text: string) => void,
-): Promise<Uint8Array> {
+) {
   const entry = environments.find((e) => e.id === id);
   if (!entry) throw new Error(`规则环境 ${id} 不存在`);
   const cacheName = `srvpro-replay-rev-${id}`;
@@ -273,12 +275,20 @@ export async function loadEnvironmentScripts(
     new TextDecoder().decode(profileBytes),
   ) as RevisionProfile;
   if (
-    p.format !== 1 ||
+    p.effectiveFromUnix !== entry.effectiveFromUnix ||
     p.id !== id ||
     p.base?.revision !== v1.revision ||
     p.base.scriptsDataSha256 !== v1.files["scripts.data"].sha256 ||
     p.core !== v1.core ||
-    p.cardsDataSha256 !== v1.files["cards.data"].sha256 ||
+    !(p.format === 1
+      ? p.cardsDataBytes === undefined &&
+        p.cardsDataSha256 === v1.files["cards.data"].sha256
+      : p.format === 2 &&
+        /^[a-f0-9]{64}$/.test(p.cardsDataSha256) &&
+        typeof p.cardsDataBytes === "number" &&
+        p.cardsDataBytes > 0 &&
+        p.cardsDataBytes <= 16 * 1024 * 1024 &&
+        p.cardsDataBytes % 80 === 0) ||
     !(
       p.delta?.unpackedBytes > 0 &&
       p.delta.unpackedBytes <= (p.limits?.maxUnpackedBytes ?? 0)
@@ -293,9 +303,18 @@ export async function loadEnvironmentScripts(
     p.delta,
     cacheName,
   );
-  return applyDelta(
+  const cards =
+    p.format === 2
+      ? await loadVerifiedBytes(
+          new URL(`${id}/cards.data`, revisionsBase).href,
+          { bytes: p.cardsDataBytes!, sha256: p.cardsDataSha256 },
+          cacheName,
+        )
+      : undefined;
+  const scripts = await applyDelta(
     v1Unpacked,
     gunzipBounded(delta, p.delta.unpackedBytes),
     p.limits,
   );
+  return { cards, scripts };
 }
