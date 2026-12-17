@@ -185,13 +185,19 @@ try {
       await page.evaluate(() => window.__stats.online());
       await expect(page.getByTestId("duel-board-viewport")).toBeVisible();
       await page.waitForTimeout(700);
-      if (width >= 1024)
-        await expect(
-          page
-            .locator(".card-information-layer [data-testid=field-card-stats]")
-            .first(),
-        ).toBeVisible();
-      else
+      if (width >= 1024) {
+        const fieldStats = page.locator(
+          ".card-information-layer [data-testid=field-card-stats]",
+        );
+        await expect(fieldStats.first()).toBeVisible();
+        const firstLevel = fieldStats.first().locator("[data-stat=level]");
+        await expect(firstLevel).toHaveText("★4");
+        await expect(firstLevel).toHaveAttribute("data-trend", "lower");
+        assert.equal(
+          await firstLevel.evaluate((e) => getComputedStyle(e).color),
+          "rgb(255, 32, 144)",
+        );
+      } else
         await expect(
           page.locator(
             ".card-information-layer [data-testid=field-card-stats]",
@@ -292,6 +298,18 @@ try {
       }
       await page.evaluate(() => window.__stats.practice());
       await expect(page.getByTestId("practice-board")).toBeVisible();
+      if (width >= 1024) {
+        const practiceStats = page.locator(
+          ".card-information-layer [data-testid=field-card-stats]",
+        );
+        await expect(practiceStats.first()).toBeVisible();
+        await expect(
+          practiceStats.first().locator("[data-stat=level]"),
+        ).toHaveText("★4");
+        await expect(
+          practiceStats.first().locator("[data-stat=level]"),
+        ).toHaveAttribute("data-trend", "lower");
+      }
       for (const side of ["left", "right"]) {
         await page.evaluate((side) => window.__stats.side(side), side);
         await page.waitForTimeout(200);
@@ -388,6 +406,17 @@ try {
   await expect(page.locator(".replay-progress")).toContainText("步骤 0");
   await page.waitForTimeout(900);
   assert.equal(await page.evaluate(() => window.__stats.lastReplay.step), 0);
+  const replayStats = page.locator(
+    ".card-information-layer [data-testid=field-card-stats]",
+  );
+  await expect(replayStats.first()).toBeVisible();
+  await expect(replayStats.first().locator("[data-stat=level]")).toHaveText(
+    "★4",
+  );
+  await expect(replayStats.first().locator("[data-stat=level]")).toHaveAttribute(
+    "data-trend",
+    "lower",
+  );
   await page
     .locator('.replay-card[data-location="4"][data-sequence="0"]')
     .first()

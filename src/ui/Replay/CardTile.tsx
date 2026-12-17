@@ -16,6 +16,7 @@ import {
   replayCounters,
   type ReplayReveal,
 } from "@/ui/Shared/DuelBoard/cardState";
+import { fieldMonsterStats } from "@/variant/cardStats";
 
 export function ReplayCardTile({
   card,
@@ -38,9 +39,8 @@ export function ReplayCardTile({
 }) {
   const t = replayCardWords(language);
   const hidden = concealReplayCard(card, reveal);
-  const name = hidden
-    ? t.facedown
-    : fetchCard(card.code).text.name || String(card.code);
+  const printed = hidden ? undefined : fetchCard(card.code);
+  const name = hidden ? t.facedown : printed?.text.name || String(card.code);
   const counters = replayCounters(card);
   return (
     <button
@@ -82,7 +82,17 @@ export function ReplayCardTile({
         !!(card.type & 1) && (
           <small>
             <CompactCardStats
-              stats={{ ...card, hasDefense: !(card.type & 0x4000000) }}
+              stats={fieldMonsterStats({
+                type: card.type,
+                attack: card.attack,
+                defense: card.defense,
+                baseAttack: card.baseAttack,
+                baseDefense: card.baseDefense,
+                level: card.level,
+                rank: card.rank,
+                printedType: printed?.data.type,
+                printedLevel: printed?.data.level,
+              })}
             />
             {card.overlay.length
               ? ` · ${t.materials} ${card.overlay.length}`

@@ -71,6 +71,8 @@ try {
   const {
     statTrend,
     statText,
+    fieldMonsterStats,
+    compactStatsText,
     showPrintedStats,
     updateOnlineStats,
     placeFieldStats,
@@ -204,8 +206,82 @@ try {
     true,
     "A printed question mark is still a different printed value",
   );
+  const regular = fieldMonsterStats({
+    type: 33,
+    attack: 1800,
+    defense: 1200,
+    baseAttack: 1800,
+    baseDefense: 1200,
+    level: 4,
+    printedType: 33,
+    printedLevel: 4,
+  });
+  assert.equal(compactStatsText(regular), "★4 1800/1200");
+  assert.equal(statTrend(regular.level, regular.baseLevel), "equal");
+  const lowered = fieldMonsterStats({
+    type: 33,
+    attack: 2500,
+    defense: 2500,
+    baseAttack: 3000,
+    baseDefense: 2500,
+    level: 4,
+    printedType: 17,
+    printedLevel: 8,
+  });
+  assert.equal(compactStatsText(lowered), "★4 2500/2500");
+  assert.equal(statTrend(lowered.level, lowered.baseLevel), "lower");
+  const xyz = fieldMonsterStats({
+    type: 0x800021,
+    attack: 2500,
+    defense: 2000,
+    baseAttack: 2500,
+    baseDefense: 2000,
+    level: 4,
+    rank: 5,
+    printedType: 0x800021,
+    printedLevel: 4,
+  });
+  assert.equal(compactStatsText(xyz), "☆5 2500/2000");
+  assert.equal(statTrend(xyz.level, xyz.baseLevel), "higher");
+  const xyzFallback = fieldMonsterStats({
+    type: 0x800021,
+    attack: 2500,
+    defense: 2000,
+    level: 4,
+    printedType: 0x800021,
+    printedLevel: 4,
+  });
+  assert.equal(compactStatsText(xyzFallback), "☆4 2500/2000");
+  assert.equal(statTrend(xyzFallback.level, xyzFallback.baseLevel), "equal");
+  const trapMonster = fieldMonsterStats({
+    type: 0x20025,
+    attack: 0,
+    defense: 3000,
+    baseAttack: 0,
+    baseDefense: 3000,
+    level: 10,
+    printedType: 0x20004,
+    printedLevel: 0,
+  });
+  assert.equal(compactStatsText(trapMonster), "★10 0/3000");
+  assert.equal(
+    statTrend(trapMonster.level, trapMonster.baseLevel),
+    "unknown",
+    "Trap monsters without a printed monster level do not show a false trend",
+  );
+  const link = fieldMonsterStats({
+    type: 0x4000021,
+    attack: 2400,
+    defense: 0,
+    baseAttack: 2400,
+    level: 3,
+    printedType: 0x4000021,
+    printedLevel: 3,
+  });
+  assert.equal(compactStatsText(link), "2400");
+  assert.equal(link.level, undefined);
   console.log(
-    "PASS card stats: original query, current/base/printed, unknown and zero, partial updates, measured label space",
+    "PASS card stats: original query, current/base/printed, unknown and zero, partial updates, measured label space, field level/rank",
   );
 } finally {
   await vite.close();

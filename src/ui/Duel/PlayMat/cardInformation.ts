@@ -1,8 +1,9 @@
-import { fetchStrings, Region, ygopro } from "@/api";
+import { fetchCard, fetchStrings, Region, ygopro } from "@/api";
 import type { CardType } from "@/stores";
 import { onlineFieldSpot } from "@/stores/fieldSelectionStore";
 import type { InformationCard } from "@/ui/Shared/CardInformation";
 import { replayCardWords } from "@/ui/Shared/DuelBoard/cardState";
+import { fieldMonsterStats } from "@/variant/cardStats";
 import { fieldPositionLabel } from "@/variant/fieldSelection";
 import { rememberedCode } from "@/variant/rememberedCard";
 
@@ -15,6 +16,7 @@ type OnlineInformationSource = Pick<
   | "cardTargets"
   | "baseAttack"
   | "baseDefense"
+  | "rank"
 > & {
   location: Pick<
     CardType["location"],
@@ -22,7 +24,7 @@ type OnlineInformationSource = Pick<
   >;
   meta: {
     text: { name?: string };
-    data?: { type?: number; atk?: number; def?: number };
+    data?: { type?: number; atk?: number; def?: number; level?: number };
   };
 };
 
@@ -83,13 +85,20 @@ export function onlineInformationCards(
             ygopro.CardPosition.FACEDOWN_ATTACK,
             ygopro.CardPosition.FACEDOWN_DEFENSE,
           ].includes(card.location.position)
-            ? {
-                attack: card.meta.data?.atk,
-                defense: card.meta.data?.def,
-                baseAttack: card.baseAttack,
-                baseDefense: card.baseDefense,
-                hasDefense: !((card.meta.data?.type ?? 0) & 0x4000000),
-              }
+            ? (() => {
+                const printed = fetchCard(card.code).data;
+                return fieldMonsterStats({
+                  type: card.meta.data?.type,
+                  attack: card.meta.data?.atk,
+                  defense: card.meta.data?.def,
+                  baseAttack: card.baseAttack,
+                  baseDefense: card.baseDefense,
+                  level: card.meta.data?.level,
+                  rank: card.rank,
+                  printedType: printed.type,
+                  printedLevel: printed.level,
+                });
+              })()
             : undefined,
       };
     });

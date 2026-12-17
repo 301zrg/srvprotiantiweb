@@ -6,6 +6,9 @@ export interface CardStats {
   printedAttack?: number;
   printedDefense?: number;
   hasDefense?: boolean;
+  level?: number;
+  baseLevel?: number;
+  isRank?: boolean;
 }
 const known = (value?: number): value is number =>
   typeof value === "number" && Number.isFinite(value) && value >= 0;
@@ -15,6 +18,54 @@ export function statText(value?: number) {
 export function statTrend(current?: number, original?: number) {
   if (!known(current) || !known(original)) return "unknown";
   return current > original ? "higher" : current < original ? "lower" : "equal";
+}
+export function fieldMonsterStats(input: {
+  type?: number;
+  attack?: number;
+  defense?: number;
+  baseAttack?: number;
+  baseDefense?: number;
+  level?: number;
+  rank?: number;
+  printedType?: number;
+  printedLevel?: number;
+}): CardStats {
+  const type = input.type ?? 0;
+  const isLink = (type & 0x4000000) !== 0;
+  const isRank = !isLink && (type & 0x800000) !== 0;
+  const maskLevel = (value?: number) => (known(value) ? value & 255 : value);
+  const level = isLink
+    ? undefined
+    : isRank
+    ? input.rank ?? maskLevel(input.level)
+    : maskLevel(input.level);
+  const printedLevel = maskLevel(input.printedLevel);
+  const baseLevel =
+    !isLink &&
+    ((input.printedType ?? 0) & 1) !== 0 &&
+    known(printedLevel) &&
+    printedLevel > 0
+      ? printedLevel
+      : undefined;
+  return {
+    attack: input.attack,
+    defense: input.defense,
+    baseAttack: input.baseAttack,
+    baseDefense: input.baseDefense,
+    hasDefense: !isLink,
+    level,
+    baseLevel,
+    isRank,
+  };
+}
+export function compactStatsText(stats: CardStats) {
+  const levelPrefix =
+    stats.level !== undefined
+      ? `${stats.isRank ? "☆" : "★"}${statText(stats.level)} `
+      : "";
+  return `${levelPrefix}${statText(stats.attack)}${
+    stats.hasDefense === false ? "" : `/${statText(stats.defense)}`
+  }`;
 }
 export function showPrintedStats(stats: CardStats) {
   const printedValue = (value?: number) =>

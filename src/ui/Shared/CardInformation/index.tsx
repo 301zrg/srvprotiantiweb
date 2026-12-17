@@ -14,10 +14,10 @@ import {
 } from "@/variant/cardInformation";
 import {
   type CardStats,
+  compactStatsText,
   placeFieldStats,
   roomyStatsQuery,
   type StatRect,
-  statText,
 } from "@/variant/cardStats";
 
 import { CompactCardStats } from "../CardStats";
@@ -266,18 +266,14 @@ export function CardInformationLayer({
               slot.top <= r.y + r.height / 2 &&
               slot.bottom >= r.y + r.height / 2,
           );
-          const label =
-            stats &&
-            `${statText(stats.attack)}${
-              stats.hasDefense === false ? "" : ` / ${statText(stats.defense)}`
-            }`;
+          const label = stats && compactStatsText(stats);
           const power =
-            desktop && stats && context
+            desktop && stats && context && label
               ? placeFieldStats(
                   r,
                   obstacles,
                   nextClip,
-                  context.measureText(label!).width,
+                  context.measureText(label).width,
                   column?.width,
                 )
               : undefined;
