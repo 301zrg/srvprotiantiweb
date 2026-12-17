@@ -23,6 +23,25 @@ def rows(db, table, count):
     return result
 
 
+def build_strings(locale, source, target, codes):
+    plan = PLAN["setNames"][locale]
+    original = source.read_bytes()
+    assert sha(original) == plan["v7Sha256"]
+    names = set()
+    for line in original.decode("utf-8-sig").splitlines():
+        if line.startswith("!setname "):
+            _, code, label = line.split(maxsplit=2)
+            if label.strip() != "???":
+                names.add(int(code, 0))
+    missing = codes - names
+    additions = plan["add"]
+    assert missing == {int(code, 0) for code in additions}, (locale, "setname mismatch", missing)
+    assert all(label.strip() not in ("", "???") and len(label.splitlines()) == 1 for label in additions.values())
+    lines = "".join(f"!setname {code} {label}\n" for code, label in additions.items())
+    assert original.endswith(b"\n")
+    target.write_bytes(original + lines.encode("utf8"))
+
+
 def build(locale, dest):
     source = ROOT / "public/environment/1103-201103-v7" / locale / "cards.cdb"
     raw = source.read_bytes()
@@ -66,6 +85,9 @@ def build(locale, dest):
         assert rows(db, "datas", 5392) == data
         assert rows(db, "texts", 5392) == texts
         assert all(texts[i][2] == original for i, original in dual.items())
+    # Each packed setcode needs its own client label, including subseries.
+    codes = {row[3] >> shift & 0xffff for row in data.values() for shift in range(0, 64, 16)} - {0}
+    build_strings(locale, source.with_name("strings.conf"), target.with_name("strings.conf"), codes)
     print(locale, sha(target.read_bytes()), "5392 pairs, 276 protected, 0 unexpected changes")
     return card_table(target), data
 

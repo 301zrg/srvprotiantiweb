@@ -1830,5 +1830,48 @@
     473
    ]
   }
+ },
+ "setNames": {
+  "source": "https://code.moenext.com/nanahira/ygopro-database/-/tree/9d3ee8ea1f7cd94f38d34965c05453a881a825b6/locales",
+  "zh-CN": {
+   "v7Sha256": "f387fb5904f9e2c6977470f1240bf2ef68bf1d453b9cffa4b4f7711767a08191",
+   "sourceSha256": "931ed09a886a42d224f1f34201231a69d62a5012e682973693c24750661989cd",
+   "add": {
+    "0x1064": "鹰身女郎\tハーピィ・レディ",
+    "0x1e5": "泰达路斯\tダイダロス",
+    "0x1e9": "白夜\tホワイトナイツ",
+    "0x1f0": "拉之翼神龙\tラーの翼神竜"
+   }
+  },
+  "ja-JP": {
+   "v7Sha256": "54718ad6eb701f2bbe1ec07fb0a52c09c4378a050a877857af555a1a1c77ef67",
+   "sourceSha256": "54a5826e033a7130b610dbd890c165028c9bc75b74b7330a908bd5ef8613101e",
+   "add": {
+    "0x1064": "ハーピィ・レディ",
+    "0x1e5": "ダイダロス",
+    "0x1e9": "ホワイトナイツ",
+    "0x1f0": "ラーの翼神竜"
+   }
+  },
+  "en-US": {
+   "v7Sha256": "726f9467495e8ed271035d712f2584b6e981539690cbf4237f50229d9b0bc823",
+   "sourceSha256": "d10e24f336c3d18b3a0e86de94ad79f7c1f1e5f87f393878bced99fd2095678a",
+   "add": {
+    "0x1064": "Harpie Lady",
+    "0x1e5": "Daedalus",
+    "0x1e9": "White Night",
+    "0x1f0": "The Winged Dragon of Ra"
+   }
+  },
+  "ko-KR": {
+   "v7Sha256": "2e7f725d7a6ba9db978a70cb738559a47de6a6f8e7bad11cc33fc9e1bfa2cf44",
+   "sourceSha256": "ef39a4c0971d67c50ae0e9d90c9a34faae0ad5947f1040979259e32560274d81",
+   "add": {
+    "0x1064": "해피 레이디",
+    "0x1e5": "다이달로스",
+    "0x1e9": "화이트나이트",
+    "0x1f0": "라의 익신룡"
+   }
+  }
  }
 }
