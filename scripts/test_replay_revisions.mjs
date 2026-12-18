@@ -106,17 +106,29 @@ try {
     const body = overrides[p] ?? readFileSync(`public/replay/revisions/${p}`);
     return new Response(body, { status: 200 });
   };
-  const load = () => rev.loadEnvironmentScripts("http://local/revisions/", id, v1, () => {});
+  const load = () => rev.loadEnvironmentResources("http://local/revisions/", id, v1, () => {});
   try {
     globalThis.fetch = served();
-    assert.deepEqual(Buffer.from(await load()), Buffer.from(merged[id]), "chain loads the same tree");
-    globalThis.fetch = served({ [`${id}/profile.json`]: readFileSync(`public/replay/revisions/${id}/profile.json`, "utf8").replace('"format": 1', '"format": 1 ') });
+    assert.deepEqual(Buffer.from((await load()).scripts), Buffer.from(merged[id]), "chain loads the same tree");
+    const entry = rev.environments.at(-1);
+    const original = entry.profileSha256;
+    const cards = Buffer.alloc(80, 1);
+    const key = `${id}/profile.json`;
+    const profile = Buffer.from(JSON.stringify({ ...JSON.parse(readFileSync(`public/replay/revisions/${key}`)),
+      format: 2, cardsDataBytes: cards.length, cardsDataSha256: sha256(cards) }));
+    entry.profileSha256 = sha256(profile);
+    globalThis.fetch = served({ [key]: profile, [`${id}/cards.data`]: cards });
+    assert.deepEqual(Buffer.from((await load()).cards), cards);
+    globalThis.fetch = served({ [key]: profile, [`${id}/cards.data`]: Buffer.alloc(80) });
+    await assert.rejects(load(), /播放资源校验失败/);
+    entry.profileSha256 = original;
+    globalThis.fetch = served({ [`${id}/profile.json`]: readFileSync(`public/replay/revisions/${id}/profile.json`, "utf8").concat(" ") });
     await assert.rejects(load(), /规则环境校验失败/, "tampered profile");
     const d = readFileSync(`public/replay/revisions/${id}/delta.data`);
     const tampered = Buffer.from(d); tampered[tampered.length - 9] ^= 1;
     globalThis.fetch = served({ [`${id}/delta.data`]: tampered });
     await assert.rejects(load(), /播放资源校验失败/, "tampered delta package");
-    await assert.rejects(rev.loadEnvironmentScripts("http://local/revisions/", "706-19990101", v1, () => {}), /不存在/);
+    await assert.rejects(rev.loadEnvironmentResources("http://local/revisions/", "706-19990101", v1, () => {}), /不存在/);
   } finally {
     globalThis.fetch = realFetch;
   }
