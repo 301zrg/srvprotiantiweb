@@ -17,9 +17,9 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const temporaryRoot = join(root, ".audit-tmp");
 mkdirSync(temporaryRoot, { recursive: true });
 const fixture = mkdtempSync(join(temporaryRoot, "environment-snapshot-"));
-const lockPath = "resources-staging/1103/environment-v4.json";
-const archivePath = "resources-staging/1103/environment-v4.data";
-const compatPaths = [2, 3].flatMap((v) => ["json", "data"].map((ext) => `resources-staging/1103/environment-v${v}.${ext}`));
+const lockPath = "resources-staging/1103/environment-v8.json";
+const archivePath = "resources-staging/1103/environment-v8.data";
+const compatPaths = [2, 3, 4, 5, 6, 7].flatMap((v) => ["json", "data"].map((ext) => `resources-staging/1103/environment-v${v}.${ext}`));
 const originalLock = readFileSync(join(root, lockPath));
 const lock = JSON.parse(originalLock);
 const compatLocks = compatPaths.filter((p) => p.endsWith(".json")).map((p) => JSON.parse(readFileSync(join(root, p))));
@@ -69,7 +69,7 @@ try {
   );
   assertUnchanged();
 
-  const generatorPath = "scripts/build_environment_assets.py";
+  const generatorPath = "scripts/build_cdb_v8.py";
   const generator = readFileSync(join(fixture, generatorPath));
   writeFileSync(
     join(fixture, generatorPath),
