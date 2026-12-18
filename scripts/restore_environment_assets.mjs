@@ -9,9 +9,10 @@ import { fileURLToPath } from "node:url";
 import { gunzipSync } from "node:zlib";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const revision = "1103-201103-v7";
-const snapshot = "environment-v7";
+const revision = "1103-201103-v8";
+const snapshot = "environment-v8";
 const compatRevisions = [
+  { revision: "1103-201103-v7", snapshot: "environment-v7" },
   { revision: "1103-201103-v2", snapshot: "environment-v2" },
   { revision: "1103-201103-v3", snapshot: "environment-v3" },
   { revision: "1103-201103-v4", snapshot: "environment-v4" },
@@ -31,6 +32,12 @@ function unpackVerifiedSnapshot(targetRevision, targetSnapshot, { verifyInputs }
   assert.equal(lock.revision, targetRevision);
   if (verifyInputs) {
     const inputs = [
+      "scripts/build_cdb_v8.py",
+      "scripts/build_replay_resources.py",
+      "scripts/package_environment_snapshot.py",
+      "resources-staging/1103/v8-plan.json",
+      "resources-staging/1103/environment-v7.json",
+      "resources-staging/1103/environment-v7.data",
       "docs/1103-resource-audit.json",
       "scripts/build_environment_assets.py",
       "scripts/check_environment_assets.py",
@@ -106,7 +113,7 @@ function unpackVerifiedSnapshot(targetRevision, targetSnapshot, { verifyInputs }
   assert.equal(offset, unpacked.length, "Unexpected trailing snapshot data");
   const manifest = JSON.parse(files.get(`${targetRevision}/manifest.json`));
   assert.equal(manifest.revision, targetRevision);
-  assert.equal(manifest.cardCount, 5267);
+  assert.equal(manifest.cardCount, targetRevision === revision ? 5392 : 5267);
   assert.equal(manifest.banlistProtocolHash, "0x73ec4051");
   assert.deepEqual(Object.keys(manifest.locales).sort(), [...locales].sort());
   assert.equal(JSON.parse(files.get("current.json")).revision, targetRevision);
@@ -148,5 +155,5 @@ for (const files of [...compatFileSets, primaryFiles]) {
   }
 }
 console.log(
-  `Verified and restored immutable ${revision} (plus compat ${compatRevisions.map((c) => c.revision).join(", ")}): four 5267-card databases, no Python required`,
+  `Verified and restored immutable ${revision} (plus compat ${compatRevisions.map((c) => c.revision).join(", ")}): four 5392-card databases, no Python required`,
 );
