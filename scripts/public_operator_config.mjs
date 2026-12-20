@@ -5,7 +5,7 @@ import { parseArgs } from "node:util";
 
 // All release routes use this validator. These values are public deployment
 // settings, never player credentials or private server configuration.
-function publicUrl(value, protocols, label) {
+function publicUrl(value, protocols, label, { allowQuery = false } = {}) {
   if (typeof value !== "string" || !value.trim() || /[\s\\]/u.test(value.trim()) ||
       !/^[a-z]+:\/\/[^/]/iu.test(value.trim())) {
     throw new Error(`${label} must be a complete URL without whitespace or backslashes.`);
@@ -13,8 +13,9 @@ function publicUrl(value, protocols, label) {
   const url = new URL(value.trim());
   if (!protocols.includes(url.protocol) || !url.hostname || url.hostname.includes("*") ||
       url.username || url.password || value.split("/")[2]?.includes("@") ||
-      value.includes("?") || value.includes("#")) {
-    throw new Error(`${label} must use ${protocols.join(" or ")} without credentials, a query or a fragment.`);
+      (!allowQuery && value.includes("?")) || value.includes("#")) {
+    const restrictions = allowQuery ? "credentials or a fragment" : "credentials, a query or a fragment";
+    throw new Error(`${label} must use ${protocols.join(" or ")} without ${restrictions}.`);
   }
   return url;
 }
@@ -43,6 +44,11 @@ export function resolvePublicOperatorConfig(input, { requireWss = false } = {}) 
   if (input.websiteBaseUrl !== undefined) {
     config.websiteBaseUrl = publicUrl(input.websiteBaseUrl, ["http:", "https:"], "Website URL").href;
   }
+  for (const [key, label] of [["discordUrl", "Discord invite URL"], ["qqUrl", "QQ invite URL"]]) {
+    if (input[key] !== undefined && input[key] !== "") {
+      config[key] = publicUrl(input[key], ["https:"], label, { allowQuery: true }).href;
+    }
+  }
   return config;
 }
 
@@ -51,6 +57,8 @@ export function publicOperatorConfigFromEnvironment(environment = process.env, o
     duelWebSocketUrl: environment.VITE_DUEL_WS_URL,
     deckImportOrigins: environment.VITE_DECK_IMPORT_ORIGINS,
     websiteBaseUrl: environment.VITE_WEBSITE_BASE_URL,
+    discordUrl: environment.VITE_COMMUNITY_DISCORD_URL,
+    qqUrl: environment.VITE_COMMUNITY_QQ_URL,
   }, options);
 }
 
@@ -66,11 +74,15 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       "wss-url": { type: "string" },
       "deck-import-origins": { type: "string" },
       "website-base-url": { type: "string" },
+      "discord-url": { type: "string" },
+      "qq-url": { type: "string" },
     } });
     const config = resolvePublicOperatorConfig({
       duelWebSocketUrl: values["wss-url"] ?? process.env.VITE_DUEL_WS_URL,
       deckImportOrigins: values["deck-import-origins"] ?? process.env.VITE_DECK_IMPORT_ORIGINS,
       websiteBaseUrl: values["website-base-url"] ?? process.env.VITE_WEBSITE_BASE_URL,
+      discordUrl: values["discord-url"] ?? process.env.VITE_COMMUNITY_DISCORD_URL,
+      qqUrl: values["qq-url"] ?? process.env.VITE_COMMUNITY_QQ_URL,
     });
     process.stdout.write(JSON.stringify(config) + "\n");
   } catch (error) {

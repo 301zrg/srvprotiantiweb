@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "revision": "1103-201103-v8",
+  "inputs": {
+    "docs/1103-resource-audit.json": "bf51771e8d1cc01e6d85f22a7faec609b4d5539f33c2ab264fac75ddebd0bc86",
+    "scripts/build_environment_assets.py": "80f66dee66d85128415bd91271993a074a10546c4fffaf3b0d9c06d2c58be1f5",
+    "scripts/check_environment_assets.py": "b3f13c0b4d55b4f24d485a65288e04810514a65cf5bfa370150b023fe73639b8",
+    "resources-staging/1103/errata-text-overrides.json": "93323962f97e2657bfbf423ec1778bdf263d8acb9e1f029f814e452932f072f8",
+    "resources-staging/1103/zh-CN/cards.cdb": "fd5931455abab8cdf38febc00f2ef4296de4bb69f0b9bb702f5ff37412fddc83",
+    "resources-staging/1103/zh-CN/strings.conf": "f387fb5904f9e2c6977470f1240bf2ef68bf1d453b9cffa4b4f7711767a08191",
+    "resources-staging/1103/en-US/cards.cdb": "da653c64b3eb344db42ae5a72127da4ae390ace20bdb256271576cf164c54ea8",
+    "resources-staging/1103/en-US/strings.conf": "726f9467495e8ed271035d712f2584b6e981539690cbf4237f50229d9b0bc823",
+    "resources-staging/1103/ja-JP/cards.cdb": "64b7c595d3ab765d89d85bfd1c6a3d55c7ecfda568ebcf647689a56728e7f90c",
+    "resources-staging/1103/ja-JP/strings.conf": "54718ad6eb701f2bbe1ec07fb0a52c09c4378a050a877857af555a1a1c77ef67",
+    "resources-staging/1103/ko-KR/cards.cdb": "c68e4052a79fcd539aec6eb7eda9824e019f6818242bf8b163a85072d2331074",
+    "resources-staging/1103/ko-KR/strings.conf": "2e7f725d7a6ba9db978a70cb738559a47de6a6f8e7bad11cc33fc9e1bfa2cf44",
+    "resources-staging/1103/lflist.conf": "ea375c0874c8674aac515e6020aa7db85b372608eebeb15e6896fc108143a1cc",
+    "scripts/build_cdb_v8.py": "ff96a2d5eeb3023f1608376953b3a4ea05d81076a440734e91932ec0133e0417",
+    "scripts/build_replay_resources.py": "e83cc1835b6e99a8d67cccfdc33fdace5e7cdaf0b37247cca06194e6e1c57bc9",
+    "scripts/package_environment_snapshot.py": "6ed694a036f89097c1f8d1df77499e46bb373f0c4167ec26dd5f1689a35f650b",
+    "resources-staging/1103/v8-plan.json": "48bd9dbe4e067dc7d6e4267a50cd893d498f3f4f15b180fd75d7a26ab234323a",
+    "resources-staging/1103/environment-v7.json": "c03259f2010fd1e120933f5146d7de8a9e727514ca98fb939373b322fb3f0631",
+    "resources-staging/1103/environment-v7.data": "f60c4ae1f958139aa544092b821964a1767193d36fbfcd77ddb11c7aed2ce087"
+  },
+  "archive": {
+    "file": "environment-v8.data",
+    "bytes": 1923583,
+    "sha256": "38d89a10c4bcc7aed9d8681b58ac108d1a2356c9bc40c900d039351640e43657",
+    "decodedBytes": 8186525
+  },
+  "files": [
+    {
+      "path": "current.json",
+      "bytes": 83,
+      "sha256": "f142a7e3e560aa6a52e033b4a25f556936f26dca3af08d25a2f16150c8e6adc7"
+    },
+    {
+      "path": "1103-201103-v8/manifest.json",
+      "bytes": 3099,
+      "sha256": "158980d6bfcbcab35f90a70bcec3ef42fd41f8213c80d1843588e26f6e406e98"
+    },
+    {
+      "path": "1103-201103-v8/lflist.conf",
+      "bytes": 1511,
+      "sha256": "ea375c0874c8674aac515e6020aa7db85b372608eebeb15e6896fc108143a1cc"
+    },
+    {
+      "path": "1103-201103-v8/zh-CN/cards.cdb",
+      "bytes": 1695744,
+      "sha256": "11b9df8a0830ac75211b17fb63b80d3039eeac66dc65b055f531bab863a0adc7"
+    },
+    {
+      "path": "1103-201103-v8/zh-CN/strings.conf",
+      "bytes": 47506,
+      "sha256": "85596d3a71796227bed56b668728897610cc22a948c9884852ff0f94154100ae"
+    },
+    {
+      "path": "1103-201103-v8/en-US/cards.cdb",
+      "bytes": 1703936,
+      "sha256": "1d7592ed53ceb024a87447f88862138a8f18db8ef66c3769f6cf4ce7db37e46d"
+    },
+    {
+      "path": "1103-201103-v8/en-US/strings.conf",
+      "bytes": 37861,
+      "sha256": "f3ff37e4fe22d42c2dcf6d6a8918b36bc1eb10cf8a4a1968941f15cba021f943"
+    },
+    {
+      "path": "1103-201103-v8/ja-JP/cards.cdb",
+      "bytes": 2424832,
+      "sha256": "b69cf96130069c943f877b4e5ac02aec6e48c3e438249adfe4af012b5fbd15fd"
+    },
+    {
+      "path": "1103-201103-v8/ja-JP/strings.conf",
+      "bytes": 49327,
+      "sha256": "6da5a083f97b567ba3022d46be59ae128ebf4275ccb405b6dd7631c8dbe9c668"
+    },
+    {
+      "path": "1103-201103-v8/ko-KR/cards.cdb",
+      "bytes": 2179072,
+      "sha256": "2b5b8d120e8837941e21f09540d6d9b7494ea30b40aec11734b6f6e3a9d5db00"
+    },
+    {
+      "path": "1103-201103-v8/ko-KR/strings.conf",
+      "bytes": 43554,
+      "sha256": "92bef52fd848f4937bda52e06937a89e7316297f43d4d9b710de291d6e3f1584"
+    }
+  ]
+}

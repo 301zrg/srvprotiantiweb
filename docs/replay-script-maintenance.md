@@ -48,7 +48,9 @@ Lua 更新通常不需要重编译 WASM，但不能复制一个散落的 `.lua` 
    生成器回归：`node scripts/test_replay_revision_generator.mjs`（已加入 `test:unit`）。该测试在临时目录使用合成分层树执行真实 CLI，验证既有 ID 重跑不改字节或修改时间，以及坏分界、索引不一致和残缺目录在写入前拒绝；不读取真实服务器快照。
 4. 用正式服切换后实测得到的自有录像核对新环境；旧录像仍按自己的时间选旧环境。通过后发布。
 
-Core 或卡表变化时，差异包不够用，需要新的全量底稿：[规则打包](../scripts/build_replay_resources.py)、[Core 编译](../scripts/build_replay_runtime.py) 目前固定输出 v1，届时先改成新的底稿名再运行，不能覆盖 v1。
+卡表独立变化时，生成环境加 `--cards <cards.data>`，使用与 Core 匹配的 80 字节定长记录。格式 2 的 profile 以 cardsDataBytes、cardsDataSha256 锁定环境目录内的完整卡表，播放只加载该表，失败即停止。省略参数生成格式 1，始终使用 706-v1 卡表，包括回滚到旧表的区间。后续仅改 Lua 时也要显式传入仍在使用的新版卡表。索引格式保持 1。
+
+Core 变化时需要新的全量底稿：[规则打包](../scripts/build_replay_resources.py)、[Core 编译](../scripts/build_replay_runtime.py) 目前固定输出 v1，届时先改成新的底稿名再运行，不能覆盖 v1。
 
 ```powershell
 # 仅 Core 改动时需要；固定 SDK 见 replay-usage.md
@@ -65,7 +67,7 @@ YRP 没有脚本版本，也不记录来自哪台服务器。播放器按录像�
 
 ## 大陆播放是否需要访问 GitHub
 
-不需要。点击播放后，从当前静态网站的**同源路径**加载 `replay/706-v1/ocgcore.js`、`ocgcore.wasm`、`cards.data` 和 `scripts.data`，再加载所选环境的 `replay/revisions/<环境ID>/profile.json` 和 `delta.data`（几十 KB），并读一次 `replay/revisions/index.json` 检查本页的环境列表是否过时（读不到只提示，不影响播放）。录像原件保存在本机，规则重演在本机 Worker 中完成，不连接天梯 WSS。音效也来自站点随包发布的 `neos-assets/sound/*.wav`，没有运行时 GitHub／raw.githubusercontent.com 请求。
+不需要。点击播放后，从当前静态网站的**同源路径**加载 `replay/706-v1/ocgcore.js`、`ocgcore.wasm`、`cards.data` 和 `scripts.data`，再加载所选环境的 `replay/revisions/<环境ID>/profile.json` 和 `delta.data`（格式 2 用环境目录的卡表替代 v1 卡表），并读一次 `replay/revisions/index.json` 检查本页的环境列表是否过时（读不到只提示，不影响播放）。录像原件保存在本机，规则重演在本机 Worker 中完成，不连接天梯 WSS。音效也来自站点随包发布的 `neos-assets/sound/*.wav`，没有运行时 GitHub／raw.githubusercontent.com 请求。
 
 GitHub 只用于维护者更新源码和 CI 发布。维护者暂时不能访问 GitHub，不影响已发布站点的现有规则包。普通静态构建只需要 Node/npm 和仓库固定资源，不下载旧裁定仓库，不依赖 Python、SQLite 模块或编译器。
 

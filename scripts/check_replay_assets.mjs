@@ -50,12 +50,21 @@ index.environments.forEach((e, i) => {
   const p = JSON.parse(profileBytes);
   if (p.id !== e.id || p.effectiveFromUnix !== e.effectiveFromUnix) throw new Error(`Environment profile mismatch: ${e.id}`);
   if (p.base.revision !== profile.revision || p.base.scriptsDataSha256 !== profile.files["scripts.data"].sha256 ||
-      p.core !== profile.core || p.cardsDataSha256 !== profile.files["cards.data"].sha256)
+      p.core !== profile.core)
     throw new Error(`Environment ${e.id} does not build on ${profile.revision}`);
+  const allowed = ["profile.json", "delta.data"];
+  if (p.format === 2) {
+    allowed.push("cards.data");
+    const cards = readFileSync(join(dir, "cards.data"));
+    if (!cards.length || cards.length % 80 || cards.length > 16 * 1024 * 1024 ||
+        cards.length !== p.cardsDataBytes || sha(cards) !== p.cardsDataSha256)
+      throw new Error(`Environment cards changed: ${e.id}`);
+  } else if (p.format !== 1 || p.cardsDataSha256 !== profile.files["cards.data"].sha256 || p.cardsDataBytes !== undefined)
+    throw new Error(`Invalid base cards: ${e.id}`);
   const delta = readFileSync(join(dir, "delta.data"));
   if (delta.length !== p.delta.bytes || sha(delta) !== p.delta.sha256) throw new Error(`Environment delta changed: ${e.id}`);
   for (const name of readdirSync(dir))
-    if (!["profile.json", "delta.data"].includes(name)) throw new Error(`Unlisted environment file: ${e.id}/${name}`);
+    if (!allowed.includes(name)) throw new Error(`Unlisted environment file: ${e.id}/${name}`);
 });
 for (const name of readdirSync(revisions))
   if (name !== "index.json" && !ids.has(name)) throw new Error(`Unlisted environment: ${name}`);
