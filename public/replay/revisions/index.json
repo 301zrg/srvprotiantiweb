@@ -46,6 +46,11 @@
       "id": "706-20261220",
       "effectiveFromUnix": 1797736282,
       "profileSha256": "821652745bcbb8612ab02f16f0ebe3564b9a2bda64e51c748b2ea18b21d92245"
+    },
+    {
+      "id": "706-20261221",
+      "effectiveFromUnix": 1797798682,
+      "profileSha256": "e1d9b7575f5bae345ffac4f117c9a77b8b3fecefb5363c08001ac3f12508d473"
     }
   ]
 }
