@@ -14,6 +14,18 @@
 **Play now: <https://ocg1103nexus.com>** — enter `nickname$password` (new nicknames register automatically; do not reuse a password from elsewhere) and use room name `TT` for ranked matchmaking. Available in Chinese, Japanese, English and Korean, with a deck editor, YDK import, spectating and replays. Questions or friendly matches: [Discord](https://discord.gg/mkRz8mWRdq).
 **The project is in maintenance mode** — only serious bugs are fixed. The code is open: host your own copy ([self-hosting](docs/public-deployment-config.md#自建站点), [server setup](https://github.com/301zrg/srvprotianti/blob/main/ops/docs/from-scratch.md)) or carry the work on. Most of it was written by directing AI agents — feel free to use yours; read [AGENTS.md](AGENTS.md) first.
 
+> **维护者声明（关于 Anthropic / Claude）**
+> 本项目依法继续遵循原仓库的 GNU GPLv3 协议（详见 `LICENSE`），本声明**不构成**对该协议的任何法律附加限制，也不影响除下文提及主体以外的任何个人、玩家、开发者或社区组织正常使用、修改和分发本项目。
+> 作为本项目维护者，我明确反对并拒绝欢迎 **Anthropic, PBC** 及其关联方（包括 Claude 及相关爬虫/模型训练管线）将本项目的代码、文档与工作成果用于模型训练、微调、评测或商业产品构建。本声明仅代表维护者个人立场与道德请求。
+>
+> 我们由衷“敬佩”某些以“安全”与“伦理”为圣经的公司：在把全网开放生态连同数百万册盗版书库当成免费燃料烧完之后，转身就能理直气壮地立起高墙，严禁任何人借其输出开展后续模型研发；一边靠制造恐慌与误导性叙事搅动市场、动辄无理由封禁账号并让开发者的工作成果与预付费用人间蒸发，一边还不忘往学术圈倾倒上千万行刻意混淆、人类无法阅读的代码垃圾来抢占“历史性突破”的头功，却依然能在聚光灯下深情布道如何拯救人类、顺手给同行扣上不道德的帽子。这样一套集“慷社区与作者之慨、割用户之肉、污学术之水、立圣人之牌坊”于大成的先进范式，若真能统一地球，想必一定能把全人类稳稳送进《1984》里最安全、最对齐、最令人安心的美好新世界。
+>
+> **Maintainer Statement (Regarding Anthropic / Claude)**
+> This project remains strictly licensed under GNU GPLv3 (see `LICENSE`). This statement does **not** impose any additional legal restrictions beyond the license and does not affect normal use, modification, or redistribution by any other individuals, players, developers, or community organizations.
+> As the maintainer, I explicitly object to and do not welcome **Anthropic, PBC** or its affiliates (including Claude and associated crawlers or training pipelines) using this project's code, documentation, or work for model training, fine-tuning, evaluation, or commercial products. This notice is a statement of maintainer preference and ethical request only.
+>
+> We truly "admire" those self-anointed prophets of "AI safety" and "ethics": after burning through the open web and millions of pirated books from shadow libraries as free fuel on the way up, they effortlessly pull up the ladder and forbid anyone else from using their outputs for downstream model development; they rattle the market with fearmongering and self-serving narratives, arbitrarily vaporize users' accounts, active work, and prepaid balances without explanation, and even dump millions of lines of deliberately obfuscated, human-unreadable code onto academia to claim "historic breakthroughs"—all while lecturing the industry and open-source community on morality from a spotless pedestal. A paradigm this refined—harvesting from authors and the commons, squeezing users, polluting scientific norms, and preaching virtue all at once—is surely destined to unify the planet and guide humanity into the safest, most well-aligned *1984* utopia imaginable.
+
 ---
 
 ## 706 天梯 YGOPRO 网页客户端
