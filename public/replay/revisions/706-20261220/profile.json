@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "id": "706-20261220",
+  "effectiveFromUnix": 1797736282,
+  "evidence": "manual-hot-swap-receipt",
+  "base": {
+    "revision": "706-v1",
+    "scriptsDataSha256": "0f5164122d3be0c82d5a432daecee4598f7419eba0c62af2a61549dea5b3eadd",
+    "profileSha256": "ae65a857ab64d74d1208e3ef4735ef14c5e4282172d4faf36381f7276a8351e8"
+  },
+  "specials": {
+    "commit": "38baf868f04686785909d262ca922a65050415e0",
+    "tree706": "36035d7e6a698f8163a39525d36edc208cbd71b3"
+  },
+  "core": "e04144d62499c17d0cfa8313f9742434ef99c3a7",
+  "cardsDataSha256": "6e3701ff8e5998938c8659f332a1a32ea573e761e73b8b97c86a10cde5457cb9",
+  "luaTreeSha256": "3ce476c025fcde33b8bee2144734ad4dd084cf896db1eec4a6905dfbbea66608",
+  "scriptCount": 13530,
+  "delta": {
+    "bytes": 580382,
+    "sha256": "d656a025a24c75b6c88d38a1608ec237abbe6f6c64cc00defc7ddf5f8abf04ad",
+    "unpackedBytes": 2939577,
+    "set": 983,
+    "delete": 12
+  },
+  "limits": {
+    "maxFiles": 20000,
+    "maxFileBytes": 1048576,
+    "maxUnpackedBytes": 16777216
+  }
+}
